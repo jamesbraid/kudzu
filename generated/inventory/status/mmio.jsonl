@@ -1,0 +1,107 @@
+{"doc":"formats/nic_record/README.md#bus-access","grade":"named-only","row":0,"section":"Bus access","state":"To do"}
+{"doc":"software/kernel/page-migration.md#hub-window-read-and-clear-sequence-acknowledge-and-re-arm","grade":"named-only","row":3,"section":"Hub window: read and clear sequence, acknowledge and re-arm","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#hub-error-handling-in-the-ip35-kernel","grade":"named-only","row":4,"section":"Hub error handling in the IP35 kernel","state":"To do"}
+{"doc":"software/kernel/numa-text-replication.md#2-writers-of-the-node-tables-the-alias-size-and-the-node-number-register","grade":"named-only","row":5,"section":"2. Writers of the node tables, the alias size and the node-number register","state":"To do"}
+{"doc":"software/kernel/syssgi.md#timers-clocks-and-the-front-panel-leds","grade":"named-only","row":8,"section":"Timers, clocks and the front-panel LEDs","state":"To do"}
+{"doc":"software/kernel/page-migration.md#routines","grade":"named-only","row":9,"section":"Routines","state":"To do"}
+{"doc":"software/kernel/interrupts.md#routines","grade":"named-only","row":10,"section":"Routines","state":"To do"}
+{"doc":"software/kernel/ip35-halt-and-reset.md#link-errors-at-run-time","grade":"named-only","row":12,"section":"Link errors at run time","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#what-clears-the-ni-error-interrupt-after-a-tolerated-link-reset","grade":"understood","row":13,"section":"What clears the NI error interrupt after a tolerated link reset","state":"Done"}
+{"doc":"software/kernel/ip35-hub-errors.md#what-clears-the-ni-error-interrupt-after-a-tolerated-link-reset","grade":"understood","row":14,"section":"What clears the NI error interrupt after a tolerated link reset","state":"Done"}
+{"doc":"software/kernel/ip35-hub-errors.md#what-clears-the-ni-error-interrupt-after-a-tolerated-link-reset","grade":"named-only","row":15,"section":"What clears the NI error interrupt after a tolerated link reset","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#hub-programmed-io-windows","grade":"named-only","row":16,"section":"Hub programmed-I/O windows","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#hub-widget-shutdown","grade":"named-only","row":17,"section":"Hub widget shutdown","state":"To do"}
+{"doc":"software/kernel/ip35-halt-and-reset.md#link-errors-at-run-time","grade":"named-only","row":18,"section":"Link errors at run time","state":"To do"}
+{"doc":"software/kernel/ip35-halt-and-reset.md#what-decides-between-the-local-and-the-controller-form","grade":"named-only","row":19,"section":"What decides between the local and the controller form","state":"To do"}
+{"doc":"software/kernel/page-migration.md#hub-window-read-and-clear-sequence-acknowledge-and-re-arm","grade":"understood","row":20,"section":"Hub window: read and clear sequence, acknowledge and re-arm","state":"Done"}
+{"doc":"software/kernel/ip35-hub-errors.md#hub-programmed-io-windows","grade":"named-only","row":21,"section":"Hub programmed-I/O windows","state":"To do"}
+{"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":22,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
+{"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":23,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
+{"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":24,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#hub-widget-shutdown","grade":"named-only","row":25,"section":"Hub widget shutdown","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#hub-error-handling-in-the-ip35-kernel","grade":"named-only","row":26,"section":"Hub error handling in the IP35 kernel","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#hub-widget-shutdown","grade":"named-only","row":27,"section":"Hub widget shutdown","state":"To do"}
+{"doc":"software/kernel/page-migration.md#hub-window-read-and-clear-sequence-acknowledge-and-re-arm","grade":"named-only","row":28,"section":"Hub window: read and clear sequence, acknowledge and re-arm","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#hub-error-handling-in-the-ip35-kernel","grade":"named-only","row":29,"section":"Hub error handling in the IP35 kernel","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#hub-error-handling-in-the-ip35-kernel","grade":"named-only","row":32,"section":"Hub error handling in the IP35 kernel","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#hub-error-handling-in-the-ip35-kernel","grade":"named-only","row":33,"section":"Hub error handling in the IP35 kernel","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#hub-error-handling-in-the-ip35-kernel","grade":"named-only","row":34,"section":"Hub error handling in the IP35 kernel","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#hub-error-handling-in-the-ip35-kernel","grade":"named-only","row":35,"section":"Hub error handling in the IP35 kernel","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#hub-error-handling-in-the-ip35-kernel","grade":"named-only","row":36,"section":"Hub error handling in the IP35 kernel","state":"To do"}
+{"doc":"software/kernel/ip27-kernel-io.md#cache-error-handling","grade":"named-only","row":37,"section":"Cache error handling","state":"To do"}
+{"doc":"software/kernel/ip35-pci-bridge.md#crossbar-attach-and-links","grade":"named-only","row":39,"section":"Crossbar attach and links","state":"To do"}
+{"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"named-only","row":40,"section":"Bridge register accessors in the IP35 pcibr object","state":"To do"}
+{"doc":"software/kernel/ip35-pci-bridge.md#bridge-register-accessors-in-the-6522-ip35-pcibr-object","grade":"named-only","row":44,"section":"Bridge register accessors in the 6.5.22 IP35 pcibr object","state":"To do"}
+{"doc":"software/kernel/ip35-pci-bridge.md#bridge-attach","grade":"named-only","row":61,"section":"Bridge attach","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":62,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":63,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":64,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":65,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":66,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":67,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":68,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":69,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":70,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
+{"doc":"software/kernel/interrupts.md#choosing-a-target-processor","grade":"named-only","row":71,"section":"Choosing a target processor","state":"To do"}
+{"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":73,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
+{"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":74,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
+{"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":75,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
+{"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":76,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":77,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":86,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
+{"doc":"software/video/crime.md#identity-and-address-windows","grade":"named-only","row":91,"section":"Identity and address windows","state":"To do"}
+{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":92,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":94,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":96,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":97,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":98,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":99,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":100,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":101,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
+{"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":102,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
+{"doc":"software/kernel/interrupts.md#routines","grade":"named-only","row":103,"section":"Routines","state":"To do"}
+{"doc":"software/kernel/page-migration.md#hub-window-read-and-clear-sequence-acknowledge-and-re-arm","grade":"named-only","row":104,"section":"Hub window: read and clear sequence, acknowledge and re-arm","state":"To do"}
+{"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":107,"section":"QLogic SCSI controller","state":"To do"}
+{"doc":"software/kernel/ip27-kernel-io.md#node-driver-control-calls","grade":"named-only","row":108,"section":"Node driver control calls","state":"To do"}
+{"doc":"software/kernel/ip27-kernel-io.md#node-driver-control-calls","grade":"named-only","row":109,"section":"Node driver control calls","state":"To do"}
+{"doc":"software/kernel/ip27-driver-attach-interrupts.md#ioc3-ethernet-ip27-ef-driver","grade":"named-only","row":111,"section":"IOC3 Ethernet (IP27 `ef` driver)","state":"To do"}
+{"doc":"software/kernel/ip27-driver-attach-interrupts.md#ioc3-ethernet-ip27-ef-driver","grade":"named-only","row":114,"section":"IOC3 Ethernet (IP27 `ef` driver)","state":"To do"}
+{"doc":"software/kernel/ip27-kernel-io.md#ioc3-serial-and-router-set-up","grade":"named-only","row":117,"section":"IOC3 serial and router set-up","state":"To do"}
+{"doc":"software/kernel/ip27-driver-attach-interrupts.md#ioc3-ethernet-ip27-ef-driver","grade":"named-only","row":118,"section":"IOC3 Ethernet (IP27 `ef` driver)","state":"To do"}
+{"doc":"software/kernel/ip27-kernel-io.md#ioc3-serial-and-router-set-up","grade":"named-only","row":119,"section":"IOC3 serial and router set-up","state":"To do"}
+{"doc":"software/kernel/kernel-tracing-and-modules.md#hooks-on-the-system-call-path","grade":"named-only","row":120,"section":"Hooks on the system call path","state":"To do"}
+{"doc":"software/kernel/interrupts.md#choosing-a-target-processor","grade":"named-only","row":121,"section":"Choosing a target processor","state":"To do"}
+{"doc":"formats/klconfig/README.md#hub-slot-numbers-ip27","grade":"named-only","row":122,"section":"Hub slot numbers (IP27)","state":"To do"}
+{"doc":"formats/klconfig/README.md#node-numbering-at-boot","grade":"named-only","row":124,"section":"Node numbering at boot","state":"To do"}
+{"doc":"software/kernel/interrupts.md#routines","grade":"named-only","row":125,"section":"Routines","state":"To do"}
+{"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":126,"section":"QLogic SCSI controller","state":"To do"}
+{"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":128,"section":"QLogic SCSI controller","state":"To do"}
+{"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":129,"section":"QLogic SCSI controller","state":"To do"}
+{"doc":"software/kernel/ip27-kernel-io.md#ioc3-serial-and-router-set-up","grade":"named-only","row":131,"section":"IOC3 serial and router set-up","state":"To do"}
+{"doc":"software/kernel/page-migration.md#hub-window-read-and-clear-sequence-acknowledge-and-re-arm","grade":"understood","row":132,"section":"Hub window: read and clear sequence, acknowledge and re-arm","state":"Done"}
+{"doc":"software/kernel/ip27-kernel-io.md#ioc3-serial-and-router-set-up","grade":"named-only","row":133,"section":"IOC3 serial and router set-up","state":"To do"}
+{"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":134,"section":"QLogic SCSI controller","state":"To do"}
+{"doc":"software/kernel/ip27-kernel-io.md#crossbar-pci-window-and-router-state-helpers","grade":"named-only","row":135,"section":"Crossbar, PCI window and router state helpers","state":"To do"}
+{"doc":"software/kernel/ip27-kernel-io.md#node-driver-control-calls","grade":"named-only","row":136,"section":"Node driver control calls","state":"To do"}
+{"doc":"software/kernel/ip27-driver-attach-interrupts.md#ioc3-interrupt-dispatch","grade":"named-only","row":137,"section":"IOC3 interrupt dispatch","state":"To do"}
+{"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":138,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
+{"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":139,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
+{"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":140,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
+{"doc":"software/kernel/kernel-tracing-and-modules.md#reading-kernel-counters-from-user-space","grade":"named-only","row":141,"section":"Reading kernel counters from user space","state":"To do"}
+{"doc":"software/kernel/kernel-tracing-and-modules.md#reading-kernel-counters-from-user-space","grade":"named-only","row":143,"section":"Reading kernel counters from user space","state":"To do"}
+{"doc":"software/kernel/page-migration.md#hub-window-read-and-clear-sequence-acknowledge-and-re-arm","grade":"named-only","row":144,"section":"Hub window: read and clear sequence, acknowledge and re-arm","state":"To do"}
+{"doc":"software/kernel/page-migration.md#candidate-decode-and-dispatch","grade":"named-only","row":145,"section":"Candidate decode and dispatch","state":"To do"}
+{"doc":"software/kernel/ip27-kernel-io.md#ioc3-serial-and-router-set-up","grade":"named-only","row":146,"section":"IOC3 serial and router set-up","state":"To do"}
+{"doc":"formats/klconfig/README.md#early-platform-setup","grade":"named-only","row":147,"section":"Early platform setup","state":"To do"}
+{"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":148,"section":"QLogic SCSI controller","state":"To do"}
+{"doc":"software/kernel/ip27-kernel-io.md#node-driver-control-calls","grade":"named-only","row":149,"section":"Node driver control calls","state":"To do"}
+{"doc":"software/kernel/ip27-kernel-io.md#node-driver-control-calls","grade":"named-only","row":150,"section":"Node driver control calls","state":"To do"}
+{"doc":"software/kernel/page-migration.md#routines","grade":"named-only","row":156,"section":"Routines","state":"To do"}
+{"doc":"software/kernel/ip27-kernel-io.md#cache-error-handling","grade":"named-only","row":160,"section":"Cache error handling","state":"To do"}
+{"doc":"software/kernel/ip35-ioc3.md#keyboard-and-mouse-aliases","grade":"named-only","row":161,"section":"Keyboard and mouse aliases","state":"To do"}
+{"doc":"software/kernel/ip35-ioc3.md#ioc3-driver-routines-of-the-ip35-kernel","grade":"named-only","row":162,"section":"IOC3 driver routines of the IP35 kernel","state":"To do"}
+{"doc":"formats/nic_record/README.md#the-same-routines-in-the-6522-builds","grade":"named-only","row":164,"section":"The same routines in the 6.5.22 builds","state":"To do"}
+{"doc":"software/kernel/ip35-ioc3.md#ioc3-driver-routines-of-the-ip35-kernel","grade":"named-only","row":166,"section":"IOC3 driver routines of the IP35 kernel","state":"To do"}
+{"doc":"software/kernel/ip35-ioc3.md#ioc3-driver-routines-of-the-ip35-kernel","grade":"named-only","row":167,"section":"IOC3 driver routines of the IP35 kernel","state":"To do"}
+{"doc":"software/kernel/ip35-ioc3.md#ioc3-driver-routines-of-the-ip35-kernel","grade":"named-only","row":168,"section":"IOC3 driver routines of the IP35 kernel","state":"To do"}
+{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":170,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}

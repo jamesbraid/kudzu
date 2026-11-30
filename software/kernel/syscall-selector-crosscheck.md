@@ -1,6 +1,6 @@
 # Cross-check of the syscall and syssgi tables against public lists
 
-`retools/tools/syscall_table.py` and `retools/tools/syssgi_selectors.py` read the tables from the linked 6.5.30 kernels (IP27, IP30, IP35). Every row in [syscalls.tsv](../../generated/inventory/syscalls.tsv) and [selectors.tsv](../../generated/inventory/selectors.tsv) comes from the kernel image. The public lists below are used only to check numbering. A disagreement is a finding to explain, not a correction of the kernel's row.
+`retools/tools/syscall_table.py` and `retools/tools/syssgi_selectors.py` read the tables from the linked 6.5.30 kernels (IP27, IP30, IP35). Every row in [syscalls.jsonl](../../generated/inventory/syscalls.jsonl) and [selectors.jsonl](../../generated/inventory/selectors.jsonl) comes from the kernel image. The public lists below are used only to check numbering. A disagreement is a finding to explain, not a correction of the kernel's row.
 
 Public sources (copies are not kept in this repository):
 

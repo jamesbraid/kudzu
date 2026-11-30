@@ -1,0 +1,7 @@
+{"_names":["pcibr_ioctl"],"binaries":1,"evidence":"handled","example":"6.5.30/unix.IP27:pcibr_ioctl","handler":"pcibr_ioctl","hex":"0x6701","number":26369,"senders":"","table":""}
+{"_names":["pcibr_ioctl"],"binaries":1,"evidence":"handled","example":"6.5.30/unix.IP27:pcibr_ioctl","handler":"pcibr_ioctl","hex":"0x6702","number":26370,"senders":"","table":""}
+{"_names":["pcibr_ioctl"],"binaries":1,"evidence":"handled","example":"6.5.30/unix.IP27:pcibr_ioctl","handler":"pcibr_ioctl","hex":"0x7001","number":28673,"senders":"","table":""}
+{"_names":["pcibr_ioctl"],"binaries":1,"evidence":"handled","example":"6.5.30/unix.IP27:pcibr_ioctl","handler":"pcibr_ioctl","hex":"0x7002","number":28674,"senders":"","table":""}
+{"_names":["pcibr_ioctl"],"binaries":1,"evidence":"handled","example":"6.5.30/unix.IP27:pcibr_ioctl","handler":"pcibr_ioctl","hex":"0x7003","number":28675,"senders":"","table":""}
+{"_names":["scsiha_ioctl"],"binaries":1,"evidence":"handled","example":"6.5.30/unix.IP27:scsiha_ioctl","handler":"scsiha_ioctl","hex":"0x7306","number":29446,"senders":"","table":""}
+{"_names":["scsiha_ioctl"],"binaries":1,"evidence":"handled","example":"6.5.30/unix.IP27:scsiha_ioctl","handler":"scsiha_ioctl","hex":"0x7321","number":29473,"senders":"","table":""}

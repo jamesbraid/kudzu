@@ -4,10 +4,10 @@
 Usage: tools/version_table_diff.py [--out generated/inventory/version-table-diff.tsv]
 
 Run it from the repository root, inside the toolchain container (retools/tools/re-run python3
-tools/version_table_diff.py), after retools/tools/kudzu/os_tables.py has written syscalls.tsv and
-selectors.tsv for both releases. The argument-table bytes are read from root/<release>/unix.IPnn.
+tools/version_table_diff.py), after retools/tools/kudzu/os_tables.py has written syscalls.jsonl and
+selectors.jsonl for both releases. The argument-table bytes are read from root/<release>/unix.IPnn.
 
-Inputs: generated/inventory/syscalls.tsv, generated/inventory/selectors.tsv, generated/version-diffs-queue.tsv
+Inputs: generated/inventory/syscalls.jsonl, generated/inventory/selectors.jsonl, generated/version-diffs-queue.tsv
 (the per-routine classes of the linked kernels, written by the version-diffs pass, not by a script
 in this repository) and the two kernels of each platform.
 
@@ -60,6 +60,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(REPO, 'retools', 'tools'))  # syscall_table
+import inventory_io  # noqa: E402
 
 KERNELS = ('unix.IP27', 'unix.IP30', 'unix.IP35')
 RELEASES = ('6.5.22', '6.5.30')
@@ -72,13 +73,18 @@ def read_tsv(path):
         return list(csv.DictReader(f, delimiter='\t'))
 
 
+def read_inventory(path):
+    """Rows of a JSONL table with every cell a string, as read_tsv gives them."""
+    return [{k: str(v) for k, v in r.items()} for r in inventory_io.read_jsonl(path)]
+
+
 def split_binary(value):
     rel, kern = value.split('/')
     return rel, kern
 
 
 def system_calls(rows):
-    """{(kernel, table): {release: {number: row}}} from generated/inventory/syscalls.tsv."""
+    """{(kernel, table): {release: {number: row}}} from generated/inventory/syscalls.jsonl."""
     out = collections.defaultdict(lambda: collections.defaultdict(dict))
     for r in rows:
         rel, kern = split_binary(r['binary'])
@@ -87,7 +93,7 @@ def system_calls(rows):
 
 
 def selectors(rows):
-    """{kernel: {release: {selector: row}}} from generated/inventory/selectors.tsv."""
+    """{kernel: {release: {selector: row}}} from generated/inventory/selectors.jsonl."""
     out = collections.defaultdict(lambda: collections.defaultdict(dict))
     for r in rows:
         rel, kern = split_binary(r['binary'])
@@ -242,8 +248,8 @@ def main():
     if '--out' in sys.argv:
         out = sys.argv[sys.argv.index('--out') + 1]
     inv = os.path.join(REPO, 'generated', 'inventory')
-    sc = system_calls(read_tsv(os.path.join(inv, 'syscalls.tsv')))
-    se = selectors(read_tsv(os.path.join(inv, 'selectors.tsv')))
+    sc = system_calls(read_inventory(os.path.join(inv, 'syscalls.jsonl')))
+    se = selectors(read_inventory(os.path.join(inv, 'selectors.jsonl')))
     queue = queue_classes(read_tsv(os.path.join(REPO, 'generated', 'version-diffs-queue.tsv')))
     rows = diff_system_calls(sc, queue, make_reader()) + diff_selectors(se)
     write(out, rows)

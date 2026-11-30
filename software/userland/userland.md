@@ -1,6 +1,6 @@
 # IRIX 6.5.30 base user-space programs
 
-One entry per shipped program: the installed path, the package it installs from, what kind of program it is, the kernel and device interfaces its imports and strings name, and a one-line role. The programs are the 6.5.30 system daemons and commands under `sbin/`, `usr/etc/`, `usr/sbin/` and `usr/cluster/bin/`. They are listed in the inventory as the `userland-base` group, out of scope for now (see [scope.tsv](../../generated/inventory/scope.tsv)).
+One entry per shipped program: the installed path, the package it installs from, what kind of program it is, the kernel and device interfaces its imports and strings name, and a one-line role. The programs are the 6.5.30 system daemons and commands under `sbin/`, `usr/etc/`, `usr/sbin/` and `usr/cluster/bin/`. They are listed in the inventory as the `userland-base` group, out of scope for now (see [scope.jsonl](../../generated/inventory/scope.jsonl)).
 
 ## How the entries were made
 

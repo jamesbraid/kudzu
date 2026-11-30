@@ -32,7 +32,7 @@ On IP27 the kernel moves pages on its own: a hub interrupt (level 3, "Migration"
 - `per_hub_init` (`6.5.30/unix.IP35`, address 0xc00000000004e31c, 612 bytes) calls `intr_reserve_hardwired`, `hub_error_init`, `install_eccintr`, `protect_hub_calias` and `hub_rtc_init`, and no migration routine. Established.
 - `per_hub_init` (`6.5.30/unix.IP27`, address 0xc000000000026acc, 1000 bytes) makes the same five calls, plus `hub_setup_kick` and `hub_init_ifdr_war`, and, after `hub_rtc_init`, calls `hub_migrintr_init` (call at 0xc000000000026de0), which connects interrupt level 3 to `migr_intr_handler`. Established.
 
-The shipped 6.5.30 IP35 kernel does not link `hub_migrintr_init`, `migr_intr_handler`, `migr_manager`, `migr_start`, the `migr_refcnt_*` family or `mem_tick`: none of those names is in the IP35 symbol table or its debug information ([inventory/functions.tsv](../../generated/inventory/functions.tsv)). Established.
+The shipped 6.5.30 IP35 kernel does not link `hub_migrintr_init`, `migr_intr_handler`, `migr_manager`, `migr_start`, the `migr_refcnt_*` family or `mem_tick`: none of those names is in the IP35 symbol table or its debug information ([inventory/functions.jsonl](../../generated/inventory/functions.jsonl)). Established.
 
 The hardwired interrupt table of the IP35 kernel (`hardwired_intr`, 0xc000000001531598, 416 bytes) still reserves level 3 with the name "Migration" and the threaded-handler flag 0x8, as on IP27 ([interrupts.md](interrupts.md)). The reservation alone does not connect a handler; the connect call is the one IP35 lacks. No routine in the IP35 kernel connects a handler to level 3 ([The migration interrupt](#the-migration-interrupt)). Established.
 
@@ -345,7 +345,7 @@ The tuning command `systune` is not in `root/6.5.30`, so how these values are ch
 | Policy service routines | destroy, name, record, and the same invalid-code arm | the same |
 | `numa_tune` | quiesces and restarts the tick on write | no tick calls |
 
-The 6.5.22 kernels for the two machines have the same function-name pattern: IP27 has `migr_manager` and `migr_start`, IP35 has neither, and both have `migr_xface_migrate` and `coalesced` ([inventory/functions.tsv](../../generated/inventory/functions.tsv); names only, bodies not compared). The IP30 kernel has 18 `migr_` routines and no `migr_manager` or `migr_start`; it is outside this page.
+The 6.5.22 kernels for the two machines have the same function-name pattern: IP27 has `migr_manager` and `migr_start`, IP35 has neither, and both have `migr_xface_migrate` and `coalesced` ([inventory/functions.jsonl](../../generated/inventory/functions.jsonl); names only, bodies not compared). The IP30 kernel has 18 `migr_` routines and no `migr_manager` or `migr_start`; it is outside this page.
 
 ## Cross-partition communication on IP35
 
@@ -422,7 +422,7 @@ So a remote attach is genuine shared memory: loads and stores reach the owner's 
 `syssgi` selector 196 passes `xpmem_copy` seven words read from its argument block: the low word at +12 (a 32-bit id), the doublewords at +16, +32, +40 and +56, and the low words at +28 and +52 (0xc0000000002e20d8 to 0xc0000000002e20f4). `xpmem_copy` returns early with an error when the doubleword from +40 is zero; a result of -1 makes `syssgi` store 1 in the return value and report success. What each word means is **unknown**: no names reach the debug information and the body was not read for roles.
 - `xpmem_partition_up` (`6.5.30/unix.IP35`, address 0xc0000000000ed02c, 476 bytes) allocates a per-partition record and, for a remote partition, calls `xpc_connect` (call at 0xc0000000000ed19c); `xpmem_partition_down` (0xc0000000000ed208, 224 bytes) and `xpmem_disconnect` (0xc0000000000ed2e8, 744 bytes) tear segments down when a partition goes away. Established.
 
-The `xpmem` device is not linked in the shipped 6.5.30 IP27 kernel (no `xpmem_*` routine; only the stub archive is shipped for IP27, IP30 and IP32). The IP35 6.5.22 kernel has 71 `xpmem_*` routines by name, so the pattern is the same there ([inventory/functions.tsv](../../generated/inventory/functions.tsv); names only).
+The `xpmem` device is not linked in the shipped 6.5.30 IP27 kernel (no `xpmem_*` routine; only the stub archive is shipped for IP27, IP30 and IP32). The IP35 6.5.22 kernel has 71 `xpmem_*` routines by name, so the pattern is the same there ([inventory/functions.jsonl](../../generated/inventory/functions.jsonl); names only).
 
 ### Message device and network interface
 

@@ -4,7 +4,7 @@ This repository documents how IRIX 6.5.30 and 6.5.22 work, from the shipped bina
 
 ## 1. Scope
 
-The long-term scope is all of IRIX and its add-ons: the full kernel, CXFS, ONC RPC and NFS, the base applications and libraries. The inventory may list every binary of the releases so it can grow to that. **In scope now** is the whole kernel: the linked kernels (`unix.IP27`, `unix.IP30`, `unix.IP35`) and every object of the platform boot directories, hardware-facing subsystems first (PROM interface, KLCONFIG, hardware graph, interrupts, NUMA and memory, topology checks, device attach), then the generic kernel. The rule for each binary group is in [tools/config/scope.json](tools/config/scope.json), reported in [generated/inventory/scope.tsv](generated/inventory/scope.tsv).
+The long-term scope is all of IRIX and its add-ons: the full kernel, CXFS, ONC RPC and NFS, the base applications and libraries. The inventory may list every binary of the releases so it can grow to that. **In scope now** is the whole kernel: the linked kernels (`unix.IP27`, `unix.IP30`, `unix.IP35`) and every object of the platform boot directories, hardware-facing subsystems first (PROM interface, KLCONFIG, hardware graph, interrupts, NUMA and memory, topology checks, device attach), then the generic kernel. The rule for each binary group is in [tools/config/scope.json](tools/config/scope.json), reported in [generated/inventory/scope.jsonl](generated/inventory/scope.jsonl).
 
 User-space binaries and optional subsystems are out of scope **for now**: they stay in the inventory as `out` and move in when a rule in `scope.json` changes. A function, structure or call site that matches an in-scope rule counts toward the finish line in section 6; one that does not is still listed so the totals stay honest. Platforms: IP27 (Origin 200/2000, Onyx2), IP30 (Octane), IP35 (Origin 300/350, Onyx 300/350) and IP32 (O2) where the media has them. 6.5.30 is the primary release; 6.5.22 has its kernel object archives, its linked IP27, IP30 and IP35 kernels and the userland set that the file list lists, in `root/` too ([references/irix-files.md](references/irix-files.md), [COVERAGE.md](COVERAGE.md)). A fact from one release or platform does not fill a gap in another.
 
@@ -31,7 +31,7 @@ The shipped binaries are the target. The public IRIX 6.5.7m tree (`references/co
 
 ## 4. Tools
 
-Everything runs in the container built from `retools/tools/Containerfile`; [tools/README.md](tools/README.md) has the commands: `retools/tools/re-run`, the Ghidra image and `--ghidra-export`, the inventory and the copy check. The image holds MIPS binutils, dwarfdump, pyelftools, capstone, unicorn and spimdisasm. Tables are generated and never edited by hand: `binaries.tsv`, `functions.tsv`, `ioctls.tsv` from `retools/tools/inventory.py` (settings in `tools/config/inventory-config.json`; its `docs.prose` list is the reading order, and when two pages describe one item the first read is the one a row cites); `syscalls.tsv`, `structs.tsv`, `panics.tsv`, `selectors.tsv`, `formats.tsv`, `summary-os.tsv` from `retools/tools/kudzu/os_tables.py`; `scope.tsv` and `summary.tsv` from the scope rules, reporting the in-scope rule per group and the in-scope and out-of-scope counts. `gen-scope.py` writes part of `inventory-config.json` from `scope.json`, and `tools/gen-hw-windows.py` writes part of it from `hw-windows.json`. A new page under `software/kernel/`, `software/userland/` or `software/video/` is picked up by the globs at the end of `docs.prose`.
+Everything runs in the container built from `retools/tools/Containerfile`; [tools/README.md](tools/README.md) has the commands: `retools/tools/re-run`, the Ghidra image and `--ghidra-export`, the inventory and the copy check. The image holds MIPS binutils, dwarfdump, pyelftools, capstone, unicorn and spimdisasm. Tables are generated and never edited by hand: `binaries.jsonl`, `functions.jsonl`, `ioctls.jsonl` from `retools/tools/inventory.py` (settings in `tools/config/inventory-config.json`; its `docs.prose` list is the reading order, and when two pages describe one item the first read is the one a row cites); `syscalls.jsonl`, `structs.jsonl`, `panics.jsonl`, `selectors.jsonl`, `formats.jsonl`, `summary-os.jsonl` from `retools/tools/kudzu/os_tables.py`; `scope.jsonl` and `summary.json` from the scope rules, reporting the in-scope rule per group and the in-scope and out-of-scope counts. `gen-scope.py` writes part of `inventory-config.json` from `scope.json`, and `tools/gen-hw-windows.py` writes part of it from `hw-windows.json`. A new page under `software/kernel/`, `software/userland/` or `software/video/` is picked up by the globs at the end of `docs.prose`.
 
 ## 5. Checks before every push
 
@@ -61,6 +61,28 @@ Reset values: `established` when the source states a power-on default or PROM co
 
 Full text and the checks that enforce it: `retools/tools/README-analysis.md#evidence-order`.
 
+## Inventory status
+
+- Never edit anything under `generated/inventory/`, nor the `inventory:` and `re-status:` blocks of
+  `COVERAGE.md` and `README.md`. They are generated. Fix the page or header, then regenerate.
+- Before pushing a change to a page or header, run `retools/tools/re-run python3 retools/tools/inventory.py
+  status` (no `root/` needed) and commit what it changes in the same commit as the page.
+- Rebuild the checklist with `retools/tools/re-run python3 retools/tools/inventory.py checklist` (needs
+  `root/`) only when `inventory.py checklist --check` says it is stale: you changed the binaries, the inventory
+  config, a header or table the config names, a family block's pattern, or retools' `inventory.py`.
+  Commit the rebuilt files with that change.
+- To do: no entry explains the row, or an entry only names it. Partial: an entry says where it is but not
+  what it does. Done: an entry states its role and effect with a derivation of its own, or says no shipped
+  software depends on it.
+- The README block is produced by `inventory.py status` from `generated/inventory/summary.json`, between
+  `<!-- re-status:begin -->` and `<!-- re-status:end -->`. If a README has no markers, status inserts them after
+  the first paragraph.
+- When CI fails the status check: run `inventory.py status` locally and commit the result. If it says the
+  checklist is stale, run `inventory.py checklist --check` to see which part changed and rebuild the checklist.
+  A sibling pinned at a commit with no `roles.json` is skipped and named in the README; once that sibling has
+  landed one, run `inventory.py status --update-pins` to turn the cross-check on. Never rebase around a
+  generated file: take either side and regenerate.
+
 ## Where new work goes
 
 There is no `evidence/` directory. File each page by what it is about:
@@ -73,7 +95,7 @@ There is no `evidence/` directory. File each page by what it is about:
 - `references/`: what we hold and cite: binary, PROM and firmware lists with checksums, scope lists, source lists.
   Code submodules stay under `references/code/`.
 - `generated/`: tool output that is regenerated and never hand-edited (`generated/inventory/`, diff tables, symbol
-  tables, register output). Hand-kept audit tables sit in `generated/inventory/audits.tsv` by exception.
+  tables, register output). Hand-kept audit tables sit in `generated/inventory/audits.jsonl` by exception.
 - `COVERAGE.md` at the root: progress tallies. The inventory block in it is rewritten by `retools/tools/inventory.py`.
 - `questions/`: open questions.
 
