@@ -10,10 +10,10 @@ User-space binaries and optional subsystems are out of scope **for now**: they s
 
 ## 2. Evidence
 
-The shipped binaries are the target. The public IRIX 6.5.7m tree (`references/code/irix-657m-src`) and the other trees in [references/documents/published-sources.md](references/documents/published-sources.md) rank under the order at the end of this file. A fact the source tree defines is established and cited by path; where a shipped binary confirms it, cite the binary too, at an address, offset or symbol. The trees differ from the shipped releases, so cite the release a source fact was read from.
+The shipped binaries are the target. The public IRIX 6.5.7m tree (`references/code/irix-657m-src`) and the other trees in [references/documents/published-sources.md](references/documents/published-sources.md) rank under the order at the end of this file. A fact the source tree defines is established; where a shipped binary confirms it, cite the binary too, at an address, offset or symbol. The trees differ from the shipped releases, so cite the release a source fact was read from.
 
 - Grade every finding **established** (read in full: the whole function body, table or section, cited by binary and address), **inferred** (say the reasoning) or **unknown**. Unlabelled means unknown. Never reword an entry to change its grade.
-- Write findings in your own words. No source text, comments or internal identifiers from any source tree go into the repository. Cite a source path as evidence; do not copy the tree's layout. Symbol names in the shipped binaries' own tables or debug information, and names in published headers and manuals, are fine.
+- Write findings in your own words. No source text, comments or source file names and paths from any source tree go into the repository (names from the IRIX source itself are fine; see `retools/docs/irix-source.md`). Cite a source path as evidence; do not copy the tree's layout. Symbol names in the shipped binaries' own tables or debug information, and names in published headers and manuals, are fine.
 - There is no exposure or provenance record here. The guard is the copy check in section 5.
 - A fact that no software reveals is labelled "unknown: no shipped software or published source depends on it", with the routes tried.
 - Do not commit proprietary binaries, whole-file disassembly or source. Short instruction sequences and tables derived from binaries are fine.
@@ -51,7 +51,7 @@ Commit small and often, straight to `main`. Subjects are lowercase, component-pr
 
 For a register or behaviour fact, take it from the highest source that states it and grade it by that source:
 
-1. IRIX source (public `irix-657m-src` tree): read it, write the fact in your own words, never copy source text, cite the path in the tree. A fact it defines is `established`.
+1. IRIX source (public `irix-657m-src` tree): read it, write the fact in your own words, use its names, never copy source text or name its files. A fact it defines is `established`. The rules: `retools/docs/irix-source.md`.
 2. Shipped binaries (PROMs, kernels, libraries): confirm the source matches what shipped, and the release differences (6.5.7 source, 6.5.22 and 6.5.30 binaries).
 3. Public Linux, OpenBSD and NetBSD headers and drivers: `established` once the IRIX source confirms them.
 4. Published SGI and vendor manuals.
