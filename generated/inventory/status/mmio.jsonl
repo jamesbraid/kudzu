@@ -13,7 +13,7 @@
 {"doc":"software/kernel/ip35-hub-errors.md#hub-widget-shutdown","grade":"named-only","row":17,"section":"Hub widget shutdown","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#link-errors-at-run-time","grade":"named-only","row":18,"section":"Link errors at run time","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#what-decides-between-the-local-and-the-controller-form","grade":"named-only","row":19,"section":"What decides between the local and the controller form","state":"To do"}
-{"doc":"software/kernel/page-migration.md#hub-window-read-and-clear-sequence-acknowledge-and-re-arm","grade":"understood","row":20,"section":"Hub window: read and clear sequence, acknowledge and re-arm","state":"Done"}
+{"doc":"software/kernel/interrupts.md#ip35-differences","grade":"named-only","row":20,"section":"IP35 differences","state":"To do"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-programmed-io-windows","grade":"named-only","row":21,"section":"Hub programmed-I/O windows","state":"To do"}
 {"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":22,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
 {"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":23,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
@@ -78,7 +78,7 @@
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":128,"section":"QLogic SCSI controller","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":129,"section":"QLogic SCSI controller","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#ioc3-serial-and-router-set-up","grade":"named-only","row":131,"section":"IOC3 serial and router set-up","state":"To do"}
-{"doc":"software/kernel/page-migration.md#hub-window-read-and-clear-sequence-acknowledge-and-re-arm","grade":"understood","row":132,"section":"Hub window: read and clear sequence, acknowledge and re-arm","state":"Done"}
+{"doc":"software/kernel/interrupts.md#ip35-differences","grade":"named-only","row":132,"section":"IP35 differences","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#ioc3-serial-and-router-set-up","grade":"named-only","row":133,"section":"IOC3 serial and router set-up","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#qlogic-scsi-controller","grade":"named-only","row":134,"section":"QLogic SCSI controller","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#crossbar-pci-window-and-router-state-helpers","grade":"named-only","row":135,"section":"Crossbar, PCI window and router state helpers","state":"To do"}

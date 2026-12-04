@@ -8691,7 +8691,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":21692,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":21693,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":21694,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":21695,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":21695,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":21696,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":21697,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":21698,"section":"","state":"To do"}
@@ -15399,7 +15399,7 @@
 {"doc":"","grade":"named-only","row":30489,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":30490,"section":"","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":30491,"section":"B. Where it lives","state":"To do"}
-{"doc":"software/kernel/namespace-dispatch.md#a-dispatch-a-direct-scan-of-a-global-table-only-the-matched-entry-is-vectored","grade":"named-only","row":30492,"section":"A. Dispatch: a direct scan of a global table; only the matched entry is vectored","state":"To do"}
+{"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"located","row":30492,"section":"B. Where it lives","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":30493,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":30494,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":30495,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -19274,7 +19274,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":34454,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":34455,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":34456,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":34457,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":34457,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":34458,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":34459,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":34460,"section":"","state":"To do"}
@@ -26362,7 +26362,7 @@
 {"doc":"","grade":"named-only","row":43598,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43599,"section":"","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":43600,"section":"B. Where it lives","state":"To do"}
-{"doc":"software/kernel/namespace-dispatch.md#a-dispatch-a-direct-scan-of-a-global-table-only-the-matched-entry-is-vectored","grade":"named-only","row":43601,"section":"A. Dispatch: a direct scan of a global table; only the matched entry is vectored","state":"To do"}
+{"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"located","row":43601,"section":"B. Where it lives","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":43602,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":43603,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":43604,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -30742,7 +30742,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":48422,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":48423,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":48424,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":48425,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":48425,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48426,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48427,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48428,"section":"","state":"To do"}
@@ -38116,7 +38116,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59001,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59002,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":59003,"section":"B. Where it lives","state":"To do"}
-{"doc":"software/kernel/namespace-dispatch.md#a-dispatch-a-direct-scan-of-a-global-table-only-the-matched-entry-is-vectored","grade":"named-only","row":59004,"section":"A. Dispatch: a direct scan of a global table; only the matched entry is vectored","state":"To do"}
+{"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"located","row":59004,"section":"B. Where it lives","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59005,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":59006,"section":"Packet filtering","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":59007,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -41595,7 +41595,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":64174,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":64175,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":64176,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":64177,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":64177,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":64178,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":64179,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":64180,"section":"","state":"To do"}
@@ -49191,7 +49191,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75597,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":75598,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":75599,"section":"B. Where it lives","state":"To do"}
-{"doc":"software/kernel/namespace-dispatch.md#a-dispatch-a-direct-scan-of-a-global-table-only-the-matched-entry-is-vectored","grade":"named-only","row":75600,"section":"A. Dispatch: a direct scan of a global table; only the matched entry is vectored","state":"To do"}
+{"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"located","row":75600,"section":"B. Where it lives","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":75601,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":75602,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":75603,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -52667,7 +52667,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":80165,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#thread-control-and-scheduling-selectors","grade":"named-only","row":80166,"section":"Thread control and scheduling selectors","state":"To do"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":80168,"section":"1-Wire primitives","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.30-nic.o.md#readings-6530usrcpusysgenip27bootnico","grade":"understood","row":80169,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/nic.o`","state":"Done"}
+{"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":80169,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":80170,"section":"1-Wire primitives","state":"Done"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":80171,"section":"1-Wire primitives","state":"Done"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":80172,"section":"1-Wire primitives","state":"Done"}
@@ -54092,7 +54092,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":81869,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":81870,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":81871,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":81872,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":81872,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":81873,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":81874,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":81875,"section":"","state":"To do"}
@@ -66502,7 +66502,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":99479,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":99480,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":99481,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":99482,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":99482,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":99483,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":99484,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":99485,"section":"","state":"To do"}
@@ -77148,7 +77148,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":114842,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":114843,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":114844,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":114845,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":114845,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":114846,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":114847,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":114848,"section":"","state":"To do"}
@@ -87928,7 +87928,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":129721,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":129722,"section":"","state":"To do"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":129729,"section":"1-Wire primitives","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.30-nic.o.md#readings-6530usrcpusysgenip27bootnico","grade":"understood","row":129730,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/nic.o`","state":"Done"}
+{"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":129730,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":129731,"section":"1-Wire primitives","state":"Done"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":129732,"section":"1-Wire primitives","state":"Done"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":129733,"section":"1-Wire primitives","state":"Done"}
@@ -87951,7 +87951,7 @@
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":129750,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":129751,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":129752,"section":"Other builds","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":129753,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":129753,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":129754,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":129755,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":129756,"section":"Other builds","state":"Done"}
@@ -89436,7 +89436,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":131831,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":131832,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":131833,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":131834,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":131834,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":131835,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":131836,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":131837,"section":"","state":"To do"}
@@ -102619,7 +102619,7 @@
 {"doc":"","grade":"named-only","row":196911,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":196912,"section":"","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":196913,"section":"B. Where it lives","state":"To do"}
-{"doc":"software/kernel/namespace-dispatch.md#a-dispatch-a-direct-scan-of-a-global-table-only-the-matched-entry-is-vectored","grade":"named-only","row":196914,"section":"A. Dispatch: a direct scan of a global table; only the matched entry is vectored","state":"To do"}
+{"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"located","row":196914,"section":"B. Where it lives","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":196915,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":196916,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":196917,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -106585,7 +106585,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":201080,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":201081,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":201082,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":201083,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":201083,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201084,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201085,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201086,"section":"","state":"To do"}
@@ -112819,7 +112819,7 @@
 {"doc":"","grade":"named-only","row":209617,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":209618,"section":"","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":209619,"section":"B. Where it lives","state":"To do"}
-{"doc":"software/kernel/namespace-dispatch.md#a-dispatch-a-direct-scan-of-a-global-table-only-the-matched-entry-is-vectored","grade":"named-only","row":209620,"section":"A. Dispatch: a direct scan of a global table; only the matched entry is vectored","state":"To do"}
+{"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"located","row":209620,"section":"B. Where it lives","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":209621,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":209622,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":209623,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -116850,7 +116850,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":213885,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":213886,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":213887,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":213888,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":213888,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":213889,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":213890,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":213891,"section":"","state":"To do"}
@@ -124052,7 +124052,7 @@
 {"doc":"","grade":"named-only","row":223634,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223635,"section":"","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#c-shared-memory-scoping-by-key-and-by-id-without-touching-attach","grade":"understood","row":223636,"section":"C. Shared memory: scoping by key and by id, without touching attach","state":"Done"}
-{"doc":"software/kernel/namespace-dispatch.md#a-dispatch-a-direct-scan-of-a-global-table-only-the-matched-entry-is-vectored","grade":"named-only","row":223637,"section":"A. Dispatch: a direct scan of a global table; only the matched entry is vectored","state":"To do"}
+{"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"located","row":223637,"section":"B. Where it lives","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":223638,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":223639,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":223640,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -128502,7 +128502,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":228864,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":228865,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":228866,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":228867,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":228867,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":228868,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":228869,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":228870,"section":"","state":"To do"}
@@ -136649,7 +136649,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241649,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":241650,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":241651,"section":"B. Where it lives","state":"To do"}
-{"doc":"software/kernel/namespace-dispatch.md#a-dispatch-a-direct-scan-of-a-global-table-only-the-matched-entry-is-vectored","grade":"named-only","row":241652,"section":"A. Dispatch: a direct scan of a global table; only the matched entry is vectored","state":"To do"}
+{"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"located","row":241652,"section":"B. Where it lives","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":241653,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":241654,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":241655,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -140128,7 +140128,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":246271,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#thread-control-and-scheduling-selectors","grade":"named-only","row":246272,"section":"Thread control and scheduling selectors","state":"To do"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":246274,"section":"1-Wire primitives","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.30-nic.o.md#readings-6530usrcpusysgenip27bootnico","grade":"understood","row":246275,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/nic.o`","state":"Done"}
+{"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":246275,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":246276,"section":"1-Wire primitives","state":"Done"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":246277,"section":"1-Wire primitives","state":"Done"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":246278,"section":"1-Wire primitives","state":"Done"}
@@ -141495,7 +141495,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":247947,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":247948,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":247949,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":247950,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":247950,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":247951,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":247952,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":247953,"section":"","state":"To do"}
@@ -153970,7 +153970,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":266522,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":266523,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":266524,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":266525,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":266525,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":266526,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":266527,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":266528,"section":"","state":"To do"}
@@ -161609,7 +161609,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":278569,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":278570,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":278571,"section":"B. Where it lives","state":"To do"}
-{"doc":"software/kernel/namespace-dispatch.md#a-dispatch-a-direct-scan-of-a-global-table-only-the-matched-entry-is-vectored","grade":"named-only","row":278572,"section":"A. Dispatch: a direct scan of a global table; only the matched entry is vectored","state":"To do"}
+{"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"located","row":278572,"section":"B. Where it lives","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":278573,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":278574,"section":"Packet filtering","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":278575,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -165232,7 +165232,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":283718,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":283719,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":283720,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":283721,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":283721,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":283722,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":283723,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":283724,"section":"","state":"To do"}
@@ -176820,7 +176820,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":301076,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":301077,"section":"","state":"To do"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":301084,"section":"1-Wire primitives","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.30-nic.o.md#readings-6530usrcpusysgenip27bootnico","grade":"understood","row":301085,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP27boot/nic.o`","state":"Done"}
+{"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":301085,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":301086,"section":"1-Wire primitives","state":"Done"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":301087,"section":"1-Wire primitives","state":"Done"}
 {"doc":"formats/nic_record/README.md#1-wire-primitives","grade":"understood","row":301088,"section":"1-Wire primitives","state":"Done"}
@@ -176843,7 +176843,7 @@
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":301105,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":301106,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":301107,"section":"Other builds","state":"Done"}
-{"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":301108,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":301108,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":301109,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":301110,"section":"Other builds","state":"Done"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":301111,"section":"Other builds","state":"Done"}
@@ -178269,7 +178269,7 @@
 {"doc":"software/kernel/hollywood-dsp-driver.md#what-libaudio-opens","grade":"named-only","row":303030,"section":"What libaudio opens","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":303031,"section":"The call families asked about","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#5-other-things-that-move-rewrite-or-remap-code-pages-relevant-to-anything-keyed-by-physical-page","grade":"named-only","row":303032,"section":"5. Other things that move, rewrite or remap code pages (relevant to anything keyed by physical page)","state":"To do"}
-{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"named-only","row":303033,"section":"Every caller of a page mover","state":"To do"}
+{"doc":"software/kernel/page-migration.md#every-caller-of-a-page-mover","grade":"located","row":303033,"section":"Every caller of a page mover","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303034,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303035,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303036,"section":"","state":"To do"}
