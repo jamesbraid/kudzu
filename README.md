@@ -12,14 +12,14 @@ Done is a role written, graded and cited; Partial is located but not yet explain
 | Table | Rows | To do | Partial | Done | % Done | Copies |
 |---|---:|---:|---:|---:|---:|---:|
 | binaries | 7737 | 7735 | 1 | 1 | 0.0 | - |
-| functions | 125400 | 110228 | 13153 | 2019 | 1.6 | 242521 (3039) |
+| functions | 199398 | 184224 | 13155 | 2019 | 1.0 | 328235 (3039) |
 | mmio | 176 | 174 | 0 | 2 | 1.1 | - |
 | tokens | 0 | 0 | 0 | 0 | 0.0 | - |
 | ioctls | 7 | 0 | 5 | 2 | 28.6 | - |
 | ucode | 0 | 0 | 0 | 0 | 0.0 | - |
 | spec-registers | 0 | 0 | 0 | 0 | 0.0 | - |
 
-Checklist key `a51db8975942` (7737 files in scope); cross-workspace check: crime c7dde701b41d, skipped chips: no roles.json at c553b029759e.
+Checklist key `5cffbe65c069` (7737 files in scope); cross-workspace check: crime c7dde701b41d, skipped chips: no roles.json at c553b029759e.
 <!-- re-status:end -->
 
 Worked out from the shipped kernels (`unix.IP27`, `unix.IP30`, `unix.IP35` and the boot objects), the public
