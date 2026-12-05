@@ -190,6 +190,7 @@
 {"doc":"","grade":"named-only","row":1299,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1301,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1303,"section":"","state":"To do"}
+{"doc":"COVERAGE.md#audited","grade":"named-only","row":1319,"section":"Audited","state":"To do"}
 {"doc":"","grade":"named-only","row":1322,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1344,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1360,"section":"","state":"To do"}
@@ -1066,6 +1067,7 @@
 {"doc":"","grade":"named-only","row":9440,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":9453,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":9455,"section":"","state":"To do"}
+{"doc":"COVERAGE.md#audited","grade":"named-only","row":9458,"section":"Audited","state":"To do"}
 {"doc":"","grade":"named-only","row":9522,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":9524,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":9526,"section":"","state":"To do"}
@@ -95963,6 +95965,7 @@
 {"doc":"","grade":"named-only","row":159491,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":159504,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":159506,"section":"","state":"To do"}
+{"doc":"COVERAGE.md#audited","grade":"named-only","row":159509,"section":"Audited","state":"To do"}
 {"doc":"","grade":"named-only","row":159573,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":159575,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":159577,"section":"","state":"To do"}
@@ -96559,6 +96562,7 @@
 {"doc":"","grade":"named-only","row":168906,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":168919,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":168921,"section":"","state":"To do"}
+{"doc":"COVERAGE.md#audited","grade":"named-only","row":168924,"section":"Audited","state":"To do"}
 {"doc":"","grade":"named-only","row":168988,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":168990,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":168992,"section":"","state":"To do"}
@@ -97097,6 +97101,7 @@
 {"doc":"","grade":"named-only","row":174675,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":174688,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":174690,"section":"","state":"To do"}
+{"doc":"COVERAGE.md#audited","grade":"named-only","row":174693,"section":"Audited","state":"To do"}
 {"doc":"","grade":"named-only","row":174757,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":174759,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":174761,"section":"","state":"To do"}
@@ -98129,6 +98134,7 @@
 {"doc":"","grade":"named-only","row":180318,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180320,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180322,"section":"","state":"To do"}
+{"doc":"COVERAGE.md#audited","grade":"named-only","row":180338,"section":"Audited","state":"To do"}
 {"doc":"","grade":"named-only","row":180341,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180363,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180379,"section":"","state":"To do"}
@@ -99004,6 +99010,7 @@
 {"doc":"","grade":"named-only","row":188491,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":188504,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":188506,"section":"","state":"To do"}
+{"doc":"COVERAGE.md#audited","grade":"named-only","row":188509,"section":"Audited","state":"To do"}
 {"doc":"","grade":"named-only","row":188573,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":188575,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":188577,"section":"","state":"To do"}
@@ -184913,6 +184920,7 @@
 {"doc":"","grade":"named-only","row":332197,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":332210,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":332212,"section":"","state":"To do"}
+{"doc":"COVERAGE.md#audited","grade":"named-only","row":332215,"section":"Audited","state":"To do"}
 {"doc":"","grade":"named-only","row":332279,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":332281,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":332283,"section":"","state":"To do"}
@@ -185517,6 +185525,7 @@
 {"doc":"","grade":"named-only","row":341773,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":341786,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":341788,"section":"","state":"To do"}
+{"doc":"COVERAGE.md#audited","grade":"named-only","row":341791,"section":"Audited","state":"To do"}
 {"doc":"","grade":"named-only","row":341855,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":341857,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":341859,"section":"","state":"To do"}
@@ -186061,6 +186070,7 @@
 {"doc":"","grade":"named-only","row":347689,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":347702,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":347704,"section":"","state":"To do"}
+{"doc":"COVERAGE.md#audited","grade":"named-only","row":347707,"section":"Audited","state":"To do"}
 {"doc":"","grade":"named-only","row":347771,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":347773,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":347775,"section":"","state":"To do"}
