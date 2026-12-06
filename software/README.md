@@ -11,6 +11,7 @@
 | [checkpoint-restart.md](kernel/checkpoint-restart.md) | Checkpoint and restart in the IRIX kernels | IRIX 6.5.30 ships a kernel checkpoint and restart facility, built from the object archive `cpr.a` and gated by the... |
 | [driver-ioctls.md](kernel/driver-ioctls.md) | Driver control requests: IP30 kernel dispatch | Request dispatch of control-call entries in the IRIX 6.5.30 IP30 kernel (`6.5.30/unix.IP30`, a linked 64-bit MIPS... |
 | [errnos.md](kernel/errnos.md) | Error numbers returned by handlers | For each native system call handler and each `syssgi` selector of the 6.5.30 kernels, this page and its table list... |
+| [fibre-channel-driver-objects.md](kernel/fibre-channel-driver-objects.md) | Fibre Channel driver objects in the 6.5.30 boot sets | Question: how does IRIX see the XIO Fibre Channel card: which driver (`ql` or `qlfc`), which `hinv` strings, which... |
 | [hardware-register-use.md](kernel/hardware-register-use.md) | How the IRIX kernel uses registers owned by other repositories | The register maps for the hardware that IRIX drives (the hub, the PCI bridge, the one-wire parts, the R10000 timer... |
 | [headless-keyboard-ip22-ip32.md](kernel/headless-keyboard-ip22-ip32.md) | Indy, Indigo2 and O2 kernels with no PS/2 keyboard or mouse | Question. |
 | [hollywood-dsp-driver.md](kernel/hollywood-dsp-driver.md) | SGI Hollywood DSP audio driver and its user interface | Not the Sonic Solutions HDSP PCI audio card, which is a different product. |
@@ -21,12 +22,14 @@
 | [input-path.md](kernel/input-path.md) | Input events from a serial tablet to Xsgi | How an input event made by a STREAMS module on a serial line reaches the X server on an IRIX 6.5 Octane-class system... |
 | [interrupts.md](kernel/interrupts.md) | Hub interrupt routing as the kernel programs it | Each IP27 hub has two 64-bit pending registers and, per processor slice, two mask registers. |
 | [ioconfig.md](kernel/ioconfig.md) | Device unit numbers and the ioconfig file | How the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`) keeps the "controller number" of a hardware-graph vertex, and... |
+| [ip22-gio-slot-numbering.md](kernel/ip22-gio-slot-numbering.md) | GIO slot numbering in the IP22 kernel (Indy and Indigo2) | Question: what does IRIX itself call the GIO slot at each address (the names EXP0, EXP1 and GFX), in `hinv`... |
 | [ip27-driver-attach-interrupts.md](kernel/ip27-driver-attach-interrupts.md) | IP27 kernel: driver attach and interrupt routines | Routine-by-routine notes on how the device drivers of the IRIX 6.5.30 IP27 kernel attach to their hardware and what... |
 | [ip27-ip30-ioc3-pckm-absent-device.md](kernel/ip27-ip30-ioc3-pckm-absent-device.md) | IOC3 keyboard and mouse driver with nothing attached (IP27 and IP30 kernels) | What the IRIX 6.5 kernel's IOC3 keyboard and mouse driver (`ioc3_pckm.o`) does when a port has no device: the probe... |
 | [ip27-kernel-io.md](kernel/ip27-kernel-io.md) | IP27 kernel: I/O bridge, hub and device routines | Routine-by-routine notes on the IRIX 6.5.30 IP27 kernel image (`6.5.30/unix.IP27`, a linked 64-bit MIPS IV... |
 | [ip27-spinlock-word-and-cpuset-lock.md](kernel/ip27-spinlock-word-and-cpuset-lock.md) | Spin-lock word and the cpuset record lock (IP27 kernel) | How the kernel's plain spin lock works at the instruction level, which lock `exitrunq` takes, and what a processor... |
 | [ip30-kernel-functions.md](kernel/ip30-kernel-functions.md) | IP30 kernel: one entry per routine | Each entry reads one routine of the linked IRIX 6.5.30 IP30 kernel (`6.5.30/unix.IP30`, the Octane kernel) from its... |
 | [ip30-timer-compare-rearm.md](kernel/ip30-timer-compare-rearm.md) | IP30 scheduler clock: how the kernel re-arms CP0 Compare, and the 6.5.13f pull-in defect | The IP30 kernel keeps the scheduler clock on CP0 Count and Compare. |
+| [ip32-r10000-family-cpu-setup.md](kernel/ip32-r10000-family-cpu-setup.md) | IRIX 6.5.30 on IP32: how the kernel treats the R10000 family | Question: does the shipped O2 kernel treat an R12000 revision 2.x (270 and 300 MHz parts, 1 MB secondary cache)... |
 | [ip35-cache-error.md](kernel/ip35-cache-error.md) | Cache error handling in the IP35 kernel | How the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, a linked 64-bit image with DWARF) classifies a processor cache... |
 | [ip35-crash-dump.md](kernel/ip35-crash-dump.md) | Crash dump of the IP35 kernel: the Hub information pass | Routines of the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, a linked 64-bit image with DWARF, 13,104,040 bytes... |
 | [ip35-graphics-eeprom-label.md](kernel/ip35-graphics-eeprom-label.md) | IP35 kernel: the graphics board EEPROM label path (6.5.30) | Question. |
@@ -78,6 +81,7 @@
 
 | Page | Title | Summary |
 |---|---|---|
+| [ide-ip30-heart-checks.md](standalone/ide-ip30-heart-checks.md) | ide for IP30: how its Heart tests treat a widget error | `ide` is the standalone diagnostic that installs as `sbin/stand/ide.IP30` on the 6.5.30 media. |
 | [sash-console.md](standalone/sash-console.md) | sash64 install dialog with console=g and no graphics board (Octane, 6.5.30) | Question. |
 
 ## userland

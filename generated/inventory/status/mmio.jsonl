@@ -32,7 +32,7 @@
 {"doc":"software/kernel/ip35-pci-bridge.md#crossbar-attach-and-links","grade":"named-only","row":39,"section":"Crossbar attach and links","state":"To do"}
 {"doc":"software/kernel/ip35-pcibr-registers.md#bridge-register-accessors-in-the-ip35-pcibr-object","grade":"named-only","row":40,"section":"Bridge register accessors in the IP35 pcibr object","state":"To do"}
 {"doc":"software/kernel/ip35-pci-bridge.md#bridge-register-accessors-in-the-6522-ip35-pcibr-object","grade":"named-only","row":44,"section":"Bridge register accessors in the 6.5.22 IP35 pcibr object","state":"To do"}
-{"doc":"software/kernel/ip35-pci-bridge.md#bridge-attach","grade":"named-only","row":61,"section":"Bridge attach","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#the-guarded-write-probe-and-the-heart-widget-error-wbadaddr-and-baerror","grade":"named-only","row":61,"section":"The guarded write probe and the Heart widget error: `wbadaddr` and `baerror`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":62,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":63,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":64,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
@@ -48,6 +48,7 @@
 {"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":75,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
 {"doc":"software/kernel/interrupts.md#hub-interrupt-routing-as-the-kernel-programs-it","grade":"named-only","row":76,"section":"Hub interrupt routing as the kernel programs it","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#ioc3-serial-ports-the-ioc3-driver","grade":"named-only","row":77,"section":"IOC3 serial ports: the `ioc3` driver","state":"To do"}
+{"doc":"software/kernel/ip30-kernel-functions.md#the-guarded-write-probe-and-the-heart-widget-error-wbadaddr-and-baerror","grade":"named-only","row":85,"section":"The guarded write probe and the Heart widget error: `wbadaddr` and `baerror`","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":86,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
 {"doc":"software/video/crime.md#identity-and-address-windows","grade":"named-only","row":91,"section":"Identity and address windows","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":92,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
