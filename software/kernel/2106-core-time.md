@@ -41,6 +41,37 @@ This pair is why the answers differ between gettimeofday and stat (see A2).
   reached through the behavior chain, `lw`) pass a stored time. All loads are `lw` (sign-extending).
 * `time` itself is a 32-bit signed int (`lw`/`sw`) set by `init_timebase` (0x27864) as `time = rtodc()`.
 
+### Two different floors: which platform tests which
+
+`0x09660180` and `1 << 26` (0x04000000) are both real. They are different tests in different
+routines, on different arguments, and which one a kernel carries depends on the platform.
+
+| Test | Value | Compared against | Message when it fails | Where |
+|---|---|---|---|---|
+| File-system time floor | `0x09660180` s (157,680,000 = five 365-day years, 31 Dec 1974) | `base`, the argument `inittodr` receives (a file-system or mount time) | "preposterous time in file system", then "CHECK AND RESET THE DATE!" | 6.5.30 `unix.IP27` 0xc000000000045d68, `unix.IP35` 0xc000000000067b58, `unix.IP30` 0xa800000020014eb0; 6.5.22 `unix.IP30` 0xa800000020008bb8 |
+| Clock-chip floor | `1 << 26` s (67,108,864, 16 Feb 1972 17:21:04 UTC) | the value `rtodc()` just read from the clock chip | "lost battery backup clock" (the "--using file system time" form when the chip is also behind `base`) | 6.5.30 `unix.IP30` 0xa800000020014e48 (`lui 0x400`, then `slt`); 6.5.30 and 6.5.22 IP32 `kernel.o` `inittodr` 0x123b0 (`lui 0x400`, `sltu`); 6.5.22 IP22 `kernel.o` `inittodr` 0x7a38 (same pair) |
+
+* `unix.IP27` and `unix.IP35` carry only the file-system floor. They never compare the chip reading
+  with `1 << 26`; the `slt` at 0x279e8 described in A1 is the only floor test.
+* `unix.IP30` carries both, in one routine (0xa800000020014dfc in 6.5.30). It calls `rtodc`, then if
+  the chip reading is below `1 << 26` or below `base` it prints "lost battery backup clock" (the
+  current `time` is also below `1 << 26`) or "time of day clock behind file system time--resetting
+  time", calls `settime(base, 0)` and `wtodc`, and carries on to the `0x09660180` test of `base`.
+  Both compares there are signed `slt`.
+* The IP22 and IP32 `inittodr` has no `0x09660180` test at all (no `lui 0x966` in either routine).
+  It sets `time` straight from the chip, then tests the chip reading against `1 << 26` with an
+  unsigned `sltu`, then against `base`, then the two-day drift test (`lui 0x2; ori 0xa300` =
+  172,800). So on an O2 or Indy a clock that reads before 16 Feb 1972 is "lost battery backup
+  clock", and the file-system time is not range-checked.
+* A caller that asks for "the kernel clock floor" therefore gets `1 << 26` on IP22 and IP32 (and
+  for the chip on IP30), and `0x09660180` for the file-system time on IP27, IP30 and IP35.
+  Established: read in the binaries listed. The same two constants, with the same split, are in the
+  public 6.5.7 IRIX source (the common clock code for IP27, IP30 and IP35 uses the five-year test; the
+  Indigo, Indy/Indigo2 and O2 clock code uses the `1 << 26` test, and the Indigo (IP20) kernel is
+  not held as a binary, so its floor is established from that source only).
+* The IP30 chip reading is the 1972 test on the raw `rtodc()` value, which is a 32-bit sign-extended
+  seconds count (see below); a chip date after 2038-01-19 therefore reads negative and trips it too.
+
 ### rtodc and wtodc (the reason the value goes negative)
 * `rtodc` (0x2a2b8, 0x52c bytes): reads BCD fields in one of two register layouts, chosen by the IOC's PCI id (see
   [ip35-tod-clock.md](ip35-tod-clock.md); an earlier reading here said three chip types, which a re-read corrected), year = BCD value + 1968 (constant 0x7b0). So the
