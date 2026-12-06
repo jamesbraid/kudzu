@@ -370,6 +370,8 @@
 {"doc":"","grade":"named-only","row":3278,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":3281,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":3285,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":3292,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":3294,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":3298,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":3306,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":3308,"section":"","state":"To do"}
@@ -1007,6 +1009,8 @@
 {"doc":"","grade":"named-only","row":8653,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":8655,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":8661,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":8669,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":8671,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":8675,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":8685,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":8713,"section":"","state":"To do"}
@@ -1883,7 +1887,7 @@
 {"doc":"","grade":"named-only","row":13893,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":13894,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#routines","grade":"named-only","row":13895,"section":"Routines","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":13896,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#hardware-inventory-and-probing","grade":"named-only","row":13896,"section":"Hardware inventory and probing","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":13897,"section":"","state":"To do"}
 {"doc":"formats/scsi/README.md#the-removable-media-daemon","grade":"named-only","row":13898,"section":"The removable-media daemon","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":13899,"section":"","state":"To do"}
@@ -9079,7 +9083,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":22132,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22133,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":22134,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22135,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":22135,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":22136,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":22137,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":22138,"section":"B. Where it lives","state":"To do"}
@@ -16640,13 +16644,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31685,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31686,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31687,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31688,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":31688,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31689,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31690,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":31691,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":31692,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":31693,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31694,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":31694,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31695,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":31696,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31697,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -16810,7 +16814,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31855,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31856,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":31857,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31858,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":31858,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31859,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31860,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":31861,"section":"The add routines and their name arguments","state":"To do"}
@@ -16948,7 +16952,7 @@
 {"doc":"software/kernel/panics.md#hub_device_inquiry","grade":"named-only","row":31993,"section":"`hub_device_inquiry`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":31994,"section":"Binding a process to a source address","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":31995,"section":"Binding a process to a source address","state":"To do"}
-{"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":31996,"section":"The call families asked about","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":31996,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":31997,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":31998,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"","grade":"named-only","row":31999,"section":"","state":"To do"}
@@ -17408,7 +17412,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":32453,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":32454,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#routines","grade":"named-only","row":32455,"section":"Routines","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":32456,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#hardware-inventory-and-probing","grade":"named-only","row":32456,"section":"Hardware inventory and probing","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":32457,"section":"","state":"To do"}
 {"doc":"formats/scsi/README.md#the-removable-media-daemon","grade":"named-only","row":32458,"section":"The removable-media daemon","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":32459,"section":"","state":"To do"}
@@ -19617,7 +19621,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":34810,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":34811,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":34812,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":34813,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":34813,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":34814,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":34815,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":34816,"section":"B. Where it lives","state":"To do"}
@@ -27803,13 +27807,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":45215,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":45216,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":45217,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45218,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":45218,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45219,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45220,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":45221,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":45222,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":45223,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45224,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":45224,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45225,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":45226,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":45227,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -27973,7 +27977,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":45385,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":45386,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":45387,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45388,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":45388,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":45389,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":45390,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":45391,"section":"The add routines and their name arguments","state":"To do"}
@@ -28111,7 +28115,7 @@
 {"doc":"software/kernel/panics.md#hub_device_inquiry","grade":"named-only","row":45523,"section":"`hub_device_inquiry`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":45524,"section":"Binding a process to a source address","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":45525,"section":"Binding a process to a source address","state":"To do"}
-{"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":45526,"section":"The call families asked about","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":45526,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":45527,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":45528,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"","grade":"named-only","row":45529,"section":"","state":"To do"}
@@ -28409,7 +28413,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":45821,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":45822,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#routines","grade":"named-only","row":45823,"section":"Routines","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45824,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#hardware-inventory-and-probing","grade":"named-only","row":45824,"section":"Hardware inventory and probing","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45825,"section":"","state":"To do"}
 {"doc":"formats/scsi/README.md#the-removable-media-daemon","grade":"named-only","row":45826,"section":"The removable-media daemon","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45827,"section":"","state":"To do"}
@@ -31187,7 +31191,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":48860,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48861,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":48862,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":48863,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":48863,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":48864,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":48865,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":48866,"section":"B. Where it lives","state":"To do"}
@@ -35768,7 +35772,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":55460,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#15-attachment-points-that-already-exist","grade":"named-only","row":55461,"section":"1.5 Attachment points that already exist","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":55462,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":55463,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":55463,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":55464,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":55465,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":55466,"section":"The add routines and their name arguments","state":"To do"}
@@ -35804,13 +35808,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":55496,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":55497,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":55498,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":55499,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":55499,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":55500,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":55501,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":55502,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":55503,"section":"","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#evidence-and-method","grade":"named-only","row":55504,"section":"Evidence and method","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":55505,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":55505,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":55506,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":55507,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":55508,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -36261,7 +36265,7 @@
 {"doc":"software/kernel/panics.md#hub_device_inquiry","grade":"named-only","row":55958,"section":"`hub_device_inquiry`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":55959,"section":"Binding a process to a source address","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":55960,"section":"Binding a process to a source address","state":"To do"}
-{"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":55961,"section":"The call families asked about","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":55961,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":55962,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":55963,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"","grade":"named-only","row":55964,"section":"","state":"To do"}
@@ -42554,7 +42558,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":65164,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65165,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":65166,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65167,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":65167,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":65168,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":65169,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":65170,"section":"B. Where it lives","state":"To do"}
@@ -43991,7 +43995,7 @@
 {"doc":"","grade":"named-only","row":67142,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":67143,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#routines","grade":"named-only","row":67144,"section":"Routines","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":67145,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#hardware-inventory-and-probing","grade":"named-only","row":67145,"section":"Hardware inventory and probing","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":67146,"section":"","state":"To do"}
 {"doc":"formats/scsi/README.md#the-removable-media-daemon","grade":"named-only","row":67147,"section":"The removable-media daemon","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":67148,"section":"","state":"To do"}
@@ -46117,7 +46121,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":71091,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":71092,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":71093,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":71094,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":71094,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":71095,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":71096,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":71097,"section":"The add routines and their name arguments","state":"To do"}
@@ -46153,13 +46157,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":71127,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":71128,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":71129,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":71130,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":71130,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":71131,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":71132,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":71133,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":71134,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":71135,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":71136,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":71136,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":71137,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":71138,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":71139,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -46616,7 +46620,7 @@
 {"doc":"software/kernel/panics.md#hub_device_inquiry","grade":"named-only","row":71595,"section":"`hub_device_inquiry`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":71596,"section":"Binding a process to a source address","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":71597,"section":"Binding a process to a source address","state":"To do"}
-{"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":71598,"section":"The call families asked about","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":71598,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":71599,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":71600,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"","grade":"named-only","row":71601,"section":"","state":"To do"}
@@ -55136,7 +55140,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":82897,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82898,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":82899,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82900,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":82900,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":82901,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":82902,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":82903,"section":"B. Where it lives","state":"To do"}
@@ -57531,7 +57535,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":85872,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":85873,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#routines","grade":"named-only","row":85874,"section":"Routines","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":85875,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#hardware-inventory-and-probing","grade":"named-only","row":85875,"section":"Hardware inventory and probing","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":85876,"section":"","state":"To do"}
 {"doc":"formats/scsi/README.md#the-removable-media-daemon","grade":"named-only","row":85877,"section":"The removable-media daemon","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":85878,"section":"","state":"To do"}
@@ -60139,7 +60143,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":90597,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":90598,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":90599,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":90600,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":90600,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":90601,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":90602,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":90603,"section":"The add routines and their name arguments","state":"To do"}
@@ -60166,13 +60170,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":90624,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":90625,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":90626,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":90627,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":90627,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":90628,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":90629,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":90630,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":90631,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":90632,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":90633,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":90633,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":90634,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":90635,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":90636,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -60628,7 +60632,7 @@
 {"doc":"software/kernel/panics.md#hub_device_inquiry","grade":"named-only","row":91087,"section":"`hub_device_inquiry`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":91088,"section":"Binding a process to a source address","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":91089,"section":"Binding a process to a source address","state":"To do"}
-{"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":91090,"section":"The call families asked about","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":91090,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":91091,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":91092,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"","grade":"named-only","row":91093,"section":"","state":"To do"}
@@ -67508,7 +67512,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":100415,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100416,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":100417,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100418,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":100418,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":100419,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":100420,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":100421,"section":"B. Where it lives","state":"To do"}
@@ -71573,7 +71577,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":106841,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#15-attachment-points-that-already-exist","grade":"named-only","row":106842,"section":"1.5 Attachment points that already exist","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":106843,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":106844,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":106844,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":106845,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":106846,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":106847,"section":"The add routines and their name arguments","state":"To do"}
@@ -71600,13 +71604,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":106868,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":106869,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":106870,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":106871,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":106871,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":106872,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":106873,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":106874,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":106875,"section":"","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#evidence-and-method","grade":"named-only","row":106876,"section":"Evidence and method","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":106877,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":106877,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":106878,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":106879,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":106880,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -72057,7 +72061,7 @@
 {"doc":"software/kernel/panics.md#hub_device_inquiry","grade":"named-only","row":107330,"section":"`hub_device_inquiry`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":107331,"section":"Binding a process to a source address","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":107332,"section":"Binding a process to a source address","state":"To do"}
-{"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":107333,"section":"The call families asked about","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":107333,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":107334,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":107335,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"","grade":"named-only","row":107336,"section":"","state":"To do"}
@@ -78192,7 +78196,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":115805,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115806,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":115807,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115808,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":115808,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":115809,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":115810,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":115811,"section":"B. Where it lives","state":"To do"}
@@ -81591,7 +81595,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":121070,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":121071,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":121072,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":121073,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":121073,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":121074,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":121075,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":121076,"section":"The add routines and their name arguments","state":"To do"}
@@ -81618,13 +81622,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":121097,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":121098,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":121099,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":121100,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":121100,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":121101,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":121102,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":121103,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":121104,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":121105,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":121106,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":121106,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":121107,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":121108,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":121109,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -82080,7 +82084,7 @@
 {"doc":"software/kernel/panics.md#hub_device_inquiry","grade":"named-only","row":121560,"section":"`hub_device_inquiry`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":121561,"section":"Binding a process to a source address","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":121562,"section":"Binding a process to a source address","state":"To do"}
-{"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":121563,"section":"The call families asked about","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":121563,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":121564,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":121565,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"","grade":"named-only","row":121566,"section":"","state":"To do"}
@@ -90542,7 +90546,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":132790,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132791,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":132792,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132793,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":132793,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":132794,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":132795,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":132796,"section":"B. Where it lives","state":"To do"}
@@ -96193,6 +96197,8 @@
 {"doc":"","grade":"named-only","row":158704,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":158706,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":158712,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":158720,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":158722,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":158726,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":158736,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":158764,"section":"","state":"To do"}
@@ -96797,6 +96803,8 @@
 {"doc":"","grade":"named-only","row":168131,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":168133,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":168139,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":168147,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":168149,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":168153,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":168163,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":168191,"section":"","state":"To do"}
@@ -97342,6 +97350,8 @@
 {"doc":"","grade":"named-only","row":173900,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":173902,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":173908,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":173916,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":173918,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":173922,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":173932,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":173960,"section":"","state":"To do"}
@@ -97692,7 +97702,7 @@
 {"doc":"","grade":"named-only","row":177978,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":177979,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#routines","grade":"named-only","row":177980,"section":"Routines","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":177981,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#hardware-inventory-and-probing","grade":"named-only","row":177981,"section":"Hardware inventory and probing","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":177982,"section":"","state":"To do"}
 {"doc":"formats/scsi/README.md#the-removable-media-daemon","grade":"named-only","row":177983,"section":"The removable-media daemon","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":177984,"section":"","state":"To do"}
@@ -98018,7 +98028,7 @@
 {"doc":"","grade":"named-only","row":178626,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":178627,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#routines","grade":"named-only","row":178628,"section":"Routines","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":178629,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#hardware-inventory-and-probing","grade":"named-only","row":178629,"section":"Hardware inventory and probing","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":178630,"section":"","state":"To do"}
 {"doc":"formats/scsi/README.md#the-removable-media-daemon","grade":"named-only","row":178631,"section":"The removable-media daemon","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":178632,"section":"","state":"To do"}
@@ -98630,6 +98640,8 @@
 {"doc":"","grade":"named-only","row":182299,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":182302,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":182306,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":182313,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":182315,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":182319,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":182327,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":182329,"section":"","state":"To do"}
@@ -99266,6 +99278,8 @@
 {"doc":"","grade":"named-only","row":187704,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":187706,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":187712,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":187720,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":187722,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":187726,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":187736,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":187764,"section":"","state":"To do"}
@@ -104031,13 +104045,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197999,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":198000,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":198001,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":198002,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":198002,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":198003,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":198004,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":198005,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":198006,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":198007,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":198008,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":198008,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":198009,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":198010,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":198011,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -104201,7 +104215,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":198170,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":198171,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":198172,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":198173,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":198173,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":198174,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":198175,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":198176,"section":"The add routines and their name arguments","state":"To do"}
@@ -104343,7 +104357,7 @@
 {"doc":"software/kernel/panics.md#hub_device_inquiry","grade":"named-only","row":198315,"section":"`hub_device_inquiry`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":198316,"section":"Binding a process to a source address","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":198317,"section":"Binding a process to a source address","state":"To do"}
-{"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":198318,"section":"The call families asked about","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":198318,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":198319,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":198320,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"","grade":"named-only","row":198321,"section":"","state":"To do"}
@@ -104652,7 +104666,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":198656,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":198657,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#routines","grade":"named-only","row":198658,"section":"Routines","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":198659,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#hardware-inventory-and-probing","grade":"named-only","row":198659,"section":"Hardware inventory and probing","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":198660,"section":"","state":"To do"}
 {"doc":"formats/scsi/README.md#the-removable-media-daemon","grade":"named-only","row":198661,"section":"The removable-media daemon","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":198662,"section":"","state":"To do"}
@@ -107295,7 +107309,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":201525,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201526,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":201527,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201528,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":201528,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":201529,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":201530,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":201531,"section":"B. Where it lives","state":"To do"}
@@ -114448,13 +114462,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210923,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210924,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210925,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210926,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":210926,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210927,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210928,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":210929,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":210930,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":210931,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210932,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":210932,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210933,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":210934,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210935,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -114618,7 +114632,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":211094,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":211095,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":211096,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":211097,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":211097,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":211098,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":211099,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":211100,"section":"The add routines and their name arguments","state":"To do"}
@@ -114760,7 +114774,7 @@
 {"doc":"software/kernel/panics.md#hub_device_inquiry","grade":"named-only","row":211239,"section":"`hub_device_inquiry`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":211240,"section":"Binding a process to a source address","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":211241,"section":"Binding a process to a source address","state":"To do"}
-{"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":211242,"section":"The call families asked about","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":211242,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":211243,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":211244,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"","grade":"named-only","row":211245,"section":"","state":"To do"}
@@ -115231,7 +115245,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":211745,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":211746,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#routines","grade":"named-only","row":211747,"section":"Routines","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":211748,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#hardware-inventory-and-probing","grade":"named-only","row":211748,"section":"Hardware inventory and probing","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":211749,"section":"","state":"To do"}
 {"doc":"formats/scsi/README.md#the-removable-media-daemon","grade":"named-only","row":211750,"section":"The removable-media daemon","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":211751,"section":"","state":"To do"}
@@ -117489,7 +117503,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":214212,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214213,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":214214,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214215,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":214215,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":214216,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":214217,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":214218,"section":"B. Where it lives","state":"To do"}
@@ -125820,13 +125834,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":225495,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#7-routine-index","grade":"understood","row":225496,"section":"7. Routine index","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":225497,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225498,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":225498,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225499,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225500,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":225501,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":225502,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":225503,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225504,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":225504,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225505,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":225506,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":225507,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -125990,7 +126004,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":225666,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":225667,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":225668,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225669,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":225669,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":225670,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":225671,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":225672,"section":"The add routines and their name arguments","state":"To do"}
@@ -126441,7 +126455,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":226152,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":226153,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#routines","grade":"named-only","row":226154,"section":"Routines","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226155,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#hardware-inventory-and-probing","grade":"named-only","row":226155,"section":"Hardware inventory and probing","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226156,"section":"","state":"To do"}
 {"doc":"formats/scsi/README.md#the-removable-media-daemon","grade":"named-only","row":226157,"section":"The removable-media daemon","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226158,"section":"","state":"To do"}
@@ -129269,7 +129283,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":229307,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":229308,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":229309,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229310,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":229310,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#function-entries","grade":"understood","row":229311,"section":"Function entries","state":"Done"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":229312,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":229313,"section":"B. Where it lives","state":"To do"}
@@ -133807,7 +133821,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":237055,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":237056,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":237057,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":237058,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":237058,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":237059,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":237060,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":237061,"section":"The add routines and their name arguments","state":"To do"}
@@ -133846,13 +133860,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":237095,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":237096,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":237097,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":237098,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":237098,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":237099,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":237100,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":237101,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":237102,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":237103,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":237104,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":237104,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":237105,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":237106,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":237107,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -134330,7 +134344,7 @@
 {"doc":"software/kernel/panics.md#hub_device_inquiry","grade":"named-only","row":237628,"section":"`hub_device_inquiry`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":237629,"section":"Binding a process to a source address","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":237630,"section":"Binding a process to a source address","state":"To do"}
-{"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":237631,"section":"The call families asked about","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":237631,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":237632,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":237633,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"","grade":"named-only","row":237634,"section":"","state":"To do"}
@@ -142814,7 +142828,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":248975,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248976,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":248977,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248978,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":248978,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":248979,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":248980,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":248981,"section":"B. Where it lives","state":"To do"}
@@ -145213,7 +145227,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":252296,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":252297,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#routines","grade":"named-only","row":252298,"section":"Routines","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":252299,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#hardware-inventory-and-probing","grade":"named-only","row":252299,"section":"Hardware inventory and probing","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":252300,"section":"","state":"To do"}
 {"doc":"formats/scsi/README.md#the-removable-media-daemon","grade":"named-only","row":252301,"section":"The removable-media daemon","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":252302,"section":"","state":"To do"}
@@ -147845,7 +147859,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":257281,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":257282,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":257283,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":257284,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":257284,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":257285,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":257286,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":257287,"section":"The add routines and their name arguments","state":"To do"}
@@ -147875,13 +147889,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":257312,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":257313,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":257314,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":257315,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":257315,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":257316,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":257317,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":257318,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":257319,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":257320,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":257321,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":257321,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":257322,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":257323,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":257324,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -148358,7 +148372,7 @@
 {"doc":"software/kernel/panics.md#hub_device_inquiry","grade":"named-only","row":257840,"section":"`hub_device_inquiry`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":257841,"section":"Binding a process to a source address","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":257842,"section":"Binding a process to a source address","state":"To do"}
-{"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":257843,"section":"The call families asked about","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":257843,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":257844,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":257845,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"","grade":"named-only","row":257846,"section":"","state":"To do"}
@@ -155258,7 +155272,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":267456,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267457,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":267458,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267459,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":267459,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":267460,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":267461,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":267462,"section":"B. Where it lives","state":"To do"}
@@ -159438,7 +159452,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":274593,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#15-attachment-points-that-already-exist","grade":"named-only","row":274594,"section":"1.5 Attachment points that already exist","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":274595,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":274596,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":274596,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":274597,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":274598,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":274599,"section":"The add routines and their name arguments","state":"To do"}
@@ -159477,13 +159491,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":274633,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":274634,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":274635,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":274636,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":274636,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":274637,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":274638,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":274639,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":274640,"section":"","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#evidence-and-method","grade":"named-only","row":274641,"section":"Evidence and method","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":274642,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":274642,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":274643,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":274644,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":274645,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -159955,7 +159969,7 @@
 {"doc":"software/kernel/panics.md#hub_device_inquiry","grade":"named-only","row":275156,"section":"`hub_device_inquiry`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":275157,"section":"Binding a process to a source address","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":275158,"section":"Binding a process to a source address","state":"To do"}
-{"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":275159,"section":"The call families asked about","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":275159,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":275160,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":275161,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"","grade":"named-only","row":275162,"section":"","state":"To do"}
@@ -166597,7 +166611,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":284723,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284724,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":284725,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284726,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":284726,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":284727,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":284728,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":284729,"section":"B. Where it lives","state":"To do"}
@@ -168570,7 +168584,7 @@
 {"doc":"","grade":"named-only","row":287666,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-pcibr.o.md#readings-6522usrcpusysgenip27bootpcibro","grade":"named-only","row":287667,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/pcibr.o`","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#routines","grade":"named-only","row":287668,"section":"Routines","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":287669,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#hardware-inventory-and-probing","grade":"named-only","row":287669,"section":"Hardware inventory and probing","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":287670,"section":"","state":"To do"}
 {"doc":"formats/scsi/README.md#the-removable-media-daemon","grade":"named-only","row":287671,"section":"The removable-media daemon","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":287672,"section":"","state":"To do"}
@@ -170746,7 +170760,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":291705,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":291706,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#several-addresses-on-one-interface","grade":"named-only","row":291707,"section":"Several addresses on one interface","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":291708,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":291708,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":291709,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":291710,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#the-add-routines-and-their-name-arguments","grade":"named-only","row":291711,"section":"The add routines and their name arguments","state":"To do"}
@@ -170776,13 +170790,13 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":291736,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":291737,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":291738,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":291739,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":291739,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":291740,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":291741,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":291742,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":291743,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":291744,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":291745,"section":"","state":"To do"}
+{"doc":"software/kernel/host-identity.md#af_raw-link-address-query","grade":"named-only","row":291745,"section":"AF_RAW link-address query","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":291746,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":291747,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":291748,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
@@ -171259,7 +171273,7 @@
 {"doc":"software/kernel/panics.md#hub_device_inquiry","grade":"named-only","row":292264,"section":"`hub_device_inquiry`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":292265,"section":"Binding a process to a source address","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#binding-a-process-to-a-source-address","grade":"named-only","row":292266,"section":"Binding a process to a source address","state":"To do"}
-{"doc":"software/userland/userland-libraries-and-isa.md#the-call-families-asked-about","grade":"named-only","row":292267,"section":"The call families asked about","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":292267,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":292268,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":292269,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"","grade":"named-only","row":292270,"section":"","state":"To do"}
@@ -179676,7 +179690,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":303989,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303990,"section":"","state":"To do"}
 {"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":303991,"section":"Process, signal and credential selectors","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303992,"section":"","state":"To do"}
+{"doc":"software/kernel/syssgi.md#process-signal-and-credential-selectors","grade":"named-only","row":303992,"section":"Process, signal and credential selectors","state":"To do"}
 {"doc":"software/kernel/kernel-probe-points.md#kernel-probe-points-a-function-reference-table","grade":"named-only","row":303993,"section":"Kernel probe points: a function reference table","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":303994,"section":"B. Where it lives","state":"To do"}
 {"doc":"software/kernel/namespace-dispatch.md#b-where-it-lives","grade":"named-only","row":303995,"section":"B. Where it lives","state":"To do"}
@@ -185456,6 +185470,8 @@
 {"doc":"","grade":"named-only","row":331410,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":331412,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":331418,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":331426,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":331428,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":331432,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":331442,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":331470,"section":"","state":"To do"}
@@ -186068,6 +186084,8 @@
 {"doc":"","grade":"named-only","row":340998,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":341000,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":341006,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":341014,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":341016,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":341020,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":341030,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":341058,"section":"","state":"To do"}
@@ -186619,6 +186637,8 @@
 {"doc":"","grade":"named-only","row":346914,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":346916,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":346922,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":346930,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":346932,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":346936,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":346946,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":346974,"section":"","state":"To do"}

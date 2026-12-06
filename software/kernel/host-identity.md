@@ -1,0 +1,32 @@
+# Host identity, serial strings and raw-socket link addresses
+
+How a 6.5.30 program learns its host id, its serial number and its Ethernet address from the kernel: the `sysinfo` selectors, the host id word and the AF_RAW link-address query. The selectors of `syssgi` that report machine identity (selector 1, 191, 192) are in [syssgi.md](syssgi.md); the `gethostid` and `sethostid` handlers are in [syscalls.md](syscalls.md).
+
+Evidence is the 6.5.30 linked kernels and `6.5.30/lib32/libc.so.1`. IP30 was read most fully; where IP27 or IP35 were checked only for one instruction, the entry says so. The values of public header constants (`ifreq` size, `SIOCGIFCONF`, `AF_LINK`, `CLOCK_SGI_*`) are not in `root/`, which holds no `usr/include`; they are graded inferred and carry the label "IRIX 6.5.7 public source reading (unverified here)".
+
+## `sysinfo` (kernel `systeminfo`)
+
+`libc` `sysinfo` is the stub `li v0,1156; syscall` (0xfaf9204). The kernel routine is `systeminfo` (`6.5.30/unix.IP30`, 0xa8000000201799ec; IP27 0xc00000000020a2ec and IP35 0xc000000000264354, 1544 bytes each). It dispatches on the command in the first argument-block doubleword by a chain of signed compares.
+
+- Commands 7 (`SI_HW_SERIAL`) and 111 (`_MIPS_SI_SERIAL`) both reach the code at 0xa800000020179d78 on IP30. It calls `get_host_id` with a stack buffer and no output word or string (see the `get_host_id` entry in [syssgi.md](syssgi.md)): the routine folds the sysid buffer into one 32-bit number and overwrites the buffer with its **decimal** text (`numtos`: repeated division by 10, digits from a table, a lone `0` for zero). That decimal string is the answer. On IP30 the number is the first word of the sysid buffer, the last four bytes of the station address with byte 2 on top, so a station address of 08:00:69:0e:12:34 gives the decimal text of 0x690e1234. A non-zero return from `get_host_id` is returned as the call's error. Established for IP30; the IP27 and IP35 `get_host_id` bodies were not read, so the decimal form there is inferred from the shared caller code.
+- Command 105 (`_MIPS_SI_HOSTID`, 0xa800000020179d58 on IP30) formats the word `hostid` with a `sprintf` whose format is `%lx`, after an unsigned 32-bit load (`lwu`, at 0xa800000020179d60): lower-case hex, never sign-extended. The same `lwu` of `hostid` is at 0xc00000000020a660 on IP27 and 0xc0000000002646c8 on IP35; their format strings were not read. Established for IP30.
+- The string for command 105 is the same 32-bit variable `gethostid` returns, but the system call sign-extends it ([syscalls.md](syscalls.md)): `gethostid()` can return a negative 64-bit value where `sysinfo` prints a positive hex number.
+
+The serial strings and the host id are different numbers: the serial comes from the machine identity, the host id from a settable word.
+
+## The `hostid` word
+
+`hostid` is a 4-byte `.sbss` word (`6.5.30/unix.IP30` 0xa8000000204b032c, IP27 0xc0000000014d4c2c, IP35 0xc000000001646dac), so the image starts it at zero. Each kernel has exactly three references to it through the global pointer: the load in `phost_gethostid`, the load in `systeminfo`, and one store, in `phost_sethostid`, which `sethostid` reaches after a `cap_able` check. No instruction that was searched seeds the word from the machine identity; the usual source of a value is a user-space `sethostid` call at start-up, which was not traced (no start-up scripts are in `root/`). Established for the three references on all three kernels. That nothing else in the kernel sets the word is inferred: stores formed from a full address were not searched.
+
+## AF_RAW link-address query
+
+Read from the IP30 kernel (`rawioctl` 0xa8000000200e184c, `rawopen` 0xa8000000200e1264, `rawif_lookup` 0xa8000000200e1184); the IP27 and IP35 kernels have the same symbols and were not read.
+
+- **Domain and protocol table.** `rawdomain` (0xa8000000204699c0) has family 18 (AF_RAW). `rawprotosw` (0xa800000020469900) has two entries of type 4 (SOCK_RAW): protocol 2 (snoop) and protocol 1 (drain). There is no entry for protocol 0. The bind routine rewrites a socket protocol of 0 to 2 (the `sh` of 2 into the socket at 0xa8000000200e1350), so the wildcard becomes snoop. Established.
+- **Socket address.** The bind path takes a 16-byte address: halfword family at +0 (the routine stores 18 back, 0xa8000000200e12b8), halfword port at +2, 12-byte interface name at +4. An empty name (first byte zero, 0xa8000000200e1274) means "the first interface on the list whose flag word has bit 0 set" and the interface name is copied back into the address (12 bytes, 0xa8000000200e13e8). A non-empty name goes through `rawif_lookup`, a list walk comparing 12 bytes of name; no match returns 126. A port of 0 tries ports 1 to 4 in turn for a free one; a port from 1 to 4 that is taken returns 125; any other port returns 126. That 125 and 126 are `EADDRINUSE` and `EADDRNOTAVAIL` is inferred (IRIX 6.5.7 public source reading, unverified here; `root/` holds no errno header). That the flag bit tested on the interface record is the interface-up flag is inferred the same way. The compare and branch structure is established.
+- **`SIOCGIFADDR` on an unbound raw socket.** `rawioctl` tests the command against 0xc020690d (and 0x8020690c, the set form) when the socket has no interface yet; it finds the interface with `rawif_lookup` on the name at the start of the request (126 when absent, 0xa8000000200e18b4). The reply case (0xa8000000200e1b98) stores the halfword 18 at +16 of the request, copies the interface's link-address bytes (length: the byte at +48 of the interface record; 6 for Ethernet) to +18, and zero-fills the rest of the 14-byte address. So the MAC is at offset 18 of the request and the family is 18, not 25. Established. The same single constant 0xc020690d is tested whatever the caller's ABI.
+- **Not read here.** `SIOCGIFCONF` per-entry contents, the `ifreq` size of 32 bytes and the 0xc0086914 and 0xc0106914 numbers for `struct ifconf` on the 32-bit and 64-bit ABIs, `AF_LINK` being 25, and the layout of `struct sockaddr_raw` beyond what the bind path reads above. Inferred, IRIX 6.5.7 public source reading (unverified here).
+
+## Not carried over
+
+The `CLOCK_SGI_CYCLE` (2) and `CLOCK_SGI_FAST` (3) clock identifiers and their binding to the cycle counter, the Everest and IP20 variants of the serial and module-info strings, and what the boot scripts set the host id to are all unverified here: inferred, IRIX 6.5.7 public source reading (unverified here).
