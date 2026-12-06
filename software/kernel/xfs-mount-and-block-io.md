@@ -290,6 +290,35 @@ and inspects `[sb+0x64] & 0xf` (value 5) before XFS touches it sees the same fie
 (rejects 0x400, 0x800, 0x2000, 0x4000, 0x8000) and had no features2 test. Low-nibble `== 4` test and `shared_vn` test
 identical. So the nibble test is stable across both releases.
 
+### 5.4 What 6.5.30 writes: `sb_versionnum`, `features2` and the log record version
+
+Added after an audit of peer questions found the writer side unanswered. Read from `6.5.30/sbin/mkfs_xfs` (stripped, o32,
+with the XFS kernel code linked in; names are from its dynamic symbol table) and from `6.5.30/usr/cpu/sysgen/IP35boot/xfs.a`
+(`xfs_log.o`). The kernel validator above says what is accepted; this says what a fresh filesystem carries.
+
+* **Always version 4.** `main` of `mkfs_xfs` (0x1000a2e8) ORs the constant 4 into the 16-bit version word (0x1000c700) and stores it
+  at sb +0x64 (0x1000c70c). A fresh 6.5.30 filesystem is therefore never version 1, 2 or 3, unlike the earlier mkfs that
+  chose version 1 unless an option needed a feature bit (the public 6.5.7 source's `XFS_SB_VERSION_MKFS`). Established.
+* **Feature bits mkfs can set.** The word is the OR of these terms (0x1000c6e4 to 0x1000c700), each behind its own option test:
+  0x0080 (inode alignment), 0x0100 (data alignment), 0x1000 (extent flagging), 0x2000 (version 2 directories), 0x0400 (log
+  version 2), 0x0010, 0x4000 and 0x8000. 0x8000 ("more bits", `features2` valid) is set exactly when `features2` is
+  non-zero. The terms 0x0020, 0x0040, 0x0200 and 0x0800 are not in this OR (0x0200 appears only in the
+  linked-in unmount path of the same binary, at 0x1003c5f8, when a superblock flag is set). Established for the set of
+  constants and that each is conditional. Which command-line option drives each term was only matched by constant for the first four,
+  from the public 6.5.7 source, and for 0x0400 by the `-l version=` text and the kernel use below; 0x0010 and 0x4000 are
+  inferred (attribute fork and mixed-case name matching; the mkfs banner prints "mixed-case"). The option variables at sp
+  +1736, +1768, +1776, +1816, +1824, +1928, +2016 and +2080 were not traced back to the option parser: unknown.
+* **`features2`.** The superblock word at +0xc8 is the OR of up to four terms (0x1000c73c to 0x1000c744): 0x01 when one flag
+  is set (sp +1768), 0x02, 0x08 and 0x10. These four are exactly the bits the kernel validator tolerates (`& ~0x1b`), so a
+  filesystem made by this mkfs mounts. Which option sets each was not traced. Established for the set; the names of the
+  bits are not given by any source read: unknown.
+* **Log record version.** `xlog_alloc_log` (`xfs_log.o` 0xe94) sets the log record header's version word (+8) to 2 when
+  `(sb_versionnum & 0xf) == 4` and `sb_versionnum & 0x400`, and to 1 otherwise (0x10c8 to 0x10f4); `xlog_get_iclog_buffer_size`
+  (0xce4) tests the same bit at 0xd5c to choose the record header size. So IRIX 6.5.30 writes **log format 1 or 2, chosen by
+  version bit 0x400 of the superblock**; `mkfs_xfs` prints "log version=%d". The public 6.5.7 source writes only version 1
+  (one fixed store), and the 6.5-base validator above rejects bit 0x400. How recovery treats each version
+  (`xfs_log_recover.o`) was not read: unknown.
+
 ---
 
 ## Q6. Block I/O and buffer-cache interface for a new filesystem module
