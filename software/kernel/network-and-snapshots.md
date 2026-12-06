@@ -129,7 +129,7 @@ Unknown: the names of the administration commands that issue these requests, the
 
 ### What the primitive offers for an image store
 
-Block-level, volume-granular snapshots with a per-region copy-on-write bitmap and a file-backed repository, created under a filesystem freeze. Writes to the base trigger copies; the snapshot costs no space until the base changes. Established as a mechanism; inferred as a usable image store, because writability of snapshots is not shown: the string "Shouldn't be writing" in `xvm_snapshot.o` and the lack of a write path in the routines read suggest a snapshot is read-only. Unknown whether a snapshot can be written or cloned further. Settling route: read `xvm_snapshot_io` and `xvm_io` for the write case.
+Block-level, volume-granular snapshots with a per-region copy-on-write bitmap and a file-backed repository, created under a filesystem freeze. Writes to the base trigger copies; the snapshot costs no space until the base changes. Established as a mechanism. A snapshot can also be written: the write lands in its repository after the old data is copied up, and the string "Shouldn't be writing" is a panic assertion after that copy-up, not a read-only rule (established; [xvm-snapshot.md](xvm-snapshot.md) section 1). A read-write XFS mount on a snapshot and its log recovery are not blocked by anything read there (section 4), and a crash during copy-up leaves an uncopied region reading from the base (section 5, on the condition that the repository filesystem keeps unwritten-extent flagging on). Whether the user-space `xvm` commands let an administrator make such a volume writable was not read.
 
 The limits that are visible: snapshots per base are bounded (message "too many snapshots for volume", global `xvm_snapshot_max`), the total snapshot block count is bounded by `xvm_snapshot_blocks`, and the repository must be an XFS file system on another XVM volume. Established.
 
@@ -175,7 +175,7 @@ Block layer: XVM snapshot gives point-in-time block copies of a volume, created 
 
 File layer: XFS offers no reflink or per-file clone. The tools are a plain copy, `xfs_swapext` for atomic replacement of one file's extents by another's, space preallocation (`F_RESVSP` family) and extent-size hints (the same attribute record), and project quotas to account usage per directory tree.
 
-Inferred shape for an image store: one XFS volume per image set, snapshots of the volume for point-in-time copies, project ids to account space per image tree, and swapext to replace a finished copy. Whether a snapshot volume can be mounted writable and used as a clone is unknown (above).
+Inferred shape for an image store: one XFS volume per image set, snapshots of the volume for point-in-time copies, project ids to account space per image tree, and swapext to replace a finished copy. A snapshot volume can be written and mounted read-write as far as the kernel code goes ([xvm-snapshot.md](xvm-snapshot.md)); no run has confirmed it.
 
 ## IP27 addresses
 

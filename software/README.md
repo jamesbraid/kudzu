@@ -75,6 +75,7 @@
 | [xfs-mount-and-block-io.md](kernel/xfs-mount-and-block-io.md) | IRIX 6.5.30 XFS mount path, superblock validation, block I/O interface | Area: XFS mount + version + block I/O (questions 4, 5, 6). |
 | [xfs-timestamps.md](kernel/xfs-timestamps.md) | XFS inode timestamps in shipped IRIX 6.5.30 (Q3: read/written/compared, widths, signedness) | Method: binary RE only. |
 | [xtalk-software.md](kernel/xtalk-software.md) | The software side of the crosstalk link in IRIX | How the IRIX 6.5 kernel sees the XIO (Crosstalk) link: the provider layer, widget discovery, the table that ties a... |
+| [xvm-snapshot.md](kernel/xvm-snapshot.md) | XVM snapshots: writability, copy-on-write ordering, mount and crash recovery | What the 6.5.30 XVM snapshot code does when a snapshot or its base volume is written, whether a filesystem can be... |
 | [y2038-signed-time-scan.md](kernel/y2038-signed-time-scan.md) | Year-2038 signed 32-bit time scan across the shipped IRIX 6.5.30 binaries | An independent re-check against the shipped binaries changed this note. |
 
 ## standalone
