@@ -49653,8 +49653,8 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"understood","row":76252,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":76253,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":76254,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":76255,"section":"","state":"To do"}
-{"doc":"","grade":"named-only","row":76256,"section":"","state":"To do"}
+{"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":76255,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
+{"doc":"software/kernel/ip27/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip27bootkernelo","grade":"located","row":76256,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/kernel.o`","state":"Partial"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":76257,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":76258,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":76259,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
