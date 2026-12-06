@@ -7,7 +7,7 @@ held and the 6.5.30 IP22 directory has one file) and from the IRIX source and in
 ## Answer
 
 IRIX numbers the slots **0, 1 and 2** and names them only in source and headers: slot 0, slot 1 and the graphics slot
-(`GIO_SLOT_0` = 0, `GIO_SLOT_1` = 1, `GIO_SLOT_GFX` = 2 in the installed `sys/giobus.h` and `sys/IP22.h`). The names EXP0 and
+(`GIO_SLOT_0` = 0, `GIO_SLOT_1` = 1, `GIO_SLOT_GFX` = 2 in the public 6.5.7 kernel headers). The names EXP0 and
 EXP1 are not IRIX names: no string `EXP0`, `EXP1` or any slot name exists in the IP22 kernel object, in `hinv` or in
 `ioconfig` (6.5.30). Established for the strings (searched with a positive control: the same scan finds `setgiovector`,
 `gio_err_stat` and `GIO slot number out of range` in the kernel object).
