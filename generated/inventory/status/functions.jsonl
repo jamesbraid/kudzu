@@ -37,6 +37,7 @@
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":344,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":346,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":347,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":348,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":351,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":354,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":355,"section":"","state":"To do"}
@@ -93,6 +94,7 @@
 {"doc":"","grade":"named-only","row":581,"section":"","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":591,"section":"Packet filtering","state":"To do"}
 {"doc":"","grade":"named-only","row":593,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":597,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":601,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":603,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":658,"section":"","state":"To do"}
@@ -150,6 +152,7 @@
 {"doc":"","grade":"named-only","row":1059,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1064,"section":"","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#format-strings-that-hinv-prints","grade":"named-only","row":1070,"section":"Format strings that hinv prints","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":1071,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1073,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1080,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":1081,"section":"How a program is started","state":"To do"}
@@ -163,6 +166,7 @@
 {"doc":"","grade":"named-only","row":1146,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1147,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1151,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":1162,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcnfsdctl","grade":"named-only","row":1163,"section":"`6.5.30/usr/etc/nfsdctl`","state":"To do"}
 {"doc":"","grade":"named-only","row":1165,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1175,"section":"","state":"To do"}
@@ -216,6 +220,7 @@
 {"doc":"","grade":"named-only","row":1442,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1451,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1453,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":1454,"section":"","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":1625,"section":"The `/proc` requests","state":"To do"}
 {"doc":"software/video/video-format-files.md#the-compiler-and-its-sources","grade":"named-only","row":1627,"section":"The compiler and its sources","state":"To do"}
 {"doc":"","grade":"named-only","row":1717,"section":"","state":"To do"}
@@ -344,6 +349,7 @@
 {"doc":"","grade":"named-only","row":2844,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":2853,"section":"","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#how-the-thread-calls-fit-together","grade":"named-only","row":2867,"section":"How the thread calls fit together","state":"To do"}
+{"doc":"","grade":"named-only","row":2967,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":2969,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":2975,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":2983,"section":"","state":"To do"}
@@ -610,6 +616,7 @@
 {"doc":"software/video/dm2-ioctl.md#2-command-table","grade":"named-only","row":5756,"section":"2. Command table","state":"To do"}
 {"doc":"","grade":"named-only","row":5758,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":5759,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":5760,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":5762,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":5764,"section":"Packet filtering","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#ip35-differences","grade":"named-only","row":5765,"section":"IP35 differences","state":"To do"}
@@ -649,6 +656,7 @@
 {"doc":"questions/README.md#page-migration-and-partitions","grade":"named-only","row":5841,"section":"Page migration and partitions","state":"To do"}
 {"doc":"software/kernel/page-migration.md#user-level","grade":"named-only","row":5844,"section":"User level","state":"To do"}
 {"doc":"","grade":"named-only","row":5847,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":5907,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6018,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6020,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6022,"section":"","state":"To do"}
@@ -685,6 +693,7 @@
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":6214,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":6216,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6217,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":6218,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6221,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6224,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6225,"section":"","state":"To do"}
@@ -735,6 +744,7 @@
 {"doc":"","grade":"named-only","row":6350,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6352,"section":"","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":6360,"section":"Packet filtering","state":"To do"}
+{"doc":"","grade":"named-only","row":6364,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6366,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6379,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6380,"section":"","state":"To do"}
@@ -786,6 +796,7 @@
 {"doc":"","grade":"named-only","row":6593,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6597,"section":"","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#format-strings-that-hinv-prints","grade":"named-only","row":6604,"section":"Format strings that hinv prints","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":6605,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6607,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6609,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6614,"section":"","state":"To do"}
@@ -800,6 +811,7 @@
 {"doc":"","grade":"named-only","row":6655,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6656,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6659,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":6662,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcnfsdctl","grade":"named-only","row":6663,"section":"`6.5.30/usr/etc/nfsdctl`","state":"To do"}
 {"doc":"","grade":"named-only","row":6667,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6671,"section":"","state":"To do"}
@@ -831,6 +843,7 @@
 {"doc":"","grade":"named-only","row":6786,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6795,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6798,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":6799,"section":"","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":6827,"section":"The `/proc` requests","state":"To do"}
 {"doc":"","grade":"named-only","row":6847,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6854,"section":"","state":"To do"}
@@ -964,6 +977,7 @@
 {"doc":"","grade":"named-only","row":8326,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":8328,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":8330,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":8378,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":8380,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":8386,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":8396,"section":"","state":"To do"}
@@ -1252,6 +1266,7 @@
 {"doc":"","grade":"named-only","row":11809,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#start-up","grade":"named-only","row":11823,"section":"Start-up","state":"To do"}
 {"doc":"","grade":"named-only","row":11838,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":11862,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":11864,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":11867,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":11868,"section":"","state":"To do"}
@@ -1309,6 +1324,7 @@
 {"doc":"","grade":"named-only","row":12237,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":12239,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":12240,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":12241,"section":"","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#where-each-part-lives","grade":"named-only","row":12242,"section":"Where each part lives","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":12243,"section":"The `/proc` requests","state":"To do"}
 {"doc":"","grade":"named-only","row":12245,"section":"","state":"To do"}
@@ -1392,6 +1408,7 @@
 {"doc":"","grade":"named-only","row":12942,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#start-up","grade":"named-only","row":12956,"section":"Start-up","state":"To do"}
 {"doc":"","grade":"named-only","row":12971,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":12995,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":12997,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":13000,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":13001,"section":"","state":"To do"}
@@ -1449,6 +1466,7 @@
 {"doc":"","grade":"named-only","row":13370,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":13372,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":13373,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":13374,"section":"","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#where-each-part-lives","grade":"named-only","row":13375,"section":"Where each part lives","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":13376,"section":"The `/proc` requests","state":"To do"}
 {"doc":"","grade":"named-only","row":13378,"section":"","state":"To do"}
@@ -9262,6 +9280,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":22390,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":22392,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22393,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":22394,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":22396,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":22404,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":22406,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
@@ -12358,7 +12377,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":26576,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":26577,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":26578,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":26579,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":26579,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":26580,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":26581,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":26582,"section":"","state":"To do"}
@@ -13788,6 +13807,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":28824,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":28825,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":28826,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":28827,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":28828,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":28829,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":28830,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
@@ -18498,7 +18518,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":33566,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":33567,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":33568,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":33569,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":33569,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":33570,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":33571,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":33572,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -19765,6 +19785,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35032,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":35033,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35034,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":35035,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":35037,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":35043,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35047,"section":"","state":"To do"}
@@ -22687,7 +22708,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":39053,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":39054,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":39055,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":39056,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":39056,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":39057,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":39058,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":39059,"section":"","state":"To do"}
@@ -23873,6 +23894,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":40958,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":40959,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":40960,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":40961,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":40962,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":40963,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":40964,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -29968,7 +29990,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":47506,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":47507,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":47508,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":47509,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":47509,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":47510,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":47511,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":47512,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -31349,6 +31371,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":49101,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":49103,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49104,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":49105,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":49107,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":49115,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":49117,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
@@ -34434,7 +34457,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":53275,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":53276,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":53277,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":53278,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":53278,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":53279,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":53280,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":53281,"section":"","state":"To do"}
@@ -37044,7 +37067,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":57232,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":57233,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":57234,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":57235,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":57235,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":57236,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":57237,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":57238,"section":"","state":"To do"}
@@ -38904,6 +38927,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":60400,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":60401,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":60402,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":60403,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":60404,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":60405,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":60406,"section":"","state":"To do"}
@@ -42370,7 +42394,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":64969,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":64970,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":64971,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":64972,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":64972,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":64973,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":64974,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":64975,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -42971,6 +42995,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65673,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":65674,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65675,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":65676,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":65678,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":65684,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-on-disk-format-and-the-user-tools","grade":"named-only","row":65688,"section":"The on-disk format and the user tools","state":"To do"}
@@ -47552,7 +47577,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":73193,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":73194,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":73195,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":73196,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":73196,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":73197,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":73198,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":73199,"section":"","state":"To do"}
@@ -49783,6 +49808,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":76410,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":76411,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":76412,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":76413,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":76414,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":76415,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":76416,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -54931,7 +54957,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82690,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82691,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":82692,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82693,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":82693,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82694,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82695,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":82696,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -55592,6 +55618,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":83465,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":83467,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":83468,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":83469,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":83471,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":83479,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":83481,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
@@ -61414,7 +61441,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":92386,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":92387,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":92388,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":92389,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":92389,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":92390,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":92391,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":92392,"section":"","state":"To do"}
@@ -63430,6 +63457,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":95284,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":95285,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":95286,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":95287,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":95288,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":95289,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":95290,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
@@ -67320,7 +67348,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100233,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100234,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":100235,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100236,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":100236,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100237,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100238,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":100239,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -67947,6 +67975,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100967,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":100968,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":100969,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":100970,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":100972,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":100978,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-on-disk-format-and-the-user-tools","grade":"named-only","row":100982,"section":"The on-disk format and the user tools","state":"To do"}
@@ -72923,7 +72952,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":108652,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":108653,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":108654,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":108655,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":108655,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":108656,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":108657,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":108658,"section":"","state":"To do"}
@@ -74293,6 +74322,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":110999,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":111000,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":111001,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":111002,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":111003,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":111004,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":111006,"section":"","state":"To do"}
@@ -78009,7 +78039,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115611,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115612,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":115613,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115614,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":115614,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115615,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":115616,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":115617,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -78606,6 +78636,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":116328,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":116329,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":116330,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":116331,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":116333,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":116339,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-on-disk-format-and-the-user-tools","grade":"named-only","row":116343,"section":"The on-disk format and the user tools","state":"To do"}
@@ -82915,7 +82946,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":122962,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122963,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122964,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122965,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":122965,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":122966,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":122967,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":122968,"section":"","state":"To do"}
@@ -85245,6 +85276,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":126461,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":126462,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":126463,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":126464,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":126465,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":126466,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":126467,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -90338,7 +90370,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132597,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132598,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":132599,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132600,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":132600,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132601,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":132602,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":132603,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -90981,6 +91013,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":133346,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":133348,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":133349,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":133350,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":133352,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":133360,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":133362,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
@@ -95847,6 +95880,7 @@
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":156266,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":156268,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156269,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":156270,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156273,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156276,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156277,"section":"","state":"To do"}
@@ -95897,6 +95931,7 @@
 {"doc":"","grade":"named-only","row":156402,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156404,"section":"","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":156412,"section":"Packet filtering","state":"To do"}
+{"doc":"","grade":"named-only","row":156416,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156418,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156431,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156432,"section":"","state":"To do"}
@@ -95948,6 +95983,7 @@
 {"doc":"","grade":"named-only","row":156645,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156649,"section":"","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#format-strings-that-hinv-prints","grade":"named-only","row":156656,"section":"Format strings that hinv prints","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":156657,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156659,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156661,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156666,"section":"","state":"To do"}
@@ -95962,6 +95998,7 @@
 {"doc":"","grade":"named-only","row":156707,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156708,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156711,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":156714,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcnfsdctl","grade":"named-only","row":156715,"section":"`6.5.30/usr/etc/nfsdctl`","state":"To do"}
 {"doc":"","grade":"named-only","row":156719,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156723,"section":"","state":"To do"}
@@ -95993,6 +96030,7 @@
 {"doc":"","grade":"named-only","row":156838,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156847,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156850,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":156851,"section":"","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":156879,"section":"The `/proc` requests","state":"To do"}
 {"doc":"","grade":"named-only","row":156899,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156906,"section":"","state":"To do"}
@@ -96125,6 +96163,7 @@
 {"doc":"","grade":"named-only","row":158377,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":158379,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":158381,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":158429,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":158431,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":158437,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":158447,"section":"","state":"To do"}
@@ -96446,6 +96485,7 @@
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":165702,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":165704,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":165705,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":165706,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":165709,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":165712,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":165713,"section":"","state":"To do"}
@@ -96496,6 +96536,7 @@
 {"doc":"","grade":"named-only","row":165838,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":165840,"section":"","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":165848,"section":"Packet filtering","state":"To do"}
+{"doc":"","grade":"named-only","row":165852,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":165854,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":165868,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":165869,"section":"","state":"To do"}
@@ -96547,6 +96588,7 @@
 {"doc":"","grade":"named-only","row":166082,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166086,"section":"","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#format-strings-that-hinv-prints","grade":"named-only","row":166093,"section":"Format strings that hinv prints","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":166094,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166096,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166098,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166103,"section":"","state":"To do"}
@@ -96561,6 +96603,7 @@
 {"doc":"","grade":"named-only","row":166144,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166145,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166148,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":166151,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166152,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166157,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166161,"section":"","state":"To do"}
@@ -96592,6 +96635,7 @@
 {"doc":"","grade":"named-only","row":166276,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166285,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166288,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":166289,"section":"","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":166317,"section":"The `/proc` requests","state":"To do"}
 {"doc":"","grade":"named-only","row":166337,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166344,"section":"","state":"To do"}
@@ -96723,6 +96767,7 @@
 {"doc":"","grade":"named-only","row":167804,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":167806,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":167808,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":167856,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":167858,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":167864,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":167874,"section":"","state":"To do"}
@@ -96986,6 +97031,7 @@
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":171472,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":171474,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171475,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":171476,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171479,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171482,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171483,"section":"","state":"To do"}
@@ -97036,6 +97082,7 @@
 {"doc":"","grade":"named-only","row":171608,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171610,"section":"","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":171618,"section":"Packet filtering","state":"To do"}
+{"doc":"","grade":"named-only","row":171622,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171624,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171638,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":171639,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -97087,6 +97134,7 @@
 {"doc":"","grade":"named-only","row":171852,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171856,"section":"","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#format-strings-that-hinv-prints","grade":"named-only","row":171863,"section":"Format strings that hinv prints","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":171864,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171866,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171868,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171873,"section":"","state":"To do"}
@@ -97101,6 +97149,7 @@
 {"doc":"","grade":"named-only","row":171914,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171915,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171918,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":171921,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171922,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171927,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171931,"section":"","state":"To do"}
@@ -97132,6 +97181,7 @@
 {"doc":"","grade":"named-only","row":172046,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":172055,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":172058,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":172059,"section":"","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":172087,"section":"The `/proc` requests","state":"To do"}
 {"doc":"","grade":"named-only","row":172107,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":172114,"section":"","state":"To do"}
@@ -97262,6 +97312,7 @@
 {"doc":"","grade":"named-only","row":173573,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":173575,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":173577,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":173625,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":173627,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":173633,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":173643,"section":"","state":"To do"}
@@ -98247,6 +98298,7 @@
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":179363,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":179365,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":179366,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":179367,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":179370,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":179373,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":179374,"section":"","state":"To do"}
@@ -98303,6 +98355,7 @@
 {"doc":"","grade":"named-only","row":179600,"section":"","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":179610,"section":"Packet filtering","state":"To do"}
 {"doc":"","grade":"named-only","row":179612,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":179616,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":179620,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":179622,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":179677,"section":"","state":"To do"}
@@ -98360,6 +98413,7 @@
 {"doc":"","grade":"named-only","row":180078,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180083,"section":"","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#format-strings-that-hinv-prints","grade":"named-only","row":180089,"section":"Format strings that hinv prints","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":180090,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180092,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180099,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":180100,"section":"How a program is started","state":"To do"}
@@ -98373,6 +98427,7 @@
 {"doc":"","grade":"named-only","row":180165,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180166,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180170,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":180181,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcnfsdctl","grade":"named-only","row":180182,"section":"`6.5.30/usr/etc/nfsdctl`","state":"To do"}
 {"doc":"","grade":"named-only","row":180184,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180194,"section":"","state":"To do"}
@@ -98425,6 +98480,7 @@
 {"doc":"","grade":"named-only","row":180461,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180470,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180472,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":180473,"section":"","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":180644,"section":"The `/proc` requests","state":"To do"}
 {"doc":"software/video/video-format-files.md#the-compiler-and-its-sources","grade":"named-only","row":180646,"section":"The compiler and its sources","state":"To do"}
 {"doc":"","grade":"named-only","row":180736,"section":"","state":"To do"}
@@ -98553,6 +98609,7 @@
 {"doc":"","grade":"named-only","row":181865,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":181874,"section":"","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#how-the-thread-calls-fit-together","grade":"named-only","row":181888,"section":"How the thread calls fit together","state":"To do"}
+{"doc":"","grade":"named-only","row":181988,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":181990,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":181996,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":182004,"section":"","state":"To do"}
@@ -98818,6 +98875,7 @@
 {"doc":"software/video/dm2-ioctl.md#2-command-table","grade":"named-only","row":184808,"section":"2. Command table","state":"To do"}
 {"doc":"","grade":"named-only","row":184810,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":184811,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":184812,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":184814,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":184816,"section":"Packet filtering","state":"To do"}
 {"doc":"software/kernel/hwgraph.md#ip35-differences","grade":"named-only","row":184817,"section":"IP35 differences","state":"To do"}
@@ -98857,6 +98915,7 @@
 {"doc":"questions/README.md#page-migration-and-partitions","grade":"named-only","row":184893,"section":"Page migration and partitions","state":"To do"}
 {"doc":"software/kernel/page-migration.md#user-level","grade":"named-only","row":184896,"section":"User level","state":"To do"}
 {"doc":"","grade":"named-only","row":184899,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":184959,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185070,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185072,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185074,"section":"","state":"To do"}
@@ -98893,6 +98952,7 @@
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":185266,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":185268,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185269,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":185270,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185273,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185276,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185277,"section":"","state":"To do"}
@@ -98943,6 +99003,7 @@
 {"doc":"","grade":"named-only","row":185402,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185404,"section":"","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":185412,"section":"Packet filtering","state":"To do"}
+{"doc":"","grade":"named-only","row":185416,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185418,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185431,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185432,"section":"","state":"To do"}
@@ -98994,6 +99055,7 @@
 {"doc":"","grade":"named-only","row":185645,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185649,"section":"","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#format-strings-that-hinv-prints","grade":"named-only","row":185656,"section":"Format strings that hinv prints","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":185657,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185659,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185661,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185666,"section":"","state":"To do"}
@@ -99008,6 +99070,7 @@
 {"doc":"","grade":"named-only","row":185707,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185708,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185711,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":185714,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcnfsdctl","grade":"named-only","row":185715,"section":"`6.5.30/usr/etc/nfsdctl`","state":"To do"}
 {"doc":"","grade":"named-only","row":185719,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185723,"section":"","state":"To do"}
@@ -99039,6 +99102,7 @@
 {"doc":"","grade":"named-only","row":185838,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185847,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185850,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":185851,"section":"","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":185879,"section":"The `/proc` requests","state":"To do"}
 {"doc":"","grade":"named-only","row":185899,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185906,"section":"","state":"To do"}
@@ -99172,6 +99236,7 @@
 {"doc":"","grade":"named-only","row":187377,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":187379,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":187381,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":187429,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":187431,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":187437,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":187447,"section":"","state":"To do"}
@@ -99466,6 +99531,7 @@
 {"doc":"","grade":"named-only","row":191013,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#start-up","grade":"named-only","row":191027,"section":"Start-up","state":"To do"}
 {"doc":"","grade":"named-only","row":191042,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":191066,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":191068,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":191071,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":191072,"section":"","state":"To do"}
@@ -99523,6 +99589,7 @@
 {"doc":"","grade":"named-only","row":191441,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":191443,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":191444,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":191445,"section":"","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#where-each-part-lives","grade":"named-only","row":191446,"section":"Where each part lives","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":191447,"section":"The `/proc` requests","state":"To do"}
 {"doc":"","grade":"named-only","row":191449,"section":"","state":"To do"}
@@ -99606,6 +99673,7 @@
 {"doc":"","grade":"named-only","row":192149,"section":"","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#start-up","grade":"named-only","row":192163,"section":"Start-up","state":"To do"}
 {"doc":"","grade":"named-only","row":192178,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":192202,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":192204,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":192207,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":192208,"section":"","state":"To do"}
@@ -99663,6 +99731,7 @@
 {"doc":"","grade":"named-only","row":192577,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":192579,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":192580,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":192581,"section":"","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#where-each-part-lives","grade":"named-only","row":192582,"section":"Where each part lives","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":192583,"section":"The `/proc` requests","state":"To do"}
 {"doc":"","grade":"named-only","row":192585,"section":"","state":"To do"}
@@ -100394,6 +100463,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":194376,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":194377,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":194378,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":194379,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":194380,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":194381,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":194382,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -105996,7 +106066,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":200089,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":200090,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":200091,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":200092,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":200092,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":200093,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":200094,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":200095,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -107440,6 +107510,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":201800,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":201802,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201803,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":201804,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":201806,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":201814,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":201816,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
@@ -110023,7 +110094,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":205429,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":205430,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":205431,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":205432,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":205432,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":205433,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":205434,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":205435,"section":"","state":"To do"}
@@ -111475,6 +111546,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":207944,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":207945,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":207946,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":207947,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":207948,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":207949,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":207950,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
@@ -116277,7 +116349,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":212879,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":212880,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":212881,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":212882,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":212882,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":212883,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":212884,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":212885,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -117585,6 +117657,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214437,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":214438,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214439,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":214440,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":214442,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":214448,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214452,"section":"","state":"To do"}
@@ -120466,7 +120539,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":218506,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":218507,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":218508,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":218509,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":218509,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":218510,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":218511,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":218512,"section":"","state":"To do"}
@@ -121834,6 +121907,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":220949,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":220950,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":220951,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":220952,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":220953,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":220954,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":220955,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -127956,7 +128030,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":227862,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":227863,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":227864,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":227865,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":227865,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":227866,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":227867,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":227868,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -129379,6 +129453,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":229551,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":229553,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229554,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":229555,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":229557,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":229565,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":229567,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
@@ -132374,7 +132449,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":233724,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":233725,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":233726,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":233727,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":233727,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":233728,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":233729,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":233730,"section":"","state":"To do"}
@@ -135225,7 +135300,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":239248,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":239249,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":239250,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":239251,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":239251,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":239252,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":239253,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":239254,"section":"","state":"To do"}
@@ -137471,6 +137546,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":242468,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":242469,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":242470,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":242471,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":242472,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":242473,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":242474,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -142558,7 +142634,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248765,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248766,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":248767,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248768,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":248768,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248769,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248770,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":248771,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -143221,6 +143297,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":249548,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":249550,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":249551,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":249552,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":249554,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":249562,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":249564,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
@@ -149103,7 +149180,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":259159,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":259160,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":259161,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":259162,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":259162,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":259163,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":259164,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":259165,"section":"","state":"To do"}
@@ -151143,6 +151220,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":262250,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":262251,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":262252,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":262253,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":262254,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":262255,"section":"","state":"To do"}
 {"doc":"software/kernel/ip30-kernel-functions.md#bridge-error-handling-pcibro","grade":"named-only","row":262256,"section":"Bridge error handling: `pcibr.o`","state":"To do"}
@@ -155020,7 +155098,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267273,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267274,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":267275,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267276,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":267276,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267277,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":267278,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":267279,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -155648,6 +155726,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":268013,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":268014,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":268015,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":268016,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":268018,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":268024,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-on-disk-format-and-the-user-tools","grade":"named-only","row":268028,"section":"The on-disk format and the user tools","state":"To do"}
@@ -160890,7 +160969,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":276678,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":276679,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":276680,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":276681,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":276681,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":276682,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":276683,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":276684,"section":"","state":"To do"}
@@ -162440,6 +162519,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":279468,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":279469,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":279470,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":279471,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":279472,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":279473,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":279475,"section":"","state":"To do"}
@@ -166357,7 +166437,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284515,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284516,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":284517,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284518,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":284518,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284519,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284520,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":284521,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -166971,6 +167051,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":285265,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":285266,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":285267,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":285268,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":285270,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":285276,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-on-disk-format-and-the-user-tools","grade":"named-only","row":285280,"section":"The on-disk format and the user tools","state":"To do"}
@@ -172053,7 +172134,7 @@
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":293687,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293688,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293689,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293690,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-surface-sizing.md#21-freebsd-linuxkpi","grade":"named-only","row":293690,"section":"2.1 FreeBSD LinuxKPI","state":"To do"}
 {"doc":"questions/README.md#native-file-system-requirements","grade":"named-only","row":293691,"section":"Native file system requirements","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#4a2-the-vnodes-life-in-the-order-the-kernel-drives-it","grade":"named-only","row":293692,"section":"4A.2 The vnode's life, in the order the kernel drives it","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293693,"section":"","state":"To do"}
@@ -174390,6 +174471,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":297598,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":297599,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"","grade":"named-only","row":297600,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":297601,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":297602,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":297603,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":297604,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -179421,7 +179503,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303793,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303794,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":303795,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303796,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":303796,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303797,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":303798,"section":"","state":"To do"}
 {"doc":"software/kernel/native-fs-requirements.md#65-allocation-without-reclaim-recursion","grade":"named-only","row":303799,"section":"6.5 Allocation without reclaim recursion","state":"To do"}
@@ -180066,6 +180148,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":304550,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip35-halt-and-reset.md#which-processors-reach-the-reboot-loop","grade":"named-only","row":304552,"section":"Which processors reach the reboot loop","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":304553,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":304554,"section":"","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#4-rewriting-executable-kernel-pages-after-mlreset","grade":"named-only","row":304556,"section":"4. Rewriting executable kernel pages after `mlreset`","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":304564,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
 {"doc":"software/kernel/ip35-crash-dump.md#crash-dump-of-the-ip35-kernel-the-hub-information-pass","grade":"named-only","row":304566,"section":"Crash dump of the IP35 kernel: the Hub information pass","state":"To do"}
@@ -185060,6 +185143,7 @@
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":328973,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":328975,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":328976,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":328977,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":328980,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":328983,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":328984,"section":"","state":"To do"}
@@ -185110,6 +185194,7 @@
 {"doc":"","grade":"named-only","row":329109,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329111,"section":"","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":329119,"section":"Packet filtering","state":"To do"}
+{"doc":"","grade":"named-only","row":329123,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329125,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329138,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329139,"section":"","state":"To do"}
@@ -185161,6 +185246,7 @@
 {"doc":"","grade":"named-only","row":329352,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329356,"section":"","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#format-strings-that-hinv-prints","grade":"named-only","row":329363,"section":"Format strings that hinv prints","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":329364,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329366,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329368,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329373,"section":"","state":"To do"}
@@ -185175,6 +185261,7 @@
 {"doc":"","grade":"named-only","row":329414,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329415,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329418,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":329421,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcnfsdctl","grade":"named-only","row":329422,"section":"`6.5.30/usr/etc/nfsdctl`","state":"To do"}
 {"doc":"","grade":"named-only","row":329426,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329430,"section":"","state":"To do"}
@@ -185206,6 +185293,7 @@
 {"doc":"","grade":"named-only","row":329545,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329554,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329557,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":329558,"section":"","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":329586,"section":"The `/proc` requests","state":"To do"}
 {"doc":"","grade":"named-only","row":329606,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329613,"section":"","state":"To do"}
@@ -185338,6 +185426,7 @@
 {"doc":"","grade":"named-only","row":331083,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":331085,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":331087,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":331135,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":331137,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":331143,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":331153,"section":"","state":"To do"}
@@ -185667,6 +185756,7 @@
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":338570,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":338572,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338573,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":338574,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338577,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338580,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338581,"section":"","state":"To do"}
@@ -185717,6 +185807,7 @@
 {"doc":"","grade":"named-only","row":338706,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338708,"section":"","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":338716,"section":"Packet filtering","state":"To do"}
+{"doc":"","grade":"named-only","row":338720,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338722,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338736,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338737,"section":"","state":"To do"}
@@ -185768,6 +185859,7 @@
 {"doc":"","grade":"named-only","row":338950,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338954,"section":"","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#format-strings-that-hinv-prints","grade":"named-only","row":338961,"section":"Format strings that hinv prints","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":338962,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338964,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338966,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338971,"section":"","state":"To do"}
@@ -185782,6 +185874,7 @@
 {"doc":"","grade":"named-only","row":339012,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":339013,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":339016,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":339019,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":339020,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":339025,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":339029,"section":"","state":"To do"}
@@ -185813,6 +185906,7 @@
 {"doc":"","grade":"named-only","row":339144,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":339153,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":339156,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":339157,"section":"","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":339185,"section":"The `/proc` requests","state":"To do"}
 {"doc":"","grade":"named-only","row":339205,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":339212,"section":"","state":"To do"}
@@ -185944,6 +186038,7 @@
 {"doc":"","grade":"named-only","row":340671,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":340673,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":340675,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":340723,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":340725,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":340731,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":340741,"section":"","state":"To do"}
@@ -186213,6 +186308,7 @@
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":344487,"section":"How a program is started","state":"To do"}
 {"doc":"","grade":"named-only","row":344489,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344490,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":344491,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344494,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344497,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344498,"section":"","state":"To do"}
@@ -186263,6 +186359,7 @@
 {"doc":"","grade":"named-only","row":344623,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344625,"section":"","state":"To do"}
 {"doc":"software/kernel/network-and-snapshots.md#packet-filtering","grade":"named-only","row":344633,"section":"Packet filtering","state":"To do"}
+{"doc":"","grade":"named-only","row":344637,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344639,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344653,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":344654,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -186314,6 +186411,7 @@
 {"doc":"","grade":"named-only","row":344867,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344871,"section":"","state":"To do"}
 {"doc":"software/kernel/hwgraph-names.md#format-strings-that-hinv-prints","grade":"named-only","row":344878,"section":"Format strings that hinv prints","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":344879,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344881,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344883,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344888,"section":"","state":"To do"}
@@ -186328,6 +186426,7 @@
 {"doc":"","grade":"named-only","row":344929,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344930,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344933,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":344936,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344937,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344942,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344946,"section":"","state":"To do"}
@@ -186359,6 +186458,7 @@
 {"doc":"","grade":"named-only","row":345061,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":345070,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":345073,"section":"","state":"To do"}
+{"doc":"software/kernel/linux-fs-compat-btrfs-symbol-grades.tsv","grade":"named-only","row":345074,"section":"","state":"To do"}
 {"doc":"software/kernel/checkpoint-restart.md#the-proc-requests","grade":"named-only","row":345102,"section":"The `/proc` requests","state":"To do"}
 {"doc":"","grade":"named-only","row":345122,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":345129,"section":"","state":"To do"}
@@ -186489,6 +186589,7 @@
 {"doc":"","grade":"named-only","row":346587,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":346589,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":346591,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":346639,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":346641,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":346647,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":346657,"section":"","state":"To do"}
@@ -187624,6 +187725,7 @@
 {"doc":"software/kernel/interrupts.md#routines","grade":"named-only","row":356125,"section":"Routines","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#2-command-table","grade":"named-only","row":356126,"section":"2. Command table","state":"To do"}
 {"doc":"","grade":"named-only","row":356127,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":356128,"section":"","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#where-each-part-lives","grade":"named-only","row":356129,"section":"Where each part lives","state":"To do"}
 {"doc":"software/kernel/hollywood-dsp-driver.md#interrupts","grade":"named-only","row":356157,"section":"Interrupts","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":356158,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
@@ -187653,6 +187755,7 @@
 {"doc":"software/kernel/interrupts.md#routines","grade":"named-only","row":356550,"section":"Routines","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#2-command-table","grade":"named-only","row":356551,"section":"2. Command table","state":"To do"}
 {"doc":"","grade":"named-only","row":356552,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":356553,"section":"","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#where-each-part-lives","grade":"named-only","row":356554,"section":"Where each part lives","state":"To do"}
 {"doc":"software/kernel/hollywood-dsp-driver.md#interrupts","grade":"named-only","row":356582,"section":"Interrupts","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":356583,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}
@@ -187684,6 +187787,7 @@
 {"doc":"software/kernel/interrupts.md#routines","grade":"named-only","row":357049,"section":"Routines","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#2-command-table","grade":"named-only","row":357050,"section":"2. Command table","state":"To do"}
 {"doc":"","grade":"named-only","row":357051,"section":"","state":"To do"}
+{"doc":"","grade":"named-only","row":357052,"section":"","state":"To do"}
 {"doc":"software/userland/userland-libraries-and-isa.md#where-each-part-lives","grade":"named-only","row":357053,"section":"Where each part lives","state":"To do"}
 {"doc":"software/kernel/hollywood-dsp-driver.md#interrupts","grade":"named-only","row":357081,"section":"Interrupts","state":"To do"}
 {"doc":"software/kernel/ip22/readings/6.5.22-kernel.o.md#readings-6522usrcpusysgenip22bootkernelo","grade":"named-only","row":357082,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP22boot/kernel.o`","state":"To do"}

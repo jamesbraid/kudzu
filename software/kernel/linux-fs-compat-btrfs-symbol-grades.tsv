@@ -1,0 +1,631 @@
+symbol	grade	group
+USER_PTR_MAX	X	instrumentation-arch-debug
+__SCT__WARN_trap	X	instrumentation-arch-debug
+__SCT__cond_resched	X	instrumentation-arch-debug
+__SCT__might_resched	X	instrumentation-arch-debug
+__SCT__preempt_schedule	X	instrumentation-arch-debug
+__SCT__preempt_schedule_notrace	X	instrumentation-arch-debug
+___ratelimit	P	P portable-lib
+__audit_inode_child	X	instrumentation-arch-debug
+__bio_advance	D	D1 page-cache-folio-writeback
+__bitmap_and	P	P portable-lib
+__bitmap_andnot	P	P portable-lib
+__bitmap_clear	P	P portable-lib
+__bitmap_or	P	P portable-lib
+__bitmap_set	P	P portable-lib
+__bitmap_weight	P	P portable-lib
+__check_object_size	S	S iov-iter-usercopy
+__clear_pages_unrolled	S	S memory-pages-stubs
+__cond_resched_lock	S	S rwsem-rcu-waitq-completion-bitwait
+__cond_resched_rwlock_write	S	S rwsem-rcu-waitq-completion-bitwait
+__cpu_online_mask	X	instrumentation-arch-debug
+__fentry__	X	instrumentation-arch-debug
+__filemap_get_folio_mpol	D	D1 page-cache-folio-writeback
+__filemap_set_wb_err	S	S memory-pages-stubs
+__flush_workqueue	S	S rwsem-rcu-waitq-completion-bitwait
+__folio_batch_release	D	D1 page-cache-folio-writeback
+__folio_lock	D	D1 page-cache-folio-writeback
+__folio_put	D	D1 page-cache-folio-writeback
+__folio_start_writeback	D	D1 page-cache-folio-writeback
+__fortify_panic	X	instrumentation-arch-debug
+__free_pages	S	S memory-pages-stubs
+__fs_parse	S	S mount-option-parse
+__fsnotify_parent	S	S feature-stubs
+__fsverity_file_open	S	S feature-stubs
+__fsverity_get_info	S	S feature-stubs
+__get_user_4	X	instrumentation-arch-debug
+__init_rwsem	S	S rwsem-rcu-waitq-completion-bitwait
+__init_swait_queue_head	S	S rwsem-rcu-waitq-completion-bitwait
+__init_waitqueue_head	S	S rwsem-rcu-waitq-completion-bitwait
+__insert_inode_hash	D	D2 inode-dentry-super-lifecycle
+__io_uring_cmd_do_in_task	S	S feature-stubs
+__io_uring_cmd_done	S	S feature-stubs
+__iomap_dio_rw	S	S block-stubs-cgroup-zoned-dio
+__kmalloc_cache_noprof	N	N alloc-kmalloc-zone-vmalloc
+__kmalloc_large_noprof	N	N alloc-kmalloc-zone-vmalloc
+__kmalloc_noprof	N	N alloc-kmalloc-zone-vmalloc
+__kmem_cache_create_args	N	N alloc-kmalloc-zone-vmalloc
+__kvmalloc_node_noprof	N	N alloc-kmalloc-zone-vmalloc
+__list_add_valid_or_report	X	instrumentation-arch-debug
+__list_del_entry_valid_or_report	X	instrumentation-arch-debug
+__mark_inode_dirty	D	D1 page-cache-folio-writeback
+__num_online_cpus	X	instrumentation-arch-debug
+__percpu_counter_compare	S	S alloc-mempool-percpu-bitmap
+__percpu_counter_init_many	S	S alloc-mempool-percpu-bitmap
+__percpu_counter_sum	S	S alloc-mempool-percpu-bitmap
+__percpu_down_read	S	S rwsem-rcu-waitq-completion-bitwait
+__percpu_up_read	S	S rwsem-rcu-waitq-completion-bitwait
+__preempt_count	X	instrumentation-arch-debug
+__put_user_4	X	instrumentation-arch-debug
+__rcu_read_lock	X	instrumentation-arch-debug
+__rcu_read_unlock	X	instrumentation-arch-debug
+__ref_stack_chk_guard	X	instrumentation-arch-debug
+__sha256_update	P	P portable-lib
+__stack_chk_fail	X	instrumentation-arch-debug
+__sw_hweight64	X	instrumentation-arch-debug
+__sysfs_match_string	S	S mount-option-parse
+__trace_set_current_state	X	instrumentation-arch-debug
+__trace_trigger_soft_disabled	X	instrumentation-arch-debug
+__tracepoint_sched_set_state_tp	X	instrumentation-arch-debug
+__ubsan_handle_out_of_bounds	X	instrumentation-arch-debug
+__ubsan_handle_shift_out_of_bounds	X	instrumentation-arch-debug
+__var_waitqueue	S	S rwsem-rcu-waitq-completion-bitwait
+__wake_up	S	S rwsem-rcu-waitq-completion-bitwait
+__x86_indirect_thunk_r10	X	instrumentation-arch-debug
+__x86_indirect_thunk_r12	X	instrumentation-arch-debug
+__x86_indirect_thunk_r13	X	instrumentation-arch-debug
+__x86_indirect_thunk_r14	X	instrumentation-arch-debug
+__x86_indirect_thunk_r8	X	instrumentation-arch-debug
+__x86_indirect_thunk_rax	X	instrumentation-arch-debug
+__x86_indirect_thunk_rbp	X	instrumentation-arch-debug
+__x86_return_thunk	X	instrumentation-arch-debug
+__xa_clear_mark	P	P portable-lib
+__xa_cmpxchg	P	P portable-lib
+__xa_store	P	P portable-lib
+__zero_page	S	S memory-pages-stubs
+_copy_from_iter	S	S iov-iter-usercopy
+_copy_from_user	S	S iov-iter-usercopy
+_copy_to_iter	S	S iov-iter-usercopy
+_copy_to_user	S	S iov-iter-usercopy
+_find_first_bit	P	P portable-lib
+_find_next_bit	P	P portable-lib
+_find_next_zero_bit	P	P portable-lib
+_printk	P	P portable-lib
+_raw_read_lock	N	N sync-spin-mutex-sema-time
+_raw_read_unlock	N	N sync-spin-mutex-sema-time
+_raw_spin_lock	N	N sync-spin-mutex-sema-time
+_raw_spin_lock_bh	N	N sync-spin-mutex-sema-time
+_raw_spin_lock_irq	N	N sync-spin-mutex-sema-time
+_raw_spin_lock_irqsave	N	N sync-spin-mutex-sema-time
+_raw_spin_trylock	N	N sync-spin-mutex-sema-time
+_raw_spin_unlock	N	N sync-spin-mutex-sema-time
+_raw_spin_unlock_bh	N	N sync-spin-mutex-sema-time
+_raw_spin_unlock_irq	N	N sync-spin-mutex-sema-time
+_raw_spin_unlock_irqrestore	N	N sync-spin-mutex-sema-time
+_raw_write_lock	N	N sync-spin-mutex-sema-time
+_raw_write_trylock	N	N sync-spin-mutex-sema-time
+_raw_write_unlock	N	N sync-spin-mutex-sema-time
+add_swap_extent	D	D1 page-cache-folio-writeback
+add_taint	X	instrumentation-arch-debug
+alloc_pages_bulk_noprof	S	S memory-pages-stubs
+alloc_pages_noprof	S	S memory-pages-stubs
+alloc_workqueue_noprof	S	S workqueue-timer-kthread
+autoremove_wake_function	S	S rwsem-rcu-waitq-completion-bitwait
+balance_dirty_pages_ratelimited	D	D1 page-cache-folio-writeback
+balance_dirty_pages_ratelimited_flags	D	D1 page-cache-folio-writeback
+bdev_file_open_by_path	D	D3 bio-block-io
+bdev_fput	D	D3 bio-block-io
+bdev_rw_virt	D	D3 bio-block-io
+bio_add_folio	D	D3 bio-block-io
+bio_add_folio_nofail	D	D3 bio-block-io
+bio_add_page	D	D3 bio-block-io
+bio_alloc_bioset	D	D3 bio-block-io
+bio_alloc_clone	D	D3 bio-block-io
+bio_associate_blkg	S	S block-stubs-cgroup-zoned-dio
+bio_associate_blkg_from_css	S	S block-stubs-cgroup-zoned-dio
+bio_endio	D	D3 bio-block-io
+bio_init	D	D3 bio-block-io
+bio_put	D	D3 bio-block-io
+bio_reset	D	D3 bio-block-io
+bio_split	D	D3 bio-block-io
+bio_split_io_at	D	D3 bio-block-io
+bio_uninit	D	D3 bio-block-io
+bioset_exit	D	D3 bio-block-io
+bioset_init	D	D3 bio-block-io
+bit_wait	S	S rwsem-rcu-waitq-completion-bitwait
+bit_wait_io	S	S rwsem-rcu-waitq-completion-bitwait
+bitmap_free	S	S alloc-mempool-percpu-bitmap
+bitmap_zalloc	S	S alloc-mempool-percpu-bitmap
+blake2b_final	P	P portable-lib
+blake2b_update	P	P portable-lib
+blk_check_plugged	D	D3 bio-block-io
+blk_finish_plug	D	D3 bio-block-io
+blk_set_stacking_limits	D	D3 bio-block-io
+blk_stack_limits	D	D3 bio-block-io
+blk_start_plug	D	D3 bio-block-io
+blk_status_to_errno	D	D3 bio-block-io
+blk_validate_limits	D	D3 bio-block-io
+blkcg_punt_bio_submit	S	S block-stubs-cgroup-zoned-dio
+blkcg_root_css	S	S block-stubs-cgroup-zoned-dio
+blkdev_issue_discard	S	S block-stubs-cgroup-zoned-dio
+blkdev_issue_zeroout	S	S block-stubs-cgroup-zoned-dio
+blkdev_report_zones_cached	S	S block-stubs-cgroup-zoned-dio
+blkdev_zone_mgmt	S	S block-stubs-cgroup-zoned-dio
+bpf_trace_run1	X	instrumentation-arch-debug
+bpf_trace_run2	X	instrumentation-arch-debug
+bpf_trace_run3	X	instrumentation-arch-debug
+bpf_trace_run4	X	instrumentation-arch-debug
+bpf_trace_run5	X	instrumentation-arch-debug
+bpf_trace_run6	X	instrumentation-arch-debug
+bsearch	P	P portable-lib
+call_rcu	S	S rwsem-rcu-waitq-completion-bitwait
+cancel_delayed_work_sync	S	S workqueue-timer-kthread
+cancel_work_sync	S	S workqueue-timer-kthread
+capable	S	S inode-field-helpers-generic-vfs
+clear_inode	D	D2 inode-dentry-super-lifecycle
+clear_nlink	S	S inode-field-helpers-generic-vfs
+clear_page_dirty_for_io	D	D1 page-cache-folio-writeback
+compat_ptr_ioctl	S	S feature-stubs
+complete	S	S rwsem-rcu-waitq-completion-bitwait
+complete_all	S	S rwsem-rcu-waitq-completion-bitwait
+const_current_task	X	instrumentation-arch-debug
+copy_folio_from_iter_atomic	S	S iov-iter-usercopy
+copy_page	S	S memory-pages-stubs
+copy_page_to_iter	S	S iov-iter-usercopy
+copy_to_user_nofault	S	S iov-iter-usercopy
+cpu_number	X	instrumentation-arch-debug
+crc32_optimizations	P	P portable-lib
+crc32c	P	P portable-lib
+current_time	S	S inode-field-helpers-generic-vfs
+d_delete	D	D2 inode-dentry-super-lifecycle
+d_instantiate	D	D2 inode-dentry-super-lifecycle
+d_instantiate_new	D	D2 inode-dentry-super-lifecycle
+d_invalidate	D	D2 inode-dentry-super-lifecycle
+d_make_root	D	D2 inode-dentry-super-lifecycle
+d_obtain_alias	D	D2 inode-dentry-super-lifecycle
+d_parent_ino	D	D2 inode-dentry-super-lifecycle
+d_prune_aliases	D	D2 inode-dentry-super-lifecycle
+d_splice_alias	D	D2 inode-dentry-super-lifecycle
+d_tmpfile	D	D2 inode-dentry-super-lifecycle
+deactivate_locked_super	D	D2 inode-dentry-super-lifecycle
+delayed_work_timer_fn	S	S workqueue-timer-kthread
+destroy_workqueue	S	S workqueue-timer-kthread
+dget_parent	D	D2 inode-dentry-super-lifecycle
+discard_new_inode	D	D2 inode-dentry-super-lifecycle
+down	N	N sync-spin-mutex-sema-time
+down_read	S	S rwsem-rcu-waitq-completion-bitwait
+down_read_interruptible	S	S rwsem-rcu-waitq-completion-bitwait
+down_read_trylock	S	S rwsem-rcu-waitq-completion-bitwait
+down_write	S	S rwsem-rcu-waitq-completion-bitwait
+down_write_trylock	S	S rwsem-rcu-waitq-completion-bitwait
+downgrade_write	S	S rwsem-rcu-waitq-completion-bitwait
+dput	D	D2 inode-dentry-super-lifecycle
+drop_nlink	S	S inode-field-helpers-generic-vfs
+dump_page	S	S memory-pages-stubs
+dump_stack	X	instrumentation-arch-debug
+end_dirop	D	D2 inode-dentry-super-lifecycle
+errno_to_blk_status	D	D3 bio-block-io
+errseq_set	S	S memory-pages-stubs
+fault_in_iov_iter_readable	S	S iov-iter-usercopy
+fault_in_iov_iter_writeable	S	S iov-iter-usercopy
+fault_in_subpage_writeable	S	S iov-iter-usercopy
+fdget	S	S inode-field-helpers-generic-vfs
+fget	S	S inode-field-helpers-generic-vfs
+fiemap_fill_next_extent	S	S inode-field-helpers-generic-vfs
+fiemap_prep	S	S inode-field-helpers-generic-vfs
+file_bdev	D	D3 bio-block-io
+file_check_and_advance_wb_err	D	D1 page-cache-folio-writeback
+file_modified	S	S inode-field-helpers-generic-vfs
+file_ra_state_init	D	D1 page-cache-folio-writeback
+file_remove_privs	S	S inode-field-helpers-generic-vfs
+file_update_time	S	S inode-field-helpers-generic-vfs
+fileattr_fill_flags	S	S inode-field-helpers-generic-vfs
+filemap_add_folio	D	D1 page-cache-folio-writeback
+filemap_alloc_folio_noprof	D	D1 page-cache-folio-writeback
+filemap_dirty_folio	D	D1 page-cache-folio-writeback
+filemap_dontcache_kick_writeback	D	D1 page-cache-folio-writeback
+filemap_fault	D	D1 page-cache-folio-writeback
+filemap_fdatawait_range	D	D1 page-cache-folio-writeback
+filemap_fdatawrite_range	D	D1 page-cache-folio-writeback
+filemap_flush	D	D1 page-cache-folio-writeback
+filemap_flush_nr	D	D1 page-cache-folio-writeback
+filemap_get_folios	D	D1 page-cache-folio-writeback
+filemap_get_folios_contig	D	D1 page-cache-folio-writeback
+filemap_get_folios_tag	D	D1 page-cache-folio-writeback
+filemap_invalidate_inode	D	D1 page-cache-folio-writeback
+filemap_map_pages	D	D1 page-cache-folio-writeback
+filemap_migrate_folio	D	D1 page-cache-folio-writeback
+filemap_range_has_page	D	D1 page-cache-folio-writeback
+filemap_range_has_writeback	D	D1 page-cache-folio-writeback
+filemap_read	D	D1 page-cache-folio-writeback
+filemap_release_folio	D	D1 page-cache-folio-writeback
+filemap_splice_read	D	D1 page-cache-folio-writeback
+filemap_write_and_wait_range	D	D1 page-cache-folio-writeback
+finish_open	S	S inode-field-helpers-generic-vfs
+finish_wait	S	S rwsem-rcu-waitq-completion-bitwait
+folio_alloc_noprof	S	S memory-pages-stubs
+folio_clear_dirty_for_io	D	D1 page-cache-folio-writeback
+folio_end_writeback	D	D1 page-cache-folio-writeback
+folio_invalidate	D	D1 page-cache-folio-writeback
+folio_mapping	D	D1 page-cache-folio-writeback
+folio_mark_accessed	D	D1 page-cache-folio-writeback
+folio_mark_dirty	D	D1 page-cache-folio-writeback
+folio_mkclean	D	D1 page-cache-folio-writeback
+folio_redirty_for_writepage	D	D1 page-cache-folio-writeback
+folio_unlock	D	D1 page-cache-folio-writeback
+folio_wait_bit	D	D1 page-cache-folio-writeback
+folio_wait_writeback	D	D1 page-cache-folio-writeback
+fput	S	S inode-field-helpers-generic-vfs
+free_anon_bdev	S	S inode-field-helpers-generic-vfs
+freeze_super	D	D2 inode-dentry-super-lifecycle
+freezer_active	S	S rwsem-rcu-waitq-completion-bitwait
+freezing_slow_path	S	S rwsem-rcu-waitq-completion-bitwait
+from_kgid	S	S inode-field-helpers-generic-vfs
+from_kuid	S	S inode-field-helpers-generic-vfs
+fs_bio_set	D	D3 bio-block-io
+fs_ftype_to_dtype	S	S inode-field-helpers-generic-vfs
+fs_holder_ops	D	D3 bio-block-io
+fs_kobj	S	S feature-stubs
+fs_param_is_enum	S	S mount-option-parse
+fs_param_is_string	S	S mount-option-parse
+fs_param_is_u32	S	S mount-option-parse
+fs_param_is_u64	S	S mount-option-parse
+fs_umode_to_ftype	S	S inode-field-helpers-generic-vfs
+fscrypt_setup_filename	S	S feature-stubs
+fserror_report	S	S feature-stubs
+fsnotify	S	S feature-stubs
+fsverity_ioctl_enable	S	S feature-stubs
+fsverity_ioctl_measure	S	S feature-stubs
+fsverity_ioctl_read_metadata	S	S feature-stubs
+fsverity_verify_blocks	S	S feature-stubs
+generate_random_guid	P	P portable-lib
+generate_random_uuid	P	P portable-lib
+generic_error_remove_folio	D	D1 page-cache-folio-writeback
+generic_file_llseek	S	S inode-field-helpers-generic-vfs
+generic_file_open	S	S inode-field-helpers-generic-vfs
+generic_fillattr	S	S inode-field-helpers-generic-vfs
+generic_permission	S	S inode-field-helpers-generic-vfs
+generic_read_dir	S	S inode-field-helpers-generic-vfs
+generic_remap_file_range_prep	S	S inode-field-helpers-generic-vfs
+generic_setlease	S	S feature-stubs
+generic_write_checks	S	S inode-field-helpers-generic-vfs
+generic_write_checks_count	S	S inode-field-helpers-generic-vfs
+get_anon_bdev	S	S inode-field-helpers-generic-vfs
+guid_null	P	P portable-lib
+iget5_locked_rcu	D	D2 inode-dentry-super-lifecycle
+iget_failed	D	D2 inode-dentry-super-lifecycle
+igrab	D	D2 inode-dentry-super-lifecycle
+ihold	D	D2 inode-dentry-super-lifecycle
+import_iovec	S	S iov-iter-usercopy
+inc_nlink	S	S inode-field-helpers-generic-vfs
+init_special_inode	S	S inode-field-helpers-generic-vfs
+init_user_ns	S	S inode-field-helpers-generic-vfs
+init_wait_entry	S	S rwsem-rcu-waitq-completion-bitwait
+init_wait_var_entry	S	S rwsem-rcu-waitq-completion-bitwait
+inode_add_bytes	S	S inode-field-helpers-generic-vfs
+inode_dio_wait	D	D1 page-cache-folio-writeback
+inode_get_bytes	S	S inode-field-helpers-generic-vfs
+inode_init_once	S	S inode-field-helpers-generic-vfs
+inode_init_owner	S	S inode-field-helpers-generic-vfs
+inode_maybe_inc_iversion	S	S inode-field-helpers-generic-vfs
+inode_newsize_ok	S	S inode-field-helpers-generic-vfs
+inode_nohighmem	S	S inode-field-helpers-generic-vfs
+inode_owner_or_capable	S	S inode-field-helpers-generic-vfs
+inode_permission	D	D2 inode-dentry-super-lifecycle
+inode_set_bytes	S	S inode-field-helpers-generic-vfs
+inode_set_ctime_current	S	S inode-field-helpers-generic-vfs
+inode_set_ctime_to_ts	S	S inode-field-helpers-generic-vfs
+inode_sub_bytes	S	S inode-field-helpers-generic-vfs
+inode_update_time	S	S inode-field-helpers-generic-vfs
+insert_inode_locked4	D	D2 inode-dentry-super-lifecycle
+invalidate_bdev	D	D3 bio-block-io
+invalidate_inode_pages2	D	D1 page-cache-folio-writeback
+invalidate_inode_pages2_range	D	D1 page-cache-folio-writeback
+invalidate_mapping_pages	D	D1 page-cache-folio-writeback
+iomap_dio_bio_end_io	S	S block-stubs-cgroup-zoned-dio
+iomap_dio_complete	S	S block-stubs-cgroup-zoned-dio
+iomap_dio_rw	S	S block-stubs-cgroup-zoned-dio
+iov_iter_alignment	S	S iov-iter-usercopy
+iov_iter_revert	S	S iov-iter-usercopy
+iov_iter_zero	S	S iov-iter-usercopy
+iput	D	D2 inode-dentry-super-lifecycle
+is_bad_inode	S	S inode-field-helpers-generic-vfs
+is_vmalloc_addr	S	S memory-pages-stubs
+iter_file_splice_write	S	S iov-iter-usercopy
+jiffies	N	N sync-spin-mutex-sema-time
+kern_path	S	S inode-field-helpers-generic-vfs
+kernel_write	S	S inode-field-helpers-generic-vfs
+kfree	N	N alloc-kmalloc-zone-vmalloc
+kill_anon_super	D	D2 inode-dentry-super-lifecycle
+kmalloc_caches	N	N alloc-kmalloc-zone-vmalloc
+kmalloc_size_roundup	N	N alloc-kmalloc-zone-vmalloc
+kmem_cache_alloc_lru_noprof	N	N alloc-kmalloc-zone-vmalloc
+kmem_cache_alloc_noprof	N	N alloc-kmalloc-zone-vmalloc
+kmem_cache_destroy	N	N alloc-kmalloc-zone-vmalloc
+kmem_cache_free	N	N alloc-kmalloc-zone-vmalloc
+kmemdup_noprof	N	N alloc-kmalloc-zone-vmalloc
+kobj_sysfs_ops	S	S feature-stubs
+kobject_add	S	S feature-stubs
+kobject_create_and_add	S	S feature-stubs
+kobject_del	S	S feature-stubs
+kobject_init	S	S feature-stubs
+kobject_init_and_add	S	S feature-stubs
+kobject_put	S	S feature-stubs
+kobject_rename	S	S feature-stubs
+kobject_uevent	S	S feature-stubs
+krealloc_node_align_noprof	N	N alloc-kmalloc-zone-vmalloc
+kset_create_and_add	S	S feature-stubs
+kset_unregister	S	S feature-stubs
+kstrdup	N	N alloc-kmalloc-zone-vmalloc
+kstrtoint	P	P portable-lib
+kstrtou8	P	P portable-lib
+kstrtouint	P	P portable-lib
+kstrtoull	P	P portable-lib
+kthread_associate_blkcg	S	S block-stubs-cgroup-zoned-dio
+kthread_create_on_node	S	S workqueue-timer-kthread
+kthread_park	S	S workqueue-timer-kthread
+kthread_parkme	S	S workqueue-timer-kthread
+kthread_should_park	S	S workqueue-timer-kthread
+kthread_should_stop	S	S workqueue-timer-kthread
+kthread_stop	S	S workqueue-timer-kthread
+ktime_get	N	N sync-spin-mutex-sema-time
+ktime_get_real_seconds	N	N sync-spin-mutex-sema-time
+ktime_get_real_ts64	N	N sync-spin-mutex-sema-time
+ktime_get_seconds	N	N sync-spin-mutex-sema-time
+kvfree	N	N alloc-kmalloc-zone-vmalloc
+kvfree_call_rcu	S	S alloc-mempool-percpu-bitmap
+list_sort	P	P portable-lib
+lock_two_nondirectories	D	D2 inode-dentry-super-lifecycle
+lockref_get	D	D2 inode-dentry-super-lifecycle
+lookup_bdev	D	D3 bio-block-io
+lzo1x_1_compress	P	P portable-lib
+lzo1x_decompress_safe	P	P portable-lib
+make_kgid	S	S inode-field-helpers-generic-vfs
+make_kuid	S	S inode-field-helpers-generic-vfs
+may_create_dentry	D	D2 inode-dentry-super-lifecycle
+may_delete_dentry	D	D2 inode-dentry-super-lifecycle
+memchr	P	P portable-lib
+memchr_inv	P	P portable-lib
+memcmp	P	P portable-lib
+memcpy	P	P portable-lib
+memdup_user	S	S iov-iter-usercopy
+memmove	P	P portable-lib
+memparse	P	P portable-lib
+mempool_alloc_noprof	S	S alloc-mempool-percpu-bitmap
+mempool_exit	S	S alloc-mempool-percpu-bitmap
+mempool_free	S	S alloc-mempool-percpu-bitmap
+mempool_init_noprof	S	S alloc-mempool-percpu-bitmap
+mempool_kfree	S	S alloc-mempool-percpu-bitmap
+mempool_kmalloc	S	S alloc-mempool-percpu-bitmap
+memset	P	P portable-lib
+migrate_folio	D	D1 page-cache-folio-writeback
+misc_deregister	S	S feature-stubs
+misc_register	S	S feature-stubs
+mnt_drop_write_file	S	S inode-field-helpers-generic-vfs
+mnt_want_write_file	S	S inode-field-helpers-generic-vfs
+mntput	D	D2 inode-dentry-super-lifecycle
+mod_delayed_work_on	S	S workqueue-timer-kthread
+mod_timer	S	S workqueue-timer-kthread
+mount_subtree	D	D2 inode-dentry-super-lifecycle
+mtree_erase	P	P portable-lib
+mtree_insert	P	P portable-lib
+mtree_load	P	P portable-lib
+mutex_init_generic	N	N sync-spin-mutex-sema-time
+mutex_lock	N	N sync-spin-mutex-sema-time
+mutex_lock_interruptible	S	S rwsem-rcu-waitq-completion-bitwait
+mutex_trylock	N	N sync-spin-mutex-sema-time
+mutex_unlock	N	N sync-spin-mutex-sema-time
+new_inode	D	D2 inode-dentry-super-lifecycle
+noop_llseek	S	S inode-field-helpers-generic-vfs
+nop_mnt_idmap	S	S inode-field-helpers-generic-vfs
+nr_cpu_ids	X	instrumentation-arch-debug
+nsecs_to_jiffies	N	N sync-spin-mutex-sema-time
+numa_node	X	instrumentation-arch-debug
+out_of_line_wait_on_bit	S	S rwsem-rcu-waitq-completion-bitwait
+page_cache_async_ra	D	D1 page-cache-folio-writeback
+page_cache_sync_ra	D	D1 page-cache-folio-writeback
+page_get_link	D	D1 page-cache-folio-writeback
+page_offset_base	X	instrumentation-arch-debug
+pagecache_get_page	D	D1 page-cache-folio-writeback
+pagecache_isize_extended	D	D1 page-cache-folio-writeback
+panic	X	instrumentation-arch-debug
+path_put	S	S inode-field-helpers-generic-vfs
+percpu_counter_add_batch	S	S alloc-mempool-percpu-bitmap
+percpu_counter_batch	S	S alloc-mempool-percpu-bitmap
+percpu_counter_destroy_many	S	S alloc-mempool-percpu-bitmap
+perf_trace_buf_alloc	X	instrumentation-arch-debug
+perf_trace_run_bpf_submit	X	instrumentation-arch-debug
+phys_base	X	instrumentation-arch-debug
+posix_acl_chmod	P	P acl-pure-logic
+posix_acl_create	P	P acl-pure-logic
+posix_acl_from_xattr	P	P acl-pure-logic
+posix_acl_to_xattr	P	P acl-pure-logic
+posix_acl_update_mode	P	P acl-pure-logic
+preempt_model_full	X	instrumentation-arch-debug
+preempt_model_lazy	X	instrumentation-arch-debug
+prepare_to_wait	S	S rwsem-rcu-waitq-completion-bitwait
+prepare_to_wait_event	S	S rwsem-rcu-waitq-completion-bitwait
+psi_memstall_enter	S	S memory-pages-stubs
+psi_memstall_leave	S	S memory-pages-stubs
+put_fs_context	S	S mount-option-parse
+queue_work_on	S	S workqueue-timer-kthread
+radix_tree_delete	P	P portable-lib
+radix_tree_gang_lookup	P	P portable-lib
+radix_tree_gang_lookup_tag	P	P portable-lib
+radix_tree_insert	P	P portable-lib
+radix_tree_lookup	P	P portable-lib
+radix_tree_preload	P	P portable-lib
+radix_tree_tag_clear	P	P portable-lib
+radix_tree_tag_set	P	P portable-lib
+raid6_gen_syndrome	P	P portable-lib
+raid6_recov_2data	P	P portable-lib
+raid6_recov_datap	P	P portable-lib
+rb_erase	P	P portable-lib
+rb_first_postorder	P	P portable-lib
+rb_insert_color	P	P portable-lib
+rb_next	P	P portable-lib
+rb_next_postorder	P	P portable-lib
+rb_prev	P	P portable-lib
+rb_replace_node	P	P portable-lib
+rcu_barrier	S	S rwsem-rcu-waitq-completion-bitwait
+read_cache_page_gfp	D	D1 page-cache-folio-writeback
+readahead_expand	D	D1 page-cache-folio-writeback
+refcount_dec_and_mutex_lock	S	S rwsem-rcu-waitq-completion-bitwait
+refcount_warn_saturate	X	instrumentation-arch-debug
+register_filesystem	S	S mount-option-parse
+rep_stos_alternative	X	instrumentation-arch-debug
+root_mem_cgroup	S	S memory-pages-stubs
+rw_verify_area	S	S inode-field-helpers-generic-vfs
+schedule	S	S rwsem-rcu-waitq-completion-bitwait
+schedule_timeout_interruptible	S	S rwsem-rcu-waitq-completion-bitwait
+schedule_timeout_killable	S	S rwsem-rcu-waitq-completion-bitwait
+schedule_timeout_uninterruptible	S	S rwsem-rcu-waitq-completion-bitwait
+scnprintf	P	P portable-lib
+security_inode_init_security	S	S feature-stubs
+seq_escape_mem	S	S feature-stubs
+seq_printf	S	S feature-stubs
+seq_putc	S	S feature-stubs
+seq_write	S	S feature-stubs
+set_anon_super_fc	D	D2 inode-dentry-super-lifecycle
+set_blocksize	D	D3 bio-block-io
+set_cached_acl	P	P acl-pure-logic
+set_default_d_op	D	D2 inode-dentry-super-lifecycle
+set_nlink	S	S inode-field-helpers-generic-vfs
+setattr_copy	S	S inode-field-helpers-generic-vfs
+setattr_prepare	S	S inode-field-helpers-generic-vfs
+sget_fc	D	D2 inode-dentry-super-lifecycle
+sha256	P	P portable-lib
+sha256_final	P	P portable-lib
+sha256_init	P	P portable-lib
+shrinker_alloc	S	S memory-pages-stubs
+shrinker_free	S	S memory-pages-stubs
+shrinker_register	S	S memory-pages-stubs
+simple_dir_inode_operations	D	D2 inode-dentry-super-lifecycle
+simple_dir_operations	D	D2 inode-dentry-super-lifecycle
+simple_inode_init_ts	S	S inode-field-helpers-generic-vfs
+simple_rename_timestamp	S	S inode-field-helpers-generic-vfs
+sized_strscpy	P	P portable-lib
+skip_spaces	P	P portable-lib
+snprintf	P	P portable-lib
+sort	P	P portable-lib
+start_creating_killable	D	D2 inode-dentry-super-lifecycle
+start_removing_killable	D	D2 inode-dentry-super-lifecycle
+strchr	P	P portable-lib
+strcmp	P	P portable-lib
+strcspn	P	P portable-lib
+strlen	P	P portable-lib
+strncmp	P	P portable-lib
+strnlen	P	P portable-lib
+strrchr	P	P portable-lib
+submit_bio	D	D3 bio-block-io
+submit_bio_wait	D	D3 bio-block-io
+super_setup_bdi	D	D3 bio-block-io
+sync_blockdev	D	D3 bio-block-io
+sync_blockdev_range	D	D3 bio-block-io
+sync_filesystem	D	D2 inode-dentry-super-lifecycle
+synchronize_rcu	S	S rwsem-rcu-waitq-completion-bitwait
+sysfs_create_files	S	S feature-stubs
+sysfs_create_group	S	S feature-stubs
+sysfs_create_link	S	S feature-stubs
+sysfs_emit	S	S feature-stubs
+sysfs_emit_at	S	S feature-stubs
+sysfs_merge_group	S	S feature-stubs
+sysfs_notify	S	S feature-stubs
+sysfs_remove_files	S	S feature-stubs
+sysfs_remove_group	S	S feature-stubs
+sysfs_remove_link	S	S feature-stubs
+sysfs_unmerge_group	S	S feature-stubs
+sysfs_update_group	S	S feature-stubs
+system_dfl_wq	S	S workqueue-timer-kthread
+system_percpu_wq	S	S workqueue-timer-kthread
+tag_pages_for_writeback	D	D1 page-cache-folio-writeback
+thaw_super	D	D2 inode-dentry-super-lifecycle
+this_cpu_off	X	instrumentation-arch-debug
+thp_get_unmapped_area	S	S memory-pages-stubs
+timer_delete_sync	S	S workqueue-timer-kthread
+timer_init_key	S	S workqueue-timer-kthread
+touch_atime	S	S inode-field-helpers-generic-vfs
+trace_event_buffer_commit	X	instrumentation-arch-debug
+trace_event_buffer_reserve	X	instrumentation-arch-debug
+trace_event_printf	X	instrumentation-arch-debug
+trace_event_raw_init	X	instrumentation-arch-debug
+trace_event_reg	X	instrumentation-arch-debug
+trace_handle_return	X	instrumentation-arch-debug
+trace_print_flags_seq	X	instrumentation-arch-debug
+trace_print_symbols_seq	X	instrumentation-arch-debug
+trace_raw_output_prep	X	instrumentation-arch-debug
+tracepoint_srcu	X	instrumentation-arch-debug
+truncate_inode_pages	D	D1 page-cache-folio-writeback
+truncate_inode_pages_final	D	D1 page-cache-folio-writeback
+truncate_inode_pages_range	D	D1 page-cache-folio-writeback
+truncate_pagecache	D	D1 page-cache-folio-writeback
+truncate_pagecache_range	D	D1 page-cache-folio-writeback
+truncate_setsize	D	D1 page-cache-folio-writeback
+try_to_writeback_inodes_sb	D	D1 page-cache-folio-writeback
+unlock_new_inode	D	D2 inode-dentry-super-lifecycle
+unlock_page	D	D1 page-cache-folio-writeback
+unlock_two_nondirectories	D	D2 inode-dentry-super-lifecycle
+unregister_filesystem	S	S mount-option-parse
+up	N	N sync-spin-mutex-sema-time
+up_read	S	S rwsem-rcu-waitq-completion-bitwait
+up_write	S	S rwsem-rcu-waitq-completion-bitwait
+uuid_null	P	P portable-lib
+validate_usercopy_range	S	S iov-iter-usercopy
+vcalloc_noprof	S	S inode-field-helpers-generic-vfs
+vfree	N	N alloc-kmalloc-zone-vmalloc
+vfs_create_mount	D	D2 inode-dentry-super-lifecycle
+vfs_dup_fs_context	S	S mount-option-parse
+vfs_fsync_range	S	S inode-field-helpers-generic-vfs
+vfs_setpos	S	S inode-field-helpers-generic-vfs
+vfs_utimes	S	S inode-field-helpers-generic-vfs
+vmalloc_noprof	N	N alloc-kmalloc-zone-vmalloc
+vmalloc_to_page	S	S memory-pages-stubs
+vmemmap_base	X	instrumentation-arch-debug
+wait_for_completion	S	S rwsem-rcu-waitq-completion-bitwait
+wait_for_completion_interruptible	S	S rwsem-rcu-waitq-completion-bitwait
+wait_for_completion_io	S	S rwsem-rcu-waitq-completion-bitwait
+wake_up_bit	S	S rwsem-rcu-waitq-completion-bitwait
+wake_up_process	S	S rwsem-rcu-waitq-completion-bitwait
+wake_up_var	S	S rwsem-rcu-waitq-completion-bitwait
+wbc_account_cgroup_owner	S	S block-stubs-cgroup-zoned-dio
+wbc_attach_fdatawrite_inode	S	S block-stubs-cgroup-zoned-dio
+wbc_detach_inode	S	S block-stubs-cgroup-zoned-dio
+work_busy	S	S workqueue-timer-kthread
+workqueue_set_max_active	S	S workqueue-timer-kthread
+xa_destroy	P	P portable-lib
+xa_erase	P	P portable-lib
+xa_find	P	P portable-lib
+xa_find_after	P	P portable-lib
+xa_load	P	P portable-lib
+xa_store	P	P portable-lib
+xas_clear_mark	P	P portable-lib
+xas_find_marked	P	P portable-lib
+xas_load	P	P portable-lib
+xas_pause	P	P portable-lib
+xas_set_mark	P	P portable-lib
+xattr_full_name	P	P acl-pure-logic
+xor_gen	P	P portable-lib
+xxh64	P	P portable-lib
+xxh64_digest	P	P portable-lib
+xxh64_reset	P	P portable-lib
+xxh64_update	P	P portable-lib
+zero_fill_bio	D	D3 bio-block-io
+zlib_deflate	P	P portable-lib
+zlib_deflateEnd	P	P portable-lib
+zlib_deflateInit2	P	P portable-lib
+zlib_deflate_dfltcc_enabled	P	P portable-lib
+zlib_deflate_workspacesize	P	P portable-lib
+zlib_inflate	P	P portable-lib
+zlib_inflateEnd	P	P portable-lib
+zlib_inflateInit2	P	P portable-lib
+zlib_inflate_workspacesize	P	P portable-lib
+zstd_compress_stream	P	P portable-lib
+zstd_cstream_workspace_bound	P	P portable-lib
+zstd_decompress_stream	P	P portable-lib
+zstd_dstream_workspace_bound	P	P portable-lib
+zstd_end_stream	P	P portable-lib
+zstd_get_error_code	P	P portable-lib
+zstd_get_params	P	P portable-lib
+zstd_init_cstream	P	P portable-lib
+zstd_init_dstream	P	P portable-lib
+zstd_is_error	P	P portable-lib
