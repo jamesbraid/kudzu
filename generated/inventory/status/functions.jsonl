@@ -12885,7 +12885,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27293,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":27305,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27306,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27307,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":27307,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27313,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27314,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27315,"section":"","state":"To do"}
@@ -12949,7 +12949,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27405,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27406,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27407,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":27408,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":27408,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#pci-configuration-access-and-driver-registration-bridge","grade":"named-only","row":27410,"section":"PCI configuration access and driver registration (Bridge)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":27411,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-programmed-io-windows","grade":"named-only","row":27414,"section":"Hub programmed-I/O windows","state":"To do"}
@@ -16255,7 +16255,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31296,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31297,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":31298,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31299,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":31299,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":31300,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":31301,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31302,"section":"","state":"To do"}
@@ -16456,7 +16456,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31497,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":31498,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":31499,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":31500,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":31500,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#path-shapes-by-machine","grade":"named-only","row":31501,"section":"Path shapes by machine","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":31502,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":31503,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -17594,7 +17594,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":32635,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":32636,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":32637,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":32638,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":32638,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":32639,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":32640,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":32641,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -26037,9 +26037,10 @@
 {"doc":"","grade":"named-only","row":43150,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":43151,"section":"","state":"To do"}
 {"doc":"software/kernel/ioconfig.md#who-sets-it-in-the-kernel","grade":"named-only","row":43155,"section":"Who sets it in the kernel","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":43158,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43159,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43160,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43161,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":43160,"section":"USB keyboards","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":43161,"section":"USB keyboards","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43162,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":43164,"section":"USB keyboards","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43165,"section":"","state":"To do"}
@@ -26181,10 +26182,10 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43331,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43332,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43333,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43334,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":43334,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43335,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43336,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43337,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":43336,"section":"Graphics console on a graphics-brick system","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":43337,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43338,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43339,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43340,"section":"","state":"To do"}
@@ -27369,7 +27370,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44742,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44743,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":44744,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":44745,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":44745,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":44746,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":44747,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":44748,"section":"","state":"To do"}
@@ -27585,7 +27586,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":44958,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":44959,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":44960,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":44961,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":44961,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#path-shapes-by-machine","grade":"named-only","row":44962,"section":"Path shapes by machine","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":44963,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":44964,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -27649,7 +27650,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45029,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45030,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45031,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45032,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":45032,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45033,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45034,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45036,"section":"","state":"To do"}
@@ -28764,7 +28765,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":46190,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":46191,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":46192,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":46193,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":46193,"section":"USB keyboards","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":46195,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":46196,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":46197,"section":"","state":"To do"}
@@ -29031,7 +29032,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":46506,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":46507,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":46508,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":46509,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":46509,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":46510,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":46511,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":46512,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -35008,7 +35009,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54007,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":54019,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54020,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54021,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":54021,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54027,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54028,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54029,"section":"","state":"To do"}
@@ -35072,7 +35073,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54119,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54120,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54121,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":54122,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":54122,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#pci-configuration-access-and-driver-registration-bridge","grade":"named-only","row":54124,"section":"PCI configuration access and driver registration (Bridge)","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-unix.IP35.md#readings-6522unixip35","grade":"located","row":54125,"section":"Readings: `6.5.22/unix.IP35`","state":"Partial"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-programmed-io-windows","grade":"named-only","row":54128,"section":"Hub programmed-I/O windows","state":"To do"}
@@ -37257,7 +37258,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":57518,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":57519,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":57520,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":57521,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":57521,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":57522,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":57523,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":57524,"section":"","state":"To do"}
@@ -37314,7 +37315,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":57575,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":57576,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":57577,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":57578,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":57578,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":57579,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":57580,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":57581,"section":"","state":"To do"}
@@ -44237,7 +44238,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":67610,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":67611,"section":"","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#17-pseudo-interfaces-and-point-to-point-links-in-6530","grade":"named-only","row":67612,"section":"1.7 Pseudo-interfaces and point-to-point links in 6.5.30","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":67613,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":67613,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"","grade":"named-only","row":67614,"section":"","state":"To do"}
 {"doc":"software/kernel/input-path.md#the-path-in-order","grade":"named-only","row":67615,"section":"The path, in order","state":"To do"}
 {"doc":"","grade":"named-only","row":67616,"section":"","state":"To do"}
@@ -47994,7 +47995,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":73765,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":73766,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":73767,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":73768,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":73768,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":73769,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":73770,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":73771,"section":"","state":"To do"}
@@ -48071,7 +48072,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":73847,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":73848,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":73849,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":73850,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":73850,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":73851,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":73852,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":73853,"section":"","state":"To do"}
@@ -51341,8 +51342,8 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":78019,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":78031,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":78032,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":78033,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":78039,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":78033,"section":"Graphics console on a graphics-brick system","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":78039,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#pci-configuration-access-and-driver-registration-bridge","grade":"named-only","row":78041,"section":"PCI configuration access and driver registration (Bridge)","state":"To do"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":78042,"section":"Other builds","state":"Done"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-programmed-io-windows","grade":"named-only","row":78045,"section":"Hub programmed-I/O windows","state":"To do"}
@@ -52269,7 +52270,7 @@
 {"doc":"software/kernel/vfs-layering.md#33-credentials","grade":"named-only","row":79159,"section":"3.3 Credentials","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":79160,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":79161,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":79166,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":79166,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#path-shapes-by-machine","grade":"named-only","row":79167,"section":"Path shapes by machine","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":79168,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":79169,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -57835,7 +57836,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":86704,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":86705,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":86706,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":86707,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":86707,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":86708,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":86709,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":86710,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -61626,7 +61627,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":92690,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":92691,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":92692,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":92693,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":92693,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":92694,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":92695,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":92696,"section":"","state":"To do"}
@@ -61703,7 +61704,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":92774,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":92775,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":92776,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":92777,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":92777,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":92778,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":92779,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":92780,"section":"","state":"To do"}
@@ -64965,7 +64966,7 @@
 {"doc":"","grade":"named-only","row":96898,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":96899,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":96900,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":96901,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":96901,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#path-shapes-by-machine","grade":"named-only","row":96902,"section":"Path shapes by machine","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":96903,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":96904,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -69912,7 +69913,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":103728,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":103729,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":103730,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":103731,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":103731,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":103732,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":103733,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":103734,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -73127,7 +73128,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":108918,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":108919,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":108920,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":108921,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":108921,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":108922,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":108923,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":108924,"section":"","state":"To do"}
@@ -73184,7 +73185,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":108975,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":108976,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":108977,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":108978,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":108978,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":108979,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":108980,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":108981,"section":"","state":"To do"}
@@ -80141,7 +80142,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":118529,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":118530,"section":"","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#17-pseudo-interfaces-and-point-to-point-links-in-6530","grade":"named-only","row":118531,"section":"1.7 Pseudo-interfaces and point-to-point links in 6.5.30","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":118532,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":118532,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"","grade":"named-only","row":118533,"section":"","state":"To do"}
 {"doc":"software/kernel/input-path.md#the-path-in-order","grade":"named-only","row":118534,"section":"The path, in order","state":"To do"}
 {"doc":"","grade":"named-only","row":118535,"section":"","state":"To do"}
@@ -83459,7 +83460,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":123783,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":123784,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":123785,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":123786,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":123786,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":123787,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":123788,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":123789,"section":"","state":"To do"}
@@ -83538,7 +83539,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":123866,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":123867,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":123868,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":123869,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":123869,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":123870,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":123871,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":123872,"section":"","state":"To do"}
@@ -86742,8 +86743,8 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128000,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":128012,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128013,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128014,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128020,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":128014,"section":"Graphics console on a graphics-brick system","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":128020,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#pci-configuration-access-and-driver-registration-bridge","grade":"named-only","row":128022,"section":"PCI configuration access and driver registration (Bridge)","state":"To do"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":128023,"section":"Other builds","state":"Done"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-programmed-io-windows","grade":"named-only","row":128026,"section":"Hub programmed-I/O windows","state":"To do"}
@@ -87416,10 +87417,10 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128741,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128742,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128743,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128744,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":128744,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128745,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128746,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128747,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":128746,"section":"Graphics console on a graphics-brick system","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":128747,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128748,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128749,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":128750,"section":"","state":"To do"}
@@ -87719,7 +87720,7 @@
 {"doc":"","grade":"named-only","row":129090,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":129091,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":129092,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":129093,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":129093,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"understood","row":129094,"section":"Who reads it, and the two messages","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":129095,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":129096,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -93124,7 +93125,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":136366,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":136367,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":136368,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":136369,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":136369,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":136370,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":136371,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":136372,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -93691,7 +93692,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137641,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137642,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137643,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137644,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":137644,"section":"USB keyboards","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137646,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137647,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137648,"section":"","state":"To do"}
@@ -93782,9 +93783,10 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":137784,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":137785,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"software/kernel/ioconfig.md#who-sets-it-in-the-kernel","grade":"named-only","row":137789,"section":"Who sets it in the kernel","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":137792,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137793,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137794,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137795,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":137794,"section":"USB keyboards","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":137795,"section":"USB keyboards","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137796,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":137798,"section":"USB keyboards","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137799,"section":"","state":"To do"}
@@ -93811,7 +93813,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137832,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137833,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137834,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137835,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":137835,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137836,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137837,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":137839,"section":"","state":"To do"}
@@ -99785,6 +99787,7 @@
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":192671,"section":"How a program is started","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#hooks-on-the-system-call-path","grade":"named-only","row":192672,"section":"Hooks on the system call path","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":192673,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":192674,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#start-up","grade":"named-only","row":192686,"section":"Start-up","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":192688,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":192689,"section":"How a program is started","state":"To do"}
@@ -103648,7 +103651,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197592,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197593,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":197594,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":197595,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":197595,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":197596,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":197597,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":197598,"section":"","state":"To do"}
@@ -103848,7 +103851,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":197792,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":197793,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":197794,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":197795,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":197795,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#path-shapes-by-machine","grade":"named-only","row":197796,"section":"Path shapes by machine","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":197797,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":197798,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -105107,7 +105110,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":199100,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":199101,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":199102,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":199103,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":199103,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":199104,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":199105,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":199106,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -110641,7 +110644,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206435,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":206447,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206448,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206449,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":206449,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206455,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206456,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206457,"section":"","state":"To do"}
@@ -110705,7 +110708,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206547,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206548,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206549,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":206550,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":206550,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#pci-configuration-access-and-driver-registration-bridge","grade":"named-only","row":206552,"section":"PCI configuration access and driver registration (Bridge)","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.30-unix.IP27.md#readings-6530unixip27","grade":"located","row":206553,"section":"Readings: `6.5.30/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-programmed-io-windows","grade":"named-only","row":206556,"section":"Hub programmed-I/O windows","state":"To do"}
@@ -114064,7 +114067,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210515,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210516,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":210517,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210518,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":210518,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":210519,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":210520,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210521,"section":"","state":"To do"}
@@ -114265,7 +114268,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210716,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":210717,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":210718,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":210719,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":210719,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#path-shapes-by-machine","grade":"named-only","row":210720,"section":"Path shapes by machine","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":210721,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":210722,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -115427,7 +115430,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":211927,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":211928,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":211929,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":211930,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":211930,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":211931,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":211932,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":211933,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -124059,9 +124062,10 @@
 {"doc":"","grade":"named-only","row":223184,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":223185,"section":"","state":"To do"}
 {"doc":"software/kernel/ioconfig.md#who-sets-it-in-the-kernel","grade":"named-only","row":223189,"section":"Who sets it in the kernel","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":223192,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223193,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223194,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223195,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":223194,"section":"USB keyboards","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":223195,"section":"USB keyboards","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223196,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":223198,"section":"USB keyboards","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223199,"section":"","state":"To do"}
@@ -124203,10 +124207,10 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223366,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223367,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223368,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223369,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":223369,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223370,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223371,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223372,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":223371,"section":"Graphics console on a graphics-brick system","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":223372,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223373,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223374,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223375,"section":"","state":"To do"}
@@ -125387,7 +125391,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224945,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224946,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":224947,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":224948,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":224948,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":224949,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":224950,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":224951,"section":"","state":"To do"}
@@ -125603,8 +125607,9 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225161,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":225162,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":225163,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":225164,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"","grade":"named-only","row":225187,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225223,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":225223,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#path-shapes-by-machine","grade":"named-only","row":225224,"section":"Path shapes by machine","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":225225,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":225226,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -125667,7 +125672,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225290,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225291,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225292,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225293,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":225293,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225294,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225295,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":225297,"section":"","state":"To do"}
@@ -126806,7 +126811,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226524,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226525,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226526,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226527,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":226527,"section":"USB keyboards","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226529,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226530,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226531,"section":"","state":"To do"}
@@ -127073,7 +127078,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":226840,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":226841,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":226842,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226843,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":226843,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":226844,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":226845,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":226846,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -133013,7 +133018,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234620,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":234632,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234633,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234634,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":234634,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234640,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234641,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234642,"section":"","state":"To do"}
@@ -133077,7 +133082,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234732,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234733,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234734,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":234735,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":234735,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#pci-configuration-access-and-driver-registration-bridge","grade":"named-only","row":234737,"section":"PCI configuration access and driver registration (Bridge)","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-unix.IP35.md#pcireg_intr_addr_addr_set-in-6530unixip35-at-0xc0000000000b3458","grade":"located","row":234738,"section":"`pcireg_intr_addr_addr_set` in `6.5.30/unix.IP35` at 0xc0000000000b3458","state":"Partial"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-programmed-io-windows","grade":"named-only","row":234741,"section":"Hub programmed-I/O windows","state":"To do"}
@@ -135726,7 +135731,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":239826,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":239827,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":239828,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":239829,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":239829,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":239830,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":239831,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":239832,"section":"","state":"To do"}
@@ -135803,7 +135808,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":239908,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":239909,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":239910,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":239911,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":239911,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":239912,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":239913,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":239914,"section":"","state":"To do"}
@@ -139090,8 +139095,8 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":244083,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":244095,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":244096,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":244097,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":244103,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":244097,"section":"Graphics console on a graphics-brick system","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":244103,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#pci-configuration-access-and-driver-registration-bridge","grade":"named-only","row":244105,"section":"PCI configuration access and driver registration (Bridge)","state":"To do"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":244106,"section":"Other builds","state":"Done"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-programmed-io-windows","grade":"named-only","row":244109,"section":"Hub programmed-I/O windows","state":"To do"}
@@ -140012,7 +140017,7 @@
 {"doc":"software/kernel/vfs-layering.md#33-credentials","grade":"named-only","row":245242,"section":"3.3 Credentials","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":245243,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":245244,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":245249,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":245249,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#path-shapes-by-machine","grade":"named-only","row":245250,"section":"Path shapes by machine","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":245251,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":245252,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -145533,7 +145538,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":253166,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":253167,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":253168,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":253169,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":253169,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":253170,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":253171,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":253172,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -149388,7 +149393,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":259640,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":259641,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":259642,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":259643,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":259643,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":259644,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":259645,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":259646,"section":"","state":"To do"}
@@ -149465,7 +149470,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":259724,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":259725,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":259726,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":259727,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":259727,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":259728,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":259729,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":259730,"section":"","state":"To do"}
@@ -152732,7 +152737,7 @@
 {"doc":"","grade":"named-only","row":263887,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":263888,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":263889,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":263890,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":263890,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"software/kernel/hwgraph-paths.md#path-shapes-by-machine","grade":"named-only","row":263891,"section":"Path shapes by machine","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":263892,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":263893,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -157761,7 +157766,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":271236,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":271237,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":271238,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":271239,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":271239,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":271240,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":271241,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":271242,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -161181,7 +161186,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":277147,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":277148,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":277149,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":277150,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":277150,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":277151,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":277152,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":277153,"section":"","state":"To do"}
@@ -161238,7 +161243,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":277204,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":277205,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":277206,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":277207,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":277207,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":277208,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":277209,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":277210,"section":"","state":"To do"}
@@ -168832,7 +168837,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":288171,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"","grade":"named-only","row":288172,"section":"","state":"To do"}
 {"doc":"software/kernel/network-dataplane-and-vfs.md#17-pseudo-interfaces-and-point-to-point-links-in-6530","grade":"named-only","row":288173,"section":"1.7 Pseudo-interfaces and point-to-point links in 6.5.30","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":288174,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":288174,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"","grade":"named-only","row":288175,"section":"","state":"To do"}
 {"doc":"software/kernel/input-path.md#the-path-in-order","grade":"named-only","row":288176,"section":"The path, in order","state":"To do"}
 {"doc":"","grade":"named-only","row":288177,"section":"","state":"To do"}
@@ -172191,6 +172196,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293772,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293773,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293774,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":293775,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":293798,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293837,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":293838,"section":"","state":"To do"}
@@ -172664,7 +172670,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":294740,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":294741,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":294742,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":294743,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":294743,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":294744,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":294745,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":294746,"section":"","state":"To do"}
@@ -172743,7 +172749,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":294823,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":294824,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip32/readings/6.5.22-crime.a-crime.o.md#readings-6522usrcpusysgenip32bootcrimeacrimeo","grade":"named-only","row":294825,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP32boot/crime.a(crime.o)`","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":294826,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":294826,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":294827,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/ip30/readings/6.5.22-odyssey.a-odsy_attach.o.md#readings-6522usrcpusysgenip30bootodysseyaodsy_attacho","grade":"named-only","row":294828,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP30boot/odyssey.a(odsy_attach.o)`","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":294829,"section":"","state":"To do"}
@@ -175943,8 +175949,8 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299165,"section":"","state":"To do"}
 {"doc":"software/kernel/ip27-kernel-io.md#hub-address-checks-error-counters-and-kick-set-up","grade":"named-only","row":299177,"section":"Hub address checks, error counters and kick set-up","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299178,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299179,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299185,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":299179,"section":"Graphics console on a graphics-brick system","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":299185,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"software/kernel/ip27-driver-attach-interrupts.md#pci-configuration-access-and-driver-registration-bridge","grade":"named-only","row":299187,"section":"PCI configuration access and driver registration (Bridge)","state":"To do"}
 {"doc":"formats/nic_record/README.md#other-builds","grade":"understood","row":299188,"section":"Other builds","state":"Done"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-programmed-io-windows","grade":"named-only","row":299191,"section":"Hub programmed-I/O windows","state":"To do"}
@@ -176617,10 +176623,10 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299910,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299911,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299912,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299913,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":299913,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299914,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299915,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299916,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":299915,"section":"Graphics console on a graphics-brick system","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":299916,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299917,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299918,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":299919,"section":"","state":"To do"}
@@ -176919,7 +176925,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":300396,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":300397,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/kernel-debugger-commands.md#commands-per-object","grade":"named-only","row":300422,"section":"Commands per object","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":300426,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":300426,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"understood","row":300427,"section":"Who reads it, and the two messages","state":"Done"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":300428,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":300429,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -182278,7 +182284,7 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":307956,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":307957,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":307958,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":307959,"section":"","state":"To do"}
+{"doc":"software/kernel/input-path.md#1-path-to-xsgi-wakeup-and-any-wait-that-needs-a-ps2-event","grade":"named-only","row":307959,"section":"1. Path to Xsgi, wakeup, and any wait that needs a PS/2 event","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":307960,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":307961,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":307962,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
@@ -182843,7 +182849,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309244,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309245,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309246,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309247,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":309247,"section":"USB keyboards","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309249,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309250,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309251,"section":"","state":"To do"}
@@ -182934,9 +182940,10 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":309387,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-ioc3_pckm.o.md#readings-6522usrcpusysgenip27bootioc3_pckmo","grade":"named-only","row":309388,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/ioc3_pckm.o`","state":"To do"}
 {"doc":"software/kernel/ioconfig.md#who-sets-it-in-the-kernel","grade":"named-only","row":309392,"section":"Who sets it in the kernel","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#graphics-console-on-a-graphics-brick-system","grade":"named-only","row":309395,"section":"Graphics console on a graphics-brick system","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309396,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309397,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309398,"section":"","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":309397,"section":"USB keyboards","state":"To do"}
+{"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":309398,"section":"USB keyboards","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309399,"section":"","state":"To do"}
 {"doc":"software/kernel/ip35-headless-input.md#usb-keyboards","grade":"named-only","row":309401,"section":"USB keyboards","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309402,"section":"","state":"To do"}
@@ -182963,7 +182970,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309435,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309436,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309437,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309438,"section":"","state":"To do"}
+{"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":309438,"section":"Who reads it, and the two messages","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309439,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309440,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":309442,"section":"","state":"To do"}
