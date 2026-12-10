@@ -279,7 +279,7 @@ What that does to an XFS call: `xfs_iaccess` (0xc00000000035a5f4) first refuses 
 
 ### 3.4 What an XFS vnode requires
 
-Read in the `xfs_vnodeops` routines at the addresses of the table (0xc0000000015ea818; position word 0x00040101). The vnode is the object at +8 of the descriptor and the XFS inode begins 0x30 bytes before the descriptor (the routines subtract 0x30 from `a0`). Established unless marked.
+Read in the `xfs_vnodeops` routines at the addresses of the table (0xc0000000015ea818; position word 0x00040101). The vnode is the object at +8 of the descriptor and the XFS inode begins 0x30 bytes before the descriptor (the routines subtract 0x30 from `a0`), so a stacking layer must pass the descriptor taken from the XFS vnode's own behavior chain, never its own descriptor: the address arithmetic would land on the wrong record (Inferred from the arithmetic). Established unless marked.
 
 Lookup. `xfs_lookup` (0xc0000000003677f0, 484 bytes) takes the directory's iolock shared (`xfs_ilock_map_shared`), checks execute permission with `xfs_iaccess(…, credential)`, then `xfs_dir_lookup_int`, which uses the name cache (`dnlc_lookup_fast`, `dnlc_enter_fast`). It returns the vnode with a reference held; the caller owes a `vn_rele`. If the vnode found is a block or character device or a FIFO, `xfs_lookup` calls `spec_vp` and returns the specfs vnode in its place, so a device node in an XFS directory is not an XFS vnode to the caller.
 
