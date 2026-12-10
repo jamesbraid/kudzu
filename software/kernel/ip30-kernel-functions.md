@@ -230,8 +230,7 @@ error"), connects it to `pcibr_error_intr_handler` with `xtalk_intr_connect` and
 bits in a stored constant with `pcireg_intr_enable_set`, sets interrupt mode 0 and flushes with `pcireg_tflush_get`.
 Revision-dependent flag bits go into +0x7c (0x80000 below key 0xc0022; 0x800 below the prefetch-enable key; 0x20000
 below the write-gather key). It creates three resource windows with `pciio_device_win_map_new` and
-`pciio_device_win_populate` (0x10000000 bytes at 0x100000, 0x100000 at 0x4000,
-0x40000000 at 0x100000), registers a wildcard device record, and loops over the slots calling `pcibr_slot_info_init`,
+`pciio_device_win_populate` (a 0x10000000-byte I/O map in 1 MB units populated 0xff00000 from 0x200000, a 0x100000-byte map in 16 KB units populated 0xfc000 from 0x4000, a 0x40000000-byte memory map in 1 MB units populated 0x3ff00000 from 0x200000; see [ip30-pci-bridge.md](ip30-pci-bridge.md)), registers a wildcard device record, and loops over the slots calling `pcibr_slot_info_init`,
 `pcibr_slot_addr_space_init`, `pcibr_slot_device_init` and `pcibr_slot_guest_info_init` in turn, then
 `pcibr_initial_rrb`, `pcibr_rrb_alloc_init(soft, 1,
 0, 8)` when the board string contains "030-1275-",
