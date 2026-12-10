@@ -87,7 +87,7 @@ The model, from the routines and their messages: a snapshot is a copy-on-write v
 
 `xvm_open_repository` (0x4f60, 1608 bytes) and `xvm_mount_repository` (0x4d04, 364 bytes) open and mount the repository by uuid, building its path from `/xvm/repositories/%s/%s`; `xvm_build_regmap` (0x3890, 544 bytes) builds the region map from the repository file's block map (`xvm_get_bmap`). `xvm_delete_snapshot` (0x564, 1360 bytes) removes the snapshot element and the repository file and directory with `vn_remove`; `xvm_collapse_cow_commit` (0x440, 292 bytes) removes the repository mount point on collapse. Established.
 
-Snapshot creation freezes the base filesystem: `xvm_fs_freeze` (`xvm_irix_snapshot.o`, 0xdb4, 208 bytes) calls the XFS freeze routine `xfs_fs_freeze` and `xvm_fs_thaw` (0xe84, 128 bytes) thaws it; the failure messages are "Can't freeze base volume" and "Can't unfreeze base volume". Established.
+Snapshot creation freezes the base filesystem: `xvm_fs_freeze` (`xvm_irix_snapshot.o`, 0xdb4, 208 bytes) calls the XFS freeze routine `xfs_fs_freeze` and `xvm_fs_thaw` (0xe84, 128 bytes) thaws it; the failure messages are "Can't freeze base volume" and "Can't unfreeze base volume". Established. The copy-before-write ordering (reserve, copy, force the repository log, then write the base), its durability and the crash cases are in [xvm-snapshot.md](xvm-snapshot.md) ("The copy and its durable ordering" and "Crash points, case by case"); the disk write cache below XVM is the one open part.
 
 ### How user space drives it
 
