@@ -25,7 +25,17 @@ Grades: **established** (routine read in full from the shipped binary or from th
 
 ## USB keyboards
 
-`usb_early_pckminit` is an empty routine. A USB HID keyboard is recognised by `usb_hid_iskbd` (0xc0000000002037ec), which looks through the interface descriptors for a boot-class keyboard entry; the exact field it tests is not decoded. The ARCS-side USB keyboard path is the PROM's (`/dev/input/usb/keyboard`). How the kernel's HID driver registers a console keyboard and whether it competes with PS/2 for the console was not read. Unknown.
+`usb_early_pckminit` is an empty routine. A USB HID keyboard is recognised by `usb_hid_iskbd` (0xc0000000002037ec), which looks through the interface descriptors for a boot-class keyboard entry; the exact field it tests is not decoded. The ARCS-side USB keyboard path is the PROM's (`/dev/input/usb/keyboard`). How the kernel's HID driver registers a console keyboard and whether it competes with PS/2 for the console: see the next paragraph for the selection; the competition with PS/2 was not read. Unknown for that part.
+
+`usb_pckm_checkcons` (0xc0000000000c86f4) picks the USB console keyboard by the PROM variable `ConsoleIn` (`kopt_find`): when the value contains `/usb/` and equals `/dev/input/usb/keyboard`, the first USB keyboard seen becomes the console keyboard; otherwise the value must name the keyboard's own path (`/hw/module/...` mapped to the `/dev/input/` form with `usb_device_path`). With no `/usb/` in the value the first keyboard seen also wins. `usb_pckm_kbdexists` (0xc0000000000c8908) tests bit 0 of the chosen keyboard's flag word. Established (routine read; strings from the pool at 0xc00000000049d5a8). The HID parsing and the event path into `shmiq` were not read.
+
+## Graphics console on a graphics-brick system
+
+Which kernel code gives an IP35 InfiniteReality pipe its graphics software, and whether a graphics brick supplies the keyboard. Established from `6.5.30/unix.IP35` and the `IP35boot` objects unless marked.
+
+- The pipe is a crosstalk widget driver. `kona_init` (0xc0000000004789ac) walks the pipes found by `find_konapipe`, allocates board data for each, then calls `xwidget_driver_register` with part 0xc102, manufacturer 682 and the prefix `kona_`. `kona_attach` (0xc000000000479880, 1,256 bytes) maps the board, connects its interrupts (`xtalk_intr_alloc`, `xtalk_intr_connect`), resets the widget with `xwidget_gfx_reset`, builds the NIC label with `nic_xg_vertex_info`, adds the hwgraph edge with `GfxAddHwgraphEdge` and makes the inventory record with `kona_inventory_board`. The driver is the `kona.a` archive of 28 members (attach, interrupt, ioctl, map, DMA, video, genlock, flow control).
+- Above it sit the generic graphics manager (`gfx.o`: `gfxinit` 0xc00000000017d72c, `GfxRegisterBoard` 0xc00000000017c410, the `Gfx*` stream routines) and the resource manager (`rrm.o`: `RRM_Init` 0xc000000000180a58). The older boards (GR2, NG1, MGRAS) are stub archives in this kernel's boot directory (`gr2stubs.a`, `ng1stubs.a`, `mgrasstubs.a`); Odyssey has its own archive, `odyssey.a`. The user-space half (X server, GL library, `gfxinit` program) was read only for IP27 (see [input-path.md](input-path.md)); not read for IP35.
+- Nothing in the graphics brick path supplies a keyboard. The undefined symbols of all 28 `kona.a` members contain no name with `kbd`, `keyb`, `pckm`, `shmiq`, `idev`, `input`, `usb`, `elsc`, `l1` or `console`. The kernel links three console-keyboard drivers, each with its own `mlreset` that registers with the console layer: `ioc3_pckm` (0xc0000000000cb808), `ioc4_pckm` (0xc0000000000c9218) and `usb_pckm` (0xc0000000000c89f4). So an Onyx 3000 keyboard is a PS/2 keyboard on an IOC3 or IOC4 or a USB keyboard on the machine's base I/O, chosen by `ConsoleIn` as above; the controller offers a serial character console (`l1_cons_getc` 0xc0000000000d46b4, `l1_cons_read` 0xc0000000000d47d0, `l1_cons_write` 0xc0000000000d47b0, flag word `L1_is_console` 0xc00000000163d0f0), not a keyboard; neither `l1.o` nor `l1_command.o` imports a console-keyboard or input-queue routine. Inferred for the last clause (the L1 console itself was not traced).
 
 ## Mouse without keyboard, keyboard without mouse
 
@@ -35,5 +45,5 @@ Established: the two ports are probed and confirmed independently (`0xf5/0xf4` f
 
 - The IOC4 interrupt-restart behaviour after hot-plug on 6.5.30.
 - Who calls `pckm_kbdexists`, and what the textport does with no keyboard (it was not read).
-- The USB HID console path in the kernel.
+- The USB HID event path in the kernel (the console selection is read; see above).
 - A booted IRIX run with no keyboard on any IP35 machine: none is held.
