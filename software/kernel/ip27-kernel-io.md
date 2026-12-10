@@ -99,7 +99,7 @@ the bridge mode halfword at record +116 has bit 0 set, writes the latency timer 
 32 times the header's minimum-grant byte (offset 0x3e) according to the halfword at record +116 (values 7, 5, 2 or
 3, otherwise 8) when it is zero, finds the PCI-X capability (`pcibr_find_capability(cfg, 7)`, a failure being reported with `cmn_err(4, ...)` because the bus runs in
 PCI-X mode) and counts it in the words at +1288 and +1292, creates the function's info record with `pcibr_device_info_new` and registers it with
-`pciio_device_info_register`, and for each base address register writes all ones, reads back the size, and reserves the bus address window with `pcibr_bus_addr_alloc`,
+`pciio_device_info_register`, and for each base address register reserves the bus address window with `pcibr_bus_addr_alloc` (in the IP30 routine a nonzero BAR is reserved at its own address and sized by its lowest set bit, and only a zero BAR is sized with all ones; see [ip30-pci-bridge.md](ip30-pci-bridge.md#how-a-firmware-placed-bar-is-reserved-6522-and-6530)),
 recording kind (2 for I/O, 4 or 5 for memory), base and size in the info record's 56-byte window entries at +72. Vendor 0x10a9 with class 2 or
 3 devices get the two 16 MB device windows at record +2168 populated (`pciio_device_win_populate`) once, tracked by bits 0 and 1 of the word at +2168. The 624-byte frame
 and the function-level loops were followed from the control flow and the calls, not instruction by instruction, hence the grade. It returns 0 after the last function.
