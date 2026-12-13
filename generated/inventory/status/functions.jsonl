@@ -9340,7 +9340,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":22453,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":22454,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22455,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22456,"section":"","state":"To do"}
+{"doc":"software/kernel/trusted-irix.md#what-the-hook-does-established-657-source-mac_moldy_path-mac_moldy_pathname-mac_is_moldy-pn_insert-lookuppn","grade":"named-only","row":22456,"section":"What the hook does (established, 6.5.7 source: `mac_moldy_path`, `mac_moldy_pathname`, `mac_is_moldy`, `pn_insert`, `lookuppn`)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22457,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22458,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":22465,"section":"","state":"To do"}
@@ -13440,7 +13440,7 @@
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":28277,"section":"Security-label and access-list selectors","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-package-selectors","grade":"named-only","row":28278,"section":"Security package selectors","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#what-it-could-isolate","grade":"named-only","row":28281,"section":"What it could isolate","state":"To do"}
-{"doc":"questions/README.md#kernel-optional-subsystems","grade":"named-only","row":28283,"section":"Kernel optional subsystems","state":"To do"}
+{"doc":"software/kernel/process-model.md#mount-table","grade":"named-only","row":28283,"section":"Mount table","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":28284,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":28285,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":28286,"section":"Security-label and access-list selectors","state":"To do"}
@@ -19930,7 +19930,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":35185,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":35186,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35187,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35188,"section":"","state":"To do"}
+{"doc":"software/kernel/trusted-irix.md#what-the-hook-does-established-657-source-mac_moldy_path-mac_moldy_pathname-mac_is_moldy-pn_insert-lookuppn","grade":"named-only","row":35188,"section":"What the hook does (established, 6.5.7 source: `mac_moldy_path`, `mac_moldy_pathname`, `mac_is_moldy`, `pn_insert`, `lookuppn`)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35189,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35190,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":35197,"section":"","state":"To do"}
@@ -23595,7 +23595,7 @@
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":40491,"section":"Security-label and access-list selectors","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-package-selectors","grade":"named-only","row":40492,"section":"Security package selectors","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#what-it-could-isolate","grade":"named-only","row":40495,"section":"What it could isolate","state":"To do"}
-{"doc":"questions/README.md#kernel-optional-subsystems","grade":"named-only","row":40497,"section":"Kernel optional subsystems","state":"To do"}
+{"doc":"software/kernel/process-model.md#mount-table","grade":"named-only","row":40497,"section":"Mount table","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":40498,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":40499,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":40500,"section":"Security-label and access-list selectors","state":"To do"}
@@ -31448,7 +31448,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":49164,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":49165,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49166,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49167,"section":"","state":"To do"}
+{"doc":"software/kernel/trusted-irix.md#what-the-hook-does-established-657-source-mac_moldy_path-mac_moldy_pathname-mac_is_moldy-pn_insert-lookuppn","grade":"named-only","row":49167,"section":"What the hook does (established, 6.5.7 source: `mac_moldy_path`, `mac_moldy_pathname`, `mac_is_moldy`, `pn_insert`, `lookuppn`)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49168,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49169,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":49176,"section":"","state":"To do"}
@@ -35578,7 +35578,7 @@
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":55002,"section":"Security-label and access-list selectors","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-package-selectors","grade":"named-only","row":55003,"section":"Security package selectors","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#what-it-could-isolate","grade":"named-only","row":55006,"section":"What it could isolate","state":"To do"}
-{"doc":"questions/README.md#kernel-optional-subsystems","grade":"named-only","row":55008,"section":"Kernel optional subsystems","state":"To do"}
+{"doc":"software/kernel/process-model.md#mount-table","grade":"named-only","row":55008,"section":"Mount table","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":55009,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":55010,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":55011,"section":"Security-label and access-list selectors","state":"To do"}
@@ -40210,7 +40210,7 @@
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":61860,"section":"Security-label and access-list selectors","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-package-selectors","grade":"named-only","row":61861,"section":"Security package selectors","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#what-it-could-isolate","grade":"named-only","row":61864,"section":"What it could isolate","state":"To do"}
-{"doc":"questions/README.md#kernel-optional-subsystems","grade":"named-only","row":61866,"section":"Kernel optional subsystems","state":"To do"}
+{"doc":"software/kernel/process-model.md#mount-table","grade":"named-only","row":61866,"section":"Mount table","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":61867,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":61868,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":61869,"section":"Security-label and access-list selectors","state":"To do"}
@@ -42475,7 +42475,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":65019,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":65020,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65021,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65022,"section":"","state":"To do"}
+{"doc":"software/kernel/trusted-irix.md#what-the-hook-does-established-657-source-mac_moldy_path-mac_moldy_pathname-mac_is_moldy-pn_insert-lookuppn","grade":"named-only","row":65022,"section":"What the hook does (established, 6.5.7 source: `mac_moldy_path`, `mac_moldy_pathname`, `mac_is_moldy`, `pn_insert`, `lookuppn`)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65023,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65024,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":65031,"section":"","state":"To do"}
@@ -52283,7 +52283,7 @@
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":79116,"section":"Security-label and access-list selectors","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-package-selectors","grade":"named-only","row":79117,"section":"Security package selectors","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#what-it-could-isolate","grade":"named-only","row":79120,"section":"What it could isolate","state":"To do"}
-{"doc":"questions/README.md#kernel-optional-subsystems","grade":"named-only","row":79122,"section":"Kernel optional subsystems","state":"To do"}
+{"doc":"software/kernel/process-model.md#mount-table","grade":"named-only","row":79122,"section":"Mount table","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":79123,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":79124,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":79125,"section":"Security-label and access-list selectors","state":"To do"}
@@ -55057,7 +55057,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":82742,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":82743,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82744,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82745,"section":"","state":"To do"}
+{"doc":"software/kernel/trusted-irix.md#what-the-hook-does-established-657-source-mac_moldy_path-mac_moldy_pathname-mac_is_moldy-pn_insert-lookuppn","grade":"named-only","row":82745,"section":"What the hook does (established, 6.5.7 source: `mac_moldy_path`, `mac_moldy_pathname`, `mac_is_moldy`, `pn_insert`, `lookuppn`)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82746,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82747,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":82754,"section":"","state":"To do"}
@@ -107670,7 +107670,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":201863,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":201864,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201865,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201866,"section":"","state":"To do"}
+{"doc":"software/kernel/trusted-irix.md#what-the-hook-does-established-657-source-mac_moldy_path-mac_moldy_pathname-mac_is_moldy-pn_insert-lookuppn","grade":"named-only","row":201866,"section":"What the hook does (established, 6.5.7 source: `mac_moldy_path`, `mac_moldy_pathname`, `mac_is_moldy`, `pn_insert`, `lookuppn`)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201867,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201868,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":201875,"section":"","state":"To do"}
@@ -111273,7 +111273,7 @@
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":207401,"section":"Security-label and access-list selectors","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-package-selectors","grade":"named-only","row":207402,"section":"Security package selectors","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#what-it-could-isolate","grade":"named-only","row":207405,"section":"What it could isolate","state":"To do"}
-{"doc":"questions/README.md#kernel-optional-subsystems","grade":"named-only","row":207407,"section":"Kernel optional subsystems","state":"To do"}
+{"doc":"software/kernel/process-model.md#mount-table","grade":"named-only","row":207407,"section":"Mount table","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":207408,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":207409,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":207410,"section":"Security-label and access-list selectors","state":"To do"}
@@ -117910,7 +117910,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":214590,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":214591,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214592,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214593,"section":"","state":"To do"}
+{"doc":"software/kernel/trusted-irix.md#what-the-hook-does-established-657-source-mac_moldy_path-mac_moldy_pathname-mac_is_moldy-pn_insert-lookuppn","grade":"named-only","row":214593,"section":"What the hook does (established, 6.5.7 source: `mac_moldy_path`, `mac_moldy_pathname`, `mac_is_moldy`, `pn_insert`, `lookuppn`)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214594,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214595,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":214602,"section":"","state":"To do"}
@@ -121711,7 +121711,7 @@
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":220488,"section":"Security-label and access-list selectors","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-package-selectors","grade":"named-only","row":220489,"section":"Security package selectors","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#what-it-could-isolate","grade":"named-only","row":220492,"section":"What it could isolate","state":"To do"}
-{"doc":"questions/README.md#kernel-optional-subsystems","grade":"named-only","row":220494,"section":"Kernel optional subsystems","state":"To do"}
+{"doc":"software/kernel/process-model.md#mount-table","grade":"named-only","row":220494,"section":"Mount table","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":220495,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":220496,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":220497,"section":"Security-label and access-list selectors","state":"To do"}
@@ -129651,7 +129651,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":229614,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":229615,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229616,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229617,"section":"","state":"To do"}
+{"doc":"software/kernel/trusted-irix.md#what-the-hook-does-established-657-source-mac_moldy_path-mac_moldy_pathname-mac_is_moldy-pn_insert-lookuppn","grade":"named-only","row":229617,"section":"What the hook does (established, 6.5.7 source: `mac_moldy_path`, `mac_moldy_pathname`, `mac_is_moldy`, `pn_insert`, `lookuppn`)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229618,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229619,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":229626,"section":"","state":"To do"}
@@ -133692,7 +133692,7 @@
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":235618,"section":"Security-label and access-list selectors","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-package-selectors","grade":"named-only","row":235619,"section":"Security package selectors","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#what-it-could-isolate","grade":"named-only","row":235622,"section":"What it could isolate","state":"To do"}
-{"doc":"questions/README.md#kernel-optional-subsystems","grade":"named-only","row":235624,"section":"Kernel optional subsystems","state":"To do"}
+{"doc":"software/kernel/process-model.md#mount-table","grade":"named-only","row":235624,"section":"Mount table","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":235625,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":235626,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":235627,"section":"Security-label and access-list selectors","state":"To do"}
@@ -140137,7 +140137,7 @@
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":245199,"section":"Security-label and access-list selectors","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-package-selectors","grade":"named-only","row":245200,"section":"Security package selectors","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#what-it-could-isolate","grade":"named-only","row":245203,"section":"What it could isolate","state":"To do"}
-{"doc":"questions/README.md#kernel-optional-subsystems","grade":"named-only","row":245205,"section":"Kernel optional subsystems","state":"To do"}
+{"doc":"software/kernel/process-model.md#mount-table","grade":"named-only","row":245205,"section":"Mount table","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":245206,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":245207,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":245208,"section":"Security-label and access-list selectors","state":"To do"}
@@ -142857,7 +142857,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":248820,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":248821,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248822,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248823,"section":"","state":"To do"}
+{"doc":"software/kernel/trusted-irix.md#what-the-hook-does-established-657-source-mac_moldy_path-mac_moldy_pathname-mac_is_moldy-pn_insert-lookuppn","grade":"named-only","row":248823,"section":"What the hook does (established, 6.5.7 source: `mac_moldy_path`, `mac_moldy_pathname`, `mac_is_moldy`, `pn_insert`, `lookuppn`)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248824,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248825,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":248832,"section":"","state":"To do"}
@@ -164344,7 +164344,7 @@
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":281462,"section":"Security-label and access-list selectors","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-package-selectors","grade":"named-only","row":281463,"section":"Security package selectors","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#what-it-could-isolate","grade":"named-only","row":281466,"section":"What it could isolate","state":"To do"}
-{"doc":"questions/README.md#kernel-optional-subsystems","grade":"named-only","row":281468,"section":"Kernel optional subsystems","state":"To do"}
+{"doc":"software/kernel/process-model.md#mount-table","grade":"named-only","row":281468,"section":"Mount table","state":"To do"}
 {"doc":"software/kernel/syscalls.md#conventions-the-handlers-share","grade":"named-only","row":281469,"section":"Conventions the handlers share","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":281470,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/kernel/syssgi.md#security-label-and-access-list-selectors","grade":"named-only","row":281471,"section":"Security-label and access-list selectors","state":"To do"}
@@ -166675,7 +166675,7 @@
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":284576,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":284577,"section":"Entries","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284578,"section":"","state":"To do"}
-{"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284579,"section":"","state":"To do"}
+{"doc":"software/kernel/trusted-irix.md#what-the-hook-does-established-657-source-mac_moldy_path-mac_moldy_pathname-mac_is_moldy-pn_insert-lookuppn","grade":"named-only","row":284579,"section":"What the hook does (established, 6.5.7 source: `mac_moldy_path`, `mac_moldy_pathname`, `mac_is_moldy`, `pn_insert`, `lookuppn`)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284580,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284581,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":284588,"section":"","state":"To do"}

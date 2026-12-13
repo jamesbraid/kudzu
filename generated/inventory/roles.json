@@ -1183,7 +1183,7 @@
 "m":["id does not run the protocol"],
 "mac.a":["id id id id id id id id id id id id id id"],
 "mac_autofs.o":["id # # bytes exports id # bytes id # and id #"],
-"mac_moldy_path":["id and id exist as # byte jr ra"],
+"mac_moldy_path":["how the per label view is made in the order the hook decides it", "id and id exist as # byte jr ra", "if the component just resolved is id the hook prepends id to the remaining path and returns # so a walk that steps up out of a label subdirectory also steps out of the multilevel directory", "it creates that subdirectory with id as the system credential copying the parent s mode owner and group", "it prepends the name to the remaining path with no separator the remaining path starts at a slash or is empty and returns #", "it returns # no redirect unless the resolved vnode is a directory the walking process s label id is not itself multilevel and the directory s own label id exists and is multilevel", "the hook is called for the directory the walk just resolved id the component name that resolved it id the remaining path id and the credential id", "the redirect applies to the final component as well as to intermediate ones so id by a non multilevel process lands in that process s own subdirectory of id not in the multilevel id itself", "the sensitivity type character"],
 "mac_proc.o":["id # # bytes exports id # bytes the id attribute reader"],
 "macstubs.a":["id has one member id which defines all the stub functions and the five label words id id id id id"],
 "mad_ioctl":["id id id # bytes is the audio card s control entry not attach"],
