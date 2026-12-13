@@ -25,6 +25,8 @@ IRIX 6.5.30 IP27 kernel, read in full:
 
 Changes from the verification pass: the count of wired entries on an unmapped build and the clock-pacing default were regraded to unknown (see below), and the invalid-entry address was corrected.
 
+How the IP27 kernel uses the wired entries 2 to 6 for page-table pages, saves and replays them in `resume`, and sweeps the random area with `tlbwi`, is in [IP27 user faults and the second-context TLB slots](../../software/kernel/ip27-user-fault-and-tlb-second-context.md).
+
 Constants are in [formats/r10k_tlb/format.toml](format.toml) and the generated page is in `formats/r10k_tlb/format.md`. The entry count and ASID width of the R10000 itself moved to the chips repository's `r10000_cp0` unit (both graded inferred there as here).
 
 ## Configuration
@@ -52,7 +54,7 @@ These are not segment-table entries. The 64-bit kernel reaches its page tables t
 
 ## Page sizes
 
-- **Inferred.** Every PageMask write in the 64-bit kernel is 16 KB or larger. The only 4 KB writer belongs to the 32-bit path.
+- **Inferred.** Every PageMask write in the 64-bit kernel is 16 KB or larger. The only 4 KB writer belongs to the 32-bit path. Checked against the shipped 6.5.30 and 6.5.22 IP27 kernels: all 17 PageMask write sites were read and none writes below 16 KB; the list, the large-page mask formulas and the FrameMask value `0xc000` written at boot are in [ip27-pda-mapping-and-entrylo.md](../../software/kernel/ip27-pda-mapping-and-entrylo.md#pagemask-values-q0635-q0660).
 - **Inferred.** Entries larger than 16 KB are installed by raising PageMask, writing the entry, and restoring 16 KB. This covers large pages of 64 KB and up, the 16 MB I/O DMA-map entries and the 16 MB kernel text and data entry.
 - **Inferred.** Large pages are on by default on this board. A tunable sets a coalescing target of about one fifth of memory in 64 KB pages. Sizes from 256 KB to 16 MB are off by default. Large-page formation starts at 64 KB.
 - **Inferred.** I/O DMA-map misses on IP27 install 16 MB entries.
