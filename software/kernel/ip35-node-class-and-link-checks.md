@@ -40,6 +40,10 @@ what it does not.
   own code), the IP59 class and the low bits of an IP53 or IP59 word (route: one raw 64-bit read of `0x9000000014000000`), and class
   `0xc` beyond the kernel's PE-brick use.
 
+## The R14000 version check: R14000 and R16000 on IP59
+
+`sn1_sc_versioncheck` (`6.5.30/unix.IP35`, address 0xc0000000000812b8, 504 bytes; 6.5.22 0xc0000000000812c8) runs at boot. For every node and each of its four processor slices it takes the processor revision word the kernel stored for that processor (pda member `p_cputype_word`) and tests the implementation field (bits 15:8) for 0x0f. Established. It tests nothing else: no major or minor revision. Public Linux separates the two parts under the same implementation 0x0f by major revision (above 2 is R16000), so R14000 and R16000 both take the check; that part is software expectation from Linux's MIPS processor probe, not read in IRIX. A match sends the node's brick a request for the system controller (L1) firmware version and compares a single number, revision plus 1,000 x minor plus 1,000,000 x major, with 1,003,020 (version 1.3.20). When the brick's firmware is older the kernel prints at `cmn_err` level 1: "L1 firmware not version 1.3.20 or later on brick %M (found %s).", "The R14000 processor requires version 1.3.20 or later." and "Please contact your service representative.", waits 5,000,000 microseconds and calls `mdboot` with function 0 (restart). When the version cannot be read it prints "Unable to obtain version of L1 firmware on brick %M, errno = %d." and goes on. Established. The message wording is fixed, so an R16000 on an IP59 board with old controller firmware is told it is an R14000. Whether any IP59 board has such firmware is unknown; a console log of an IP59 boot with controller firmware below 1.3.20 would settle it.
+
 ## The 80-byte block that `syssgi` copies out
 
 Selector 1200 (HW_CPU_CONFREG; [syssgi.md](syssgi.md)) copies 80 bytes from `0x9000000038000060` plus the node

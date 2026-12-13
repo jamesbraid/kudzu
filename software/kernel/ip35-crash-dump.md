@@ -7,6 +7,8 @@ walk of the crash dump"); this page is the software side. A second linked 6.5.30
 `8404e226a649c622ebefe452a234566d74cbb81e802d793f22acdcbab518b9a8`) has the same table and routines, with
 `dump_hub_registers` at 0xc0000000002e70dc.
 
+Short answer for the `dump_hub_info` tunable and the console text "Error accessing Hub Register": the dump driver tests `dump_hub_info`, `dump_hub_data` calls `dump_hub_registers`, and a register load that is not answered takes the bus-error path `dobuserre`, `handle_io_buserr`, `kl_ioerror_handler`, `hub_ioerror_handler`, `hub_ioerror_local`, which prints the message when bit (the first node's NASID) of the doubleword at the second node's window (0x9200000001800000 plus the second NASID shifted left 33) is set and then calls `kl_panic`; the steps are below and in ip35-hub-errors.md. Established.
+
 - `dump_hub_info` (`6.5.30/unix.IP35`, data, address 0xc00000000163c64c, 4 bytes, initial value 2): a tunable word. The next
   word, `dump_level` (0xc00000000163c650), starts at 4. The dump driver (the routine that contains the call at
   0xc0000000002c7d6c) loads `dump_hub_info`; when it is zero the driver skips the pass, otherwise it prints "Dumping hub

@@ -849,8 +849,8 @@ The 6.5.22 kernels were not read for this section.
   `hub_err_count` for the compact node, a pointer to the 64-byte block. Established.
 - `hub_xtalk_link_up` (`6.5.30/unix.IP35`, address 0xc00000000006afd0, 40 bytes, no stack frame): says whether the
   crosstalk link of a node is up. `a0` is a NASID. It returns 1 when bit 13 (0x2000) of the doubleword at 0x9200000001c00000
-  (pool word at gp+2224) plus the NASID shifted left 33 plus 296 is set, and 0 otherwise. Which hub register that is:
-  unknown here. Established.
+  (pool word at gp+2224) plus the NASID shifted left 33 plus 296 is set, and 0 otherwise. The register is the link
+  control and status register at hub offset 0x400128 (inferred from the SN0 layout; see the ILLR section). Established.
 - `hub_provider_shutdown` (`6.5.30/unix.IP35`, address 0xc000000000062d7c, 28 bytes, 16-byte frame): calls
   `xtalk_provider_unregister` with its own argument unchanged and returns what that call leaves in `v0`. Established.
 - `hub_check_is_widget0` (`6.5.30/unix.IP35`, address 0xc000000000062d98, 84 bytes, no stack frame): says whether the
@@ -888,6 +888,16 @@ The 6.5.22 kernels were not read for this section.
   `xtalk_piotrans_addr(a0, a1, a2, a3, a5)` and returns that result when it is nonzero. When it is zero it calls
   `xtalk_piomap_alloc(a0, a1, a2, a3, a3, a5)` (the length is passed twice) and, if that gives zero, returns 0. Otherwise it calls `xtalk_piomap_addr(map, a2, a3)`. A zero result there makes it call
   `xtalk_piomap_free(map)` and return 0; a nonzero result is stored in `*a4` when `a4` is nonzero and returned. A map object is never left in `*a4` unless the address was obtained. The frame is 64 bytes. No instruction is branch-likely. Established.
+
+## Crosstalk link counters: the ILLR reader and the error-rate check
+
+Names the questions use: the crosstalk interface link log register (ILLR, `IIO_ILLR`, `IIO_LLP_LOG`, hub offset 0x400130) and link control and status register (ILCSR, `IIO_ILCSR`, `IIO_LLP_CSR`, hub offset 0x400128). The offsets and field names are from the IRIX 6.5.7 Hub (SN0) headers; the IP35 kernel reads the same offsets, so the register identity on IP35 is inferred and the reads below are established.
+
+- Register layout (source, SN0). ILLR holds two 16-bit counts: bits 31:16 count check-bit (CB) errors and bits 15:0 count sequence-number (SN) errors; 0xffff is the pegged value (`IIO_LLP_CB_MAX`, `IIO_LLP_SN_MAX`). Zero means no error since the last read; there is no healthy nonzero value. ILCSR bit 13 (0x2000, `IIO_LLP_CSR_IS_UP`) is the link-up flag; bits 13:12 are the two-bit link status the statistics code tests. Established for SN0; inferred for IP35.
+- Reader. `ii_llp_error_monitor` (`6.5.30/unix.IP35`, address 0xc00000000005b31c, 104 bytes; `unix.IP27` 0xc000000000035094) loads ILLR through the local window (pool word at `gp`+2728 is 0x9200000001400130, that is local offset 0x1000000 plus 0x400130), stores zero back to clear it, adds the CB count to the 64-bit word at the block's +0 and the SN count to +8, or, when a count reads 0xffff, increments a pegged byte at +16 or +17 instead. Established. `capture_hub_stats` (below) reads the same register through the other local window (pool word at `gp`+2224, 0x9200000001c00000, ILLR at +0x130) and also clears it with a store of zero.
+- ILCSR as a composite. The reader code only ever tests ILCSR for bit 13 (through `hub_xtalk_link_up`, 0xc00000000006afd0, which reads +0x128 of the window) or the status pair after a shift of 12; it never reads it together with ILLR for any other field. Established.
+- The routine that runs the statistics: `capture_hub_stats` (`6.5.30/unix.IP35`, address 0xc00000000006b1cc, 448 bytes; `unix.IP27` 0xc00000000004319c), called every 2 x `HZ` ticks (`HUB_CAPTURE_TICKS`; the binary stores 200 in the node's tick word). It reads the network interface error counters (retry, SN and CB, 8 bits each, overflow when 0xff) and passes a fatal bit to `hubni_error_handler`. When ILCSR shows the link up it reads and clears ILLR and adds the counts. It then calls `check_hub_error_rates` (`6.5.30/unix.IP35`, address 0xc00000000006b128, 164 bytes) once per kind. `init_hub_stats` (0xc00000000006b38c, 332 bytes) zeroes ILLR and the network counters when statistics start. Established.
+- The action on a nonzero count. `print_hub_error` (0xc00000000006b068, 192 bytes) computes errors per minute from the count and the elapsed time and acts only when the rate is above 500 (compare against 501). It then calls `cmn_err` with the message "Excessive %s (%d/min) on %s": the first time for each kind at level 0x404 (4 plus the maintenance flag 0x400, and it sets the kind's bit in a maintenance byte), later times at plain level 4. The kinds are 0x1 network retries, 0x2 network SN (compiled out in the source), 0x4 network CB, 0x8 II CB and 0x10 II SN; the two II kinds are skipped while the link-up bit is clear. It logs only: no link is disabled, reset or removed from the routing, and no resource is demoted. Established.
 
 ## Hub special-device entry points
 

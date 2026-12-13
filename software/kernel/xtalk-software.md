@@ -237,6 +237,15 @@ Step 2 contains one open point: the manual says attach receives "the hardware gr
 
 The part table in section 2 is exact for the 6.5.30 and 6.5.22 files read; the unknowns that ask for a guest observation are written to be answerable on any IRIX 6.5.30 system of the right platform.
 
+## Linux on SN2: a node with no I/O brick, and an empty XIO port
+
+Public Linux for the Altix (SN2, SHub) platform, read in the last kernel tree that carries it (the ia64 SN platform code and its SAL header; the history tree at commit 981a2edd192, 2.6.27 era). Linux does not touch the hub's I/O link registers itself; firmware answers three calls and the kernel acts on the replies.
+
+- Per node, `sn_fixup_ionodes` makes SAL call 0x02000055 (`SN_SAL_IOIF_GET_HUBDEV_INFO`) with the node's NASID. A nonzero status skips the node: no hub device record is filled in and no hub error interrupt is attached for it (the attach is in `sn_common_hubdev_init`, reached only after a zero status). A node whose I/O is absent therefore costs Linux one failed call and nothing else. Established (public source).
+- Per bus, `sn_io_init` asks SAL call 0x02000056 (`SN_SAL_IOIF_GET_PCIBUS_INFO`) for every segment and bus number up to the maxima firmware reported; a status above zero means "that bus does not exist" and the kernel moves on without creating a controller. A node with no I/O brick has no buses, so none appears. Device records come from call 0x02000057. Established (public source).
+- Nodes are counted before I/O is considered: `sn_cnodeid_to_nasid` is filled from the processor and memory nodes first, and headless or memoryless I/O nodes (TIO) are added by walking the board list in the firmware's configuration data. An I/O-less compute node is an ordinary node. Established (public source).
+- Whether an Altix 350 or Altix 3300 leaves an XIO port empty is not a Linux or IRIX fact and no shipped binary here says it. The IRIX side of the same question on Bedrock hardware is in [ip35-halt-and-reset.md](ip35-halt-and-reset.md#an-io-brick-that-is-off-at-boot) (the kernel builds crossbow vertices only for boards the PROM listed, and does not probe the link). Unknown for SHub; would be settled by a read of the SHub I/O link status register on a 350 or 3300 with nothing on the XIO port, or by the firmware's reply to the hub-device call on such a node.
+
 ## Corrections (2026-11-10)
 
 A review of this page against the binaries and manuals changed the following.

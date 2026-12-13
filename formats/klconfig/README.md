@@ -28,6 +28,11 @@ The directory therefore sits at offset `0x2000` of each node and the configurati
 
 On IP35 this path is taken only after a check: `get_module_id` and `is_master_baseio` first read the doubleword at `0x9000000034000000` plus the NASID shifted left 33, and when bits 12 to 15 of it equal `0xc` they call `chk_for_pebrick` instead of reading the node's own directory (see [IP35 differences](#ip35-differences)). What the value means is in [the IP35 node class nibble](#the-ip35-node-class-nibble).
 
+## What KLCONFIG does not hold: the launch pointer and the Ethernet address
+
+- Launch pointer. No KLCONFIG field points at a processor's launch block, so there is no numbering that depends on nodes having their final numbers. A processor component's `physid` (+24, byte) supplies only the slice (A or B); the launch address is built from the target node's own directory entry 0 (offset `0x2400`, stride `0x200` on IP27), which holds a node-relative offset. The block is in that node's memory. See [IP27 slave launch](../../software/kernel/ip27-slave-cpu-launch.md). Established (source and the `allowboot` call sequence).
+- Ethernet address. Neither the component header (`klinfo_t`: type, version, flags, revision, diagnostic value and parameter, inventory, manufacturing NIC, physical and virtual id, widget id, node number, ARCS component pointer, error info) nor the IOC3 component (`klioc3_t`, which holds two `klinfo` records, one for the Ethernet function, plus the Ethernet record's offset) has a field for the system Ethernet address. The Ethernet record is `klinfo` plus a pointer the driver fills with its own data structure. The address is read from the NIC's serial part, not from KLCONFIG: see [nic.md](../nic_record/README.md). Established (source).
+
 ## Board record
 
 Offsets as the 6.5.30 IP27 and IP35 kernels read them. "Readers" names the routines on this page that load the field. `formats/klconfig/format.toml` carries the words of this table and of the component header, global data area, console and memory component tables below, and the board-class values from the serial-number table.
@@ -828,6 +833,10 @@ Grades. The class values, the component type each one selects, the NIC string of
   is the IP27 routine with six part names for a node board, tried in the order of the table through
   `sub_c000000000045578` (string block from gp-23392, plus 480 to 520), and the router NIC offset
   read from +144 of the router component (the load at 0xc0000000000458b0) instead of +128. Established.
+
+### What reads the IP35 name list, and what IP59 changes
+
+The six names (IP35, IP39, IP45, IP34, IP53, IP59) are search keys into a node board's manufacturing text, nothing more: `board_serial_number_get` returns the text after "Serial:" from the first name that matches, so an IP59 node board gets a serial number only because "IP59" is on the list, and a board whose text carried none of the six would return an empty serial number. A second reader keeps a six-name list in the system controller driver (`IP35boot/sndrv.o`, `sndrv_ioctl`; read in full): it fetches the board text with `eeprom_config_str` (256 bytes), tests the six names in the order IP35, IP39, IP45, IP53, IP59, IP34 with `strstr`, and takes the same path for every one of them, so no name in the list is treated differently from another. Established for both. IP59 adds no KLCONFIG field and no new board class: it is a part-name key and nothing else the kernel reads. The kernel's other IP59 effects are the node-class and brick-type handling in [ip35-node-class-and-link-checks.md](../../software/kernel/ip35-node-class-and-link-checks.md).
 
 ## Hub slot numbers (IP27)
 
