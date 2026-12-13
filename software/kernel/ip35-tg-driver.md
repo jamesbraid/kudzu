@@ -5,6 +5,9 @@ the host-side fact tool. Offsets are offsets in that object. The 6.5.22 object w
 public Linux `tg3` names for the offsets the code reaches. Grades: established (routine read in full), inferred
 (reasoned reading), unknown (with the read that would settle it).
 
+The Origin 200 / 2000 build of the same driver is read in [the IP27 tg page](ip27-tg-driver.md); which kernel classes link which
+NIC driver is in [network adapter drivers by platform](network-adapter-drivers-by-platform.md).
+
 ## Which controllers it accepts
 
 - Established: `if_tgattach` (0x9110, 1480 bytes) reads four configuration halfwords through `tg_pci_cfg_rd`
@@ -65,7 +68,7 @@ public Linux `tg3` names for the offsets the code reaches. Grades: established (
 - Established: `tg_read_vpd` (0x0, 756 bytes) reads 256 bytes of VPD through the controller's PCI VPD capability, using
   the alias of configuration space at the start of the BAR: it stores an address (0 to 252 in steps of 4) as a halfword
   at BAR + 0x50, polls bit 15 of that halfword with a 100 microsecond delay and at most 1000 tries (0x98 to 0xb8), then
-  reads the dword at BAR + 0x54. It then parses a resource whose tag has low seven bits 0x10 (the public read-only data tag 0x90) for the keywords PN, EC, SN, MN and RV
+  reads the dword at BAR + 0x54 (the same routine in the 6.5.30 IP27 kernel is at 0xc0000000000cf9a0, its `us_delay(100)` call returns to 0xc0000000000cfa50; see [the `us_delay` body](idle-and-wait-loops.md#us_delay-body-on-6530-ip27-and-a-cpu-parked-at-0xc000000000047c8c)). It then parses a resource whose tag has low seven bits 0x10 (the public read-only data tag 0x90) for the keywords PN, EC, SN, MN and RV
   (compared with `strcmp` at 0x200 to 0x250), copying fields of up to 15, 29 and 15 bytes (0x27c to 0x2ac). A poll that
   runs out its tries moves on to the next address; nothing aborts the attach.
 - Inferred arithmetic, not measured: with a controller whose bit 15 never sets, the 64 addresses cost up to
