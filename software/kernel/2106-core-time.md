@@ -173,6 +173,18 @@ Summary table (S = sign-extending or signed compare, U = zero-extending/unsigned
   and differences still work when done in 32-bit arithmetic.
 
 ### utime / utimes / utimets
+**Answer for the time-setting calls: none of `utime`, `utimes`, `utimets`, `stime` and `settimeofday` compares the 32-bit seconds argument against anything.** Established (6.5.30 `IP35boot/kernel.o` and 6.5.30 n32 `libc.so.1`; 6.5.7 source `utime`, `stime`, `settimeofday`, `local_settime`, libc `utimes`). The only comparisons on the way are on other values:
+
+| Call | Seconds checked? | The comparisons that do exist |
+|---|---|---|
+| `utime` | No. The two 32-bit seconds are copied in and stored as the access and modification times. | None on the times. |
+| `utimes` | No. It is not a kernel entry: the system call table has no `utimes` handler. The 6.5.30 n32 libc routine (`utimes`, 0x0fb02430, 160 bytes) copies each `tv_sec` word unchanged, multiplies each `tv_usec` by 1000 (shift-and-add, no compare) and calls a second libc routine through its global offset table (inferred to be `utimets`, not resolved); a null pointer passes a null time. The 6.5.7 libc source instead maps it onto `utime` and drops the microseconds, so the shipped release differs from that source. | None. |
+| `utimets` | No. | None, not even on the nanoseconds. |
+| `stime` | No. It passes the argument word (a signed `lw` in the binary) straight to `settime` after the time-management capability check. | None. |
+| `settimeofday` | No. | None on the seconds. |
+| `settime`, `local_settime` (reached by `stime` and `settimeofday`) | Seconds are not compared. They are stored by `sw` to `time` and the time base, which drops the upper 32 bits. | `usec >= 1,000,000` (`slt` against 0x0f4240 at kernel.o 0x294d0, signed 64-bit): the excess is moved into the seconds by repeated subtraction. A negative microseconds value is not normalised. |
+
+The one range check in the neighbouring calls is `adjtime`'s signed limit on its delta seconds, below. So the 2038 and 2106 behaviour of these calls is decided by what is stored (32-bit `sw`, then read back sign-extended by `lw` in `gettimeofday` and `stat`) and not by an argument test.
 * `utime` (vncalls.o 0x4de4): copies 8 bytes (two 32-bit values, same layout for every ABI, so the
   time_t of this call is 32-bit everywhere). Null argument -> `nanotime_syscall` low word. Builds a
   vattr request (mask 0x300 = atime|mtime) and calls `namesetattr_audit_extended`. No compare, no
