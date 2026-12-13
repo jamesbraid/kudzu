@@ -4,6 +4,8 @@ What a third-party IRIX PCI driver observes when it calls the generic PCI layer 
 
 Evidence: the IRIX 6.5.30 kernel objects `IP30boot/pcibr.o`, `IP30boot/pciio.o`, `IP30boot/cdl.o`, `IP30boot/xbridge.o`, `IP30boot/heart.o` and the linked `unix.IP30`; the IP27 and IP35 objects for the comparisons named below. Addresses are `.text` offsets in the object unless a kernel address is given. Constant names (`PCIIO_SPACE_WIN`, `PCIIO_BYTE_STREAM` and the rest) are the names in the public Linux SN headers, which are a hint for naming only; every value below is read at an address in the shipped objects. The IP35 side of the same code is in [ip35-pciio.md](ip35-pciio.md) and [ip35-pci-bridge.md](ip35-pci-bridge.md); where they overlap this page only adds what they do not say.
 
+Quick answers for the Sonic Solutions Stream audio cards (USP, PCI 1263:00C9; HDSP, PCI 1263:05DC) and any similar third-party driver: PIO-map **space 8 selects the function's window 0 = base-address register 0 (config offset 0x10, the HDSP's value), space 9 selects window 1 = register 1 (config 0x14, or 0x18 when register 0 is 64-bit; the USP's value)**; `pciio_endian_set(dev, 1, 0)` **turns DMA byte swap on** (both the translated and the direct-map swap bits of that slot's Device register); the two arguments are the device's byte order and the host's wanted byte order (0 big, 1 little); and the DMA-map flag word 0x1020 is `PCIIO_BYTE_STREAM | PCIIO_DMA_DATA`. Details below, each established from the IP30, IP27 and IP35 objects.
+
 ## Space codes of the PIO calls
 
 `pciio_piomap_alloc` and `pciio_piotrans_addr` (and `pciio_pio_addr`, which calls both) pass the space number to the provider. In `pcibr` both provider routines (`pcibr_piomap_alloc` 0x183c, call at 0x18c4; `pcibr_piotrans_addr` 0x1b1c, call at 0x1b7c) call one unlabelled helper at 0xf6c that turns a space and a PCI address into a crosstalk offset. Its dispatch on the space number (0xf6c to 0x1018, then the per-space blocks) is:
@@ -32,7 +34,7 @@ A driver that calls with space 9 is therefore asking for the second register's w
 - writes the Device register only when the value changes, and always returns the second argument (`desired_end`), so the caller sees "achieved = desired" on every path;
 - touches no other bit. It does **not** set the PIO byte-swap: PIO swapping on these bridges is chosen per mapping, see the next section.
 
-So a driver that calls `pciio_endian_set(dev, 1, 0)` (device little endian, host wants big) gets hardware byte swapping on both DMA paths for that slot; `(dev, 1, 1)` or `(dev, 0, 0)` gets none. The call "with argument 1" is one of those, depending on which position the 1 is in. Established for the register effect on IP30, IP27 and IP35; which of those the third-party driver's call is cannot be read here (the driver binary is not in this repository's `root/`).
+So the HDSP driver's call `pciio_endian_set(dev, 1, 0)` (first argument the device's byte order, little endian; second the byte order the driver wants to see, big) **turns DMA byte swap on** for both DMA paths of that slot; `(dev, 1, 1)` or `(dev, 0, 0)` gets none. The call "with argument 1" is one of those, depending on which position the 1 is in. Established for the register effect on IP30, IP27 and IP35; which of those the third-party driver's call is cannot be read here (the driver binary is not in this repository's `root/`).
 
 ## PIO byte swap is per mapping
 
