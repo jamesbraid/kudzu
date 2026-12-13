@@ -130,6 +130,20 @@ Not reached in this pass, but present as stores in the two routines:
 
 **6.5.22 IP35.** Same result by the same method (loop at 0xc000000000271e78, `idler` 0xc000000000209fd4, `local_idle` 0xc00000000020a17c). The steady pass stores only to the stack: `idler` 0xc000000000209fe4 (s1), 0xc00000000020a004 (s0), 0xc00000000020a024 (CPU number), and the return address at 0xc00000000020a070 or 0xc00000000020a120 depending on the exit taken. The `local_idle` one-shot clear of the queued byte is at 0xc00000000020a188. The claim and release stores are byte stores to the resume-idle byte (-0x3fb0) and to a byte at -0x3a98, which in 6.5.22 holds the idler field (a byte there, a halfword at -0x3fac in 6.5.30), plus two `compare_and_swap_int` calls at 0xc00000000020a0ec and 0xc00000000020a144. None ran in the synthetic pass; all repeated stack values were identical, so it is also a fixed point of period 1. The saved values of the callee-saved registers on the stack are whatever the caller held, and the loop does not change them. The memory offsets used for the synthetic state were read from the disassembly and are not a check against live data.
 
+### Which kernels are held, and what address each one has
+
+| Kernel | Linked image held | Idle loop address |
+|---|---|---|
+| IP35 6.5.30, 6.5.22 | yes | per-build table above (`0xc000...`) |
+| IP27 6.5.30, 6.5.22 | yes | per-build table above (`0xc000...`) |
+| IP30 6.5.30, 6.5.22 | yes | per-build table above (`0xa800...`) |
+| IP32 (O2) 6.5.30, 6.5.22 | **no** | no linked address exists here. Object offsets: `idle` is at `.text+0x2b8` of the platform's `machdep.o` in both releases (0x1b0 bytes on 6.5.30, 0x1a4 on 6.5.22); the polling is `wait_for_interrupt` in `kernel.o` (table in section 5), which is WAIT-based, not the 12-instruction polling loop |
+| IP22 6.5.22 | **no** | `idle` at `.text+0x2cc` of `machdep.o` (0x1a4 bytes); `wait_for_interrupt` at `kernel.o` +0x16a0 |
+| IP22 6.5.30 | no object either | nothing held |
+| IP28 6.5-base | **no** | only the 6.5-base objects; the loop is the local C polling function, no WAIT |
+
+A linked address for the three unheld platforms needs the linked kernel itself (`unix`), because the object offsets only become addresses after the link; it would be settled by reading `/unix` from an installed IP32, IP22 or IP28 system. Whether interrupts are enabled in the IP32 and IP22 loop is established only for the polling shape shared with the held kernels (`idle` calls `spl0` before it); the WAIT routine itself masks interrupts only around the check (section 5). Established for the table (object symbol sizes read from the archives); the unheld rows are Unknown beyond the object offsets.
+
 ## 2. How an idle CPU is woken
 
 Three routes, all established unless marked.

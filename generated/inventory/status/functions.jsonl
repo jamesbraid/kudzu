@@ -156,6 +156,7 @@
 {"doc":"","grade":"named-only","row":1073,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1080,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":1081,"section":"How a program is started","state":"To do"}
+{"doc":"","grade":"named-only","row":1087,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1112,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1113,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":1115,"section":"","state":"To do"}
@@ -806,6 +807,7 @@
 {"doc":"","grade":"named-only","row":6609,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6614,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":6616,"section":"How a program is started","state":"To do"}
+{"doc":"","grade":"named-only","row":6621,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6626,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6627,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":6629,"section":"","state":"To do"}
@@ -96058,6 +96060,7 @@
 {"doc":"","grade":"named-only","row":156661,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156666,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":156668,"section":"How a program is started","state":"To do"}
+{"doc":"","grade":"named-only","row":156673,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156678,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156679,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":156681,"section":"","state":"To do"}
@@ -96667,6 +96670,7 @@
 {"doc":"","grade":"named-only","row":166098,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166103,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":166105,"section":"How a program is started","state":"To do"}
+{"doc":"","grade":"named-only","row":166110,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166115,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166116,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":166118,"section":"","state":"To do"}
@@ -97217,6 +97221,7 @@
 {"doc":"","grade":"named-only","row":171868,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171873,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":171875,"section":"How a program is started","state":"To do"}
+{"doc":"","grade":"named-only","row":171880,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171885,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171886,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":171888,"section":"","state":"To do"}
@@ -98499,6 +98504,7 @@
 {"doc":"","grade":"named-only","row":180092,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180099,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":180100,"section":"How a program is started","state":"To do"}
+{"doc":"","grade":"named-only","row":180106,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180131,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180132,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":180134,"section":"","state":"To do"}
@@ -99147,6 +99153,7 @@
 {"doc":"","grade":"named-only","row":185661,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185666,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":185668,"section":"How a program is started","state":"To do"}
+{"doc":"","grade":"named-only","row":185673,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185678,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185679,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":185681,"section":"","state":"To do"}
@@ -185466,6 +185473,7 @@
 {"doc":"","grade":"named-only","row":329368,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329373,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":329375,"section":"How a program is started","state":"To do"}
+{"doc":"","grade":"named-only","row":329380,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329385,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329386,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":329388,"section":"","state":"To do"}
@@ -186083,6 +186091,7 @@
 {"doc":"","grade":"named-only","row":338966,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338971,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":338973,"section":"How a program is started","state":"To do"}
+{"doc":"","grade":"named-only","row":338978,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338983,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338984,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":338986,"section":"","state":"To do"}
@@ -186639,6 +186648,7 @@
 {"doc":"","grade":"named-only","row":344883,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344888,"section":"","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":344890,"section":"How a program is started","state":"To do"}
+{"doc":"","grade":"named-only","row":344895,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344900,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344901,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":344903,"section":"","state":"To do"}

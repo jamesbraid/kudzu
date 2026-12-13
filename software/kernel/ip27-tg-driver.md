@@ -22,8 +22,16 @@ says which release it was read in. "Model" means an emulator run, which shows mo
   ("Could not create /hw/net/%s" when it fails). Options come from the `tg_parms` table (.data +0x300) and from
   `TGIOC_*` ioctls (for example ignore-link-change). There is no separate configuration program for `tg`; the card
   needs no firmware download (contrast `eg`, see [network adapter drivers by platform](network-adapter-drivers-by-platform.md)).
-  The tuning file for the driver's tunables was not held (Unknown, would be settled by reading the 6.5.30 `master.d`
-  entry for the driver).
+  No setup is needed to bring the interface up. Read from the 6.5.30 install media: the driver's `master.d` entry
+  (flag `cs`, prefix `if_tg`, depends on `bsd`, no tunables) is selected by `USE: if_tg` in the generic kernel
+  system file, which has no IP27-specific variant, so it is in the Origin 200 kernel (inferred from the absence of
+  a variant; the IP30 and IP35 variants carry the same line). Tunables live in `/etc/config/tgconfig.options`
+  (interrupt coalescing mode and counts, MAC-address override mask and value, broadcast accept, hardware checksum
+  on receive and transmit, interrupt CPU, send queue size, autonegotiation, link preference, flow control, IP
+  fragmentation and TCP segmentation offload; all have defaults). The network start-up script finds the interface
+  from the list `ifconfig -a` prints (`tg0` is chosen as the primary interface only when no other family is
+  present), and when the options file is non-empty and `/hw/net/if_tg` exists runs `tgconfig -s`, a shell wrapper that runs the
+  device-configuration tool on `/hw/net/if_tg` with that file. Established (shipped files); not run.
 
 ## Station address (accepts an all-zero address)
 
