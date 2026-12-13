@@ -2,12 +2,11 @@
 
 A mechanical reference table of candidate kernel functions from the linked
 IRIX 6.5.30 kernel, read as a reference list. This page is
-descriptive only: the symbol, address, size, stack-frame use and first four
+descriptive up to the last section: the symbol, address, size, stack-frame use and first four
 instruction words of each routine, plus the kernel text mapping and the
-instruction-cache flush routines. It makes no claim about which routine is
-safe to alter, how a module would reach kernel text, or how to stop other
-processors; those are a consumer's own question against a running kernel, not
-a fact this binary settles, and are left as an open question below.
+instruction-cache flush routines. "Which routines are safe to hook" at the end
+gives the entry and exit rules and a verdict per routine, graded inferred
+because nothing was tried on a running kernel.
 
 Evidence is `6.5.30/unix.IP35` (Origin 300/350, Onyx 300/350 class), read with
 `retools/tools/hostfacts.py` and a capstone-based disassembler script
@@ -180,11 +179,43 @@ same: statements about R10000 cache behaviour beyond the instruction
 constants actually read are graded inferred or left unknown, not asserted
 from general knowledge.
 
+## Which routines are safe to hook
+
+Search names: safe entry probe, safe exit probe, kprobe-style hook, function entry or return breakpoint, where not to patch.
+
+**Short answer.** The safe places are system call handlers (including the ten-entry table's `getpid`, `gtime`, `gettimeofday`, `getuid` and `umask`), reached best through their slot in the system call table, and ordinary framed routines that run in thread context with interrupts enabled and no spinlock held. Unsafe are the exception and TLB-miss vectors, interrupt entry, the spinlock and timestamp primitives a probe handler itself uses, and anything inside a load-linked/store-conditional sequence. Everything below is **inferred** from the disassembly of `6.5.30/unix.IP35` (`kernel.o`, `scalls.o`, `clock.o`, `llsclocks.o`) and the 6.5.7 source; nothing was tried on a running kernel, so no hook is established safe.
+
+Rules for a function-entry probe (a 4-byte `break` over the first instruction, instruction emulated or single-stepped out of line):
+
+1. The routine is at least two instructions long. 1316 routines in the kernel are exactly two instructions (see [kernel-tracing-and-modules.md](kernel-tracing-and-modules.md#runtime-code-patching)); a `break` over a one-instruction routine replaces the whole routine.
+2. The first instruction can be emulated without a delay slot. In all ten entries above it is a stack adjust, an absolute-address load (base `$zero`), a register move or a coprocessor-0 read, none a branch (table above). A first instruction that is a branch or jump needs its delay slot emulated too.
+3. The routine runs where a `break` exception can be taken and handled: in thread or interrupt context after the normal exception frame exists. It does not run in a vector copied by `_hook_exceptions`, in the TLB-miss handlers or at the start of the general exception path, where the registers and the stack are not yet the kernel's.
+4. The probe handler never reaches the hooked routine again. Do not hook routines the break path or the handler uses: the C trap handler, `mutex_spinlock`, `mutex_spinunlock` (both leaf routines with no stack frame; `mutex_spinlock` raises the status-register mask and spins in a `ll`/`sc` loop), `cmn_err`, `log_tstamp_event`, and `microtime` or `nanotime` if the handler stamps its records with them.
+5. The routine is not inside, and the break is not placed within, a `ll`/`sc` pair. A trap between the two clears the link, so the `sc` fails and the loop retries. Spin loops such as `mutex_spinlock`'s have no bound on that.
+6. If the routine runs with interrupts masked (`counter_intr` and the `clock` routine it leads to, the lock routines), the handler must not sleep, take a sleeping lock or wait. The pattern `log_tstamp_event` follows (an atomic index into a preallocated buffer) is the one that fits.
+
+Rules for a function-exit probe:
+
+1. Probe the return, not the delay slot. Every entry above ends in `jr ra` whose delay slot restores the stack pointer (`daddiu sp,sp,N`, for example `getuid`, `getpid`, `gtime`, `umask` in `scalls.o`). A `break` cannot go in that delay slot; it goes on the `jr ra`, and the handler must emulate both the stack restore and the jump to `ra`. A `break` on the preceding instruction instead would run before the restore and see the callee's frame.
+2. Find every return. The four routines read in `scalls.o` (`getpid`, `getuid`, `gtime`, `umask`) each have one `jr ra`; the others in the table were not counted. A routine can also end in a tail jump (`j` or `jr` to another routine instead of `jr ra`), and then the exit is the callee's, not a return to the probe. Count `jr ra` and tail jumps before choosing.
+3. Routines that never return (the panic paths, `exit`) give no exit.
+4. For the lock release `mutex_spinunlock`, the status-register restore (`mtc0 a1,$12`) comes just before the `jr ra`; an exit probe there runs with the caller's saved mask, but the routine is still on the list of routines the handler itself must not hook (rule 4 above).
+
+Verdicts for the ten routines (all inferred; every one is thread-context or interrupt-handler code reached through a normal frame except where noted):
+
+| Routine | Entry probe | Exit probe | Reason |
+|---|---|---|---|
+| `getpid`, `gtime`, `getuid`, `umask` | Safe. | Safe at the `jr ra`. | System call handlers called from `syscall` with interrupts enabled; first word is a stack adjust or absolute load; one `jr ra` with a stack-restore delay slot. A probe on the system call table slot instead needs no text patch (below). |
+| `gettimeofday` | Safe. | Safe. | Same shape (system call handler, framed). Return count not read. |
+| `microtime` | Avoid. | Avoid. | Reads the time under a generation count that `local_settime` writes; a probe that stamps its records with it recurses. Otherwise a framed routine and hookable. |
+| `counter_intr` | Only with a lock-free, non-sleeping handler. | Same. | Interrupt-level handler; first word is an absolute load; runs with interrupts masked. |
+| `clock` | Same as `counter_intr`. | Same. | The 144-byte frame routine called from the clock interrupt, with several returns. |
+| `mutex_spinlock`, `mutex_spinunlock` | Do not. | Do not. | Leaf with no frame, changes the status-register mask, used by the break and handler path. |
+
+Cheaper than a text patch: a system call can be probed by replacing its entry in the system call table (`sysent` and the compatibility table `irix5_64_sysent` in `6.5.30/unix.IP35`; the slot of `sgi_sesmgr` is at 0xc000000001595480 and 0xc000000001596ab8 respectively, [trusted-irix.md](trusted-irix.md)) with a wrapper that calls the original. Both tables are ordinary data (above 0xc000000001519ec0) in the second page of the wired TLB entry, whose dirty bit is set (see "Kernel text mapping"), so no write-protection or cache work is needed. The wrapper gives entry and exit with the saved arguments (`uap`, `rvp`) at once, one call per handler. Inferred; not tried.
+
+How a patch reaches kernel text, and how it reaches other processors, are answered in [kernel-tracing-and-modules.md](kernel-tracing-and-modules.md#runtime-code-patching): write through the cached XKPHYS alias, write back the data line, invalidate the instruction line, repeat for every node replica in `ktext_repmask`, and use `cpuaction` for other processors.
+
 ## Open questions
 
-Which of the routines above (or any other) is safe to hook, how a module's
-code would reach kernel text or vice versa, and how one CPU would stop or
-synchronise with another for a patch, are a consumer's own design questions
-against a running kernel, not facts this static binary settles by itself.
-The row is recorded in [open-questions.md](../../questions/README.md) under
-"Tracing and modules" rather than repeated here.
+Whether a store through the XKPHYS alias reaches another node's replica and its instruction cache without a cross-processor call is unknown; the repository's open-question table gives the test that would settle it (store one changed word on a multi-node machine, run the routine on another node without a cache clean, and see which instruction ran). No shipped software depends on it.
