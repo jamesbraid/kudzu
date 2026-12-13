@@ -11,6 +11,8 @@ from the 6.5.30 miniroot kernel of the installation boot set, a different link o
 identical code at addresses 0x7b30 lower (0x7b34 lower for `pic_attach2` and `xbridge_attach`); they were re-derived
 here from the held image, routine by routine.
 
+The 6.5.30 IP27 kernel has the same routines at other addresses with bridge kind 0 (software re-post through the hub pending-modify register); see [ip27-interrupt-dispatch-and-preemption.md](ip27-interrupt-dispatch-and-preemption.md).
+
 ## The re-post
 
 - `pcibr_force_interrupt` (`6.5.30/unix.IP35`, address 0xc0000000000a4d38, 232 bytes) takes an interrupt record
