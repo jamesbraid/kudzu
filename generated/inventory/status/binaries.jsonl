@@ -681,6 +681,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.30-idbg.o.md#readings-6530usrcpusysgenip35bootidbgo","grade":"named-only","row":6684,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/idbg.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-if_ef.o.md#readings-6530usrcpusysgenip35bootif_efo","grade":"named-only","row":6689,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/if_ef.o`","state":"To do"}
 {"doc":"software/kernel/ioconfig.md#who-reads-it-and-the-two-messages","grade":"named-only","row":6690,"section":"Who reads it, and the two messages","state":"To do"}
+{"doc":"software/kernel/ip27-interrupt-dispatch-and-preemption.md#the-xg-driver-and-the-first-boot-question","grade":"named-only","row":6696,"section":"The `xg` driver and the first-boot question","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-io.a-ddi.o.md#readings-6530usrcpusysgenip35bootioaddio","grade":"named-only","row":6699,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/io.a(ddi.o)`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-io.a-devsupport.o.md#readings-6530usrcpusysgenip35bootioadevsupporto","grade":"named-only","row":6700,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/io.a(devsupport.o)`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.30-io.a-dma.o.md#readings-6530usrcpusysgenip35bootioadmao","grade":"named-only","row":6701,"section":"Readings: `6.5.30/usr/cpu/sysgen/IP35boot/io.a(dma.o)`","state":"To do"}

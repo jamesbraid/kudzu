@@ -1,5 +1,5 @@
 {"doc":"formats/nic_record/README.md#bus-access","grade":"named-only","row":0,"section":"Bus access","state":"To do"}
-{"doc":"software/kernel/page-migration.md#hub-window-read-and-clear-sequence-acknowledge-and-re-arm","grade":"named-only","row":3,"section":"Hub window: read and clear sequence, acknowledge and re-arm","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#crosstalk-link-counters-the-illr-reader-and-the-error-rate-check","grade":"named-only","row":3,"section":"Crosstalk link counters: the ILLR reader and the error-rate check","state":"To do"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-error-handling-in-the-ip35-kernel","grade":"named-only","row":4,"section":"Hub error handling in the IP35 kernel","state":"To do"}
 {"doc":"software/kernel/numa-text-replication.md#2-writers-of-the-node-tables-the-alias-size-and-the-node-number-register","grade":"named-only","row":5,"section":"2. Writers of the node tables, the alias size and the node-number register","state":"To do"}
 {"doc":"software/kernel/syssgi.md#timers-clocks-and-the-front-panel-leds","grade":"named-only","row":8,"section":"Timers, clocks and the front-panel LEDs","state":"To do"}
@@ -21,7 +21,7 @@
 {"doc":"software/kernel/ip35-hub-errors.md#hub-widget-shutdown","grade":"named-only","row":25,"section":"Hub widget shutdown","state":"To do"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-error-handling-in-the-ip35-kernel","grade":"named-only","row":26,"section":"Hub error handling in the IP35 kernel","state":"To do"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-widget-shutdown","grade":"named-only","row":27,"section":"Hub widget shutdown","state":"To do"}
-{"doc":"software/kernel/page-migration.md#hub-window-read-and-clear-sequence-acknowledge-and-re-arm","grade":"named-only","row":28,"section":"Hub window: read and clear sequence, acknowledge and re-arm","state":"To do"}
+{"doc":"software/kernel/ip35-hub-errors.md#crosstalk-link-counters-the-illr-reader-and-the-error-rate-check","grade":"named-only","row":28,"section":"Crosstalk link counters: the ILLR reader and the error-rate check","state":"To do"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-error-handling-in-the-ip35-kernel","grade":"named-only","row":29,"section":"Hub error handling in the IP35 kernel","state":"To do"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-error-handling-in-the-ip35-kernel","grade":"named-only","row":32,"section":"Hub error handling in the IP35 kernel","state":"To do"}
 {"doc":"software/kernel/ip35-hub-errors.md#hub-error-handling-in-the-ip35-kernel","grade":"named-only","row":33,"section":"Hub error handling in the IP35 kernel","state":"To do"}
