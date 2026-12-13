@@ -8,6 +8,15 @@ Companion files, same directory:
 - `formats/xvm/format.toml`: the same structures as the repository's hardware definitions. The generated C, Rust and reference page are under `generated/`. The checks tie its constants and field positions to the tables on this page, so the two cannot drift apart.
 - `xvm-check.py`: re-derives the checkable facts from the binaries (`uv run --script xvm-check.py XVM_LABEL_O SGI_XVM_KO`). Passes 21 checks on ProPack 4 GA, SP2 and SP4 modules; run against the ProPack 6 module it stops at the first table lookup because that release replaced the swap tables with code (see [Linux ProPack differences](#linux-propack-differences)).
 
+## Quick answers
+
+Search names: XVM label magic, `xlab`, "balx", 0x786c6162, label header magic 0x6c646872 (`ldhr`), object table, slice to partition, `vsl_partition`, dvh, GPT, `backvh`, partition type 13.
+
+- **Magic and offsets.** Physical label: magic at byte 0 of device block 1 on a DVH disk, or of the first block of the first GPT partition (never block 0); the label area follows (`pl_xvmlabel`) and the user area starts at `pl_dbn`. Each label-area sector starts with an 8-byte header whose magic is `6c 64 68 72` ("ldhr"). Field-by-field tables follow in [Physical label](#physical-label-xvm_physlab-124-bytes-version-2), [Label area](#label-area) and the entry tables.
+- **Object table.** Virtual-element entries (72 bytes, sector type 2: one record per piece of an object, type in the first byte, enum below) and attribute entries (72 bytes, sector type 3: names and permissions), tied together by 16-byte UUIDs, in [How the objects fit together](#how-the-objects-fit-together-reader-outline).
+- **Slices and partitions.** Slices are found only from label entries, not from the partition table. On DVH, root, swap and usr slices are mapped to volume-header partitions (swap 1, usr 6, root 0, 2-5, 7, 11-15) and the number is stored in `vsl_partition`. On GPT no mapping of slices to GPT entries was found: **unknown**, settled by a real GPT image or the ProPack tool's partition code. See [Slices and partitions](#slices-and-partitions).
+- **Byte order.** Big-endian on disk on both IRIX and Linux (Linux swaps in the module). The DVH partition type for XVM is 13 (xfslog 11, xlv 12), see [volhdr](../volhdr/README.md). No held disk image carries an XVM or XLV label, so every offset here is from code, not from real bytes.
+
 ## Grades
 
 - **Established**: the routine body that reads or writes the field was read in the named binary, or the shipped Linux debug info declares it and the same offset is confirmed by IRIX instructions.

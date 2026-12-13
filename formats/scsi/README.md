@@ -2,6 +2,16 @@
 
 Who reads the vendor and product fields that a CD-ROM drive returns for INQUIRY, and what they change: the SGI firmware that probes the bus, the IRIX 6.5.30 and 6.5.22 kernels, and the removable-media daemon. Every entry is graded **established** (read in full in a binary, with the address), **inferred** (a reasoned reading) or **unknown**. Addresses are locators in the file named; a PROM's addresses are the load addresses its own code uses unless the entry says the base is inferred.
 
+## Answer by machine
+
+Names searched for: inquiry vendor, `TOSHIBA CD-ROM XM-5701TA`, `XM-5401`, IP30 (Octane), IP32 (O2), IP27 and IP29 (Origin 2000, Origin 200, base-I/O PROM 6.156), IP35 and SN1 (Origin 300/3000, base-I/O PROM nested in 6.210), IP22. Details and addresses are in the sections below.
+
+- **IP30, IP27 (Origin 2000) and IP35 base-I/O PROMs:** compare the first ten bytes of "vendor, product" with `TOSHIBA CD`, `SONY    CD`, `LMS     CD`, but only for a unit that reports INQUIRY type 0 (disk). A match sends vendor opcode `0xc9`, then INQUIRY again, which switches the drive to its CD-ROM personality (the effect is inferred). A type-5 unit never reaches the compare. Established.
+- **IP32 (O2) PROM:** reads no text at all; type 5 gets an unconditional MODE SELECT to 512-byte blocks. Established.
+- **The block length is never chosen by vendor on any of them:** the length comes from MODE SENSE (descriptor, else page 3, else 512) and a MODE SELECT with a block descriptor is sent when it differs (IP30, IP27, IP35) or always (IP32). A Toshiba identity does not select a vendor-specific block-size command; it selects `0xc9` only. Established.
+- **A non-Toshiba drive** of type 5 is a CD-ROM with MODE SELECT as above; of type 0 it is a disk. No boot-behaviour difference by vendor was found in the PROMs read. Established for the PROMs listed; unknown for IP22, IP29, Octane2, Origin 350, Tezro and Fuel (images not held).
+- **IRIX 6.5.30 and 6.5.22 kernels (IP27, IP30, IP35):** test no vendor. A four-string substring test (`CDROM`, `CD-ROM`, `CD ROM`, `DVD-ROM`) on a type-0 unit's text rewrites it as a removable type-5 unit, so `TOSHIBA CD-ROM XM-5701TA` passes it. Established. The user-space brand table (class by vendor prefix, vendor opcodes `0xc4`, `0xc7`, `0xc9`) lives in the removable-media device module, not the kernel.
+
 "Text" means the 8-byte vendor field and the 16-byte product field as INQUIRY returns them, in that order. `formats/scsi/format.toml` has the INQUIRY byte positions and device-type values the readers below use, and the three ten-byte texts the PROMs compare.
 
 ## Firmware

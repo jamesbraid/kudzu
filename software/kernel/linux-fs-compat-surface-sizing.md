@@ -18,7 +18,7 @@ The 158 deep points fall into three subsystems, not 158 separate problems: the p
 
 So the gap is not "Linux-married". It is 641 points, 70 native, 116 portable, 284 shallow and three deep subsystems, plus a set of IRIX unknowns that were open when the note was written and have mostly been read since (section 6). The three deep subsystems are also what the precedents split on (section 2): LinuxKPI skips them because graphics drivers never touch them, and rump and LKL avoid writing them by carrying the donor kernel's own versions.
 
-Grades for the 78 callbacks and the groupings of the 630 imports are judgement calls from the evidence cited below. The symbol counts are mechanical (section 7); the grades are not. The per-symbol grades are in [linux-fs-compat-btrfs-symbol-grades.tsv](linux-fs-compat-btrfs-symbol-grades.tsv) so anyone can disagree one symbol at a time.
+Grades for the 78 callbacks and the groupings of the 630 imports are judgement calls from the evidence cited below. The symbol counts are mechanical (section 7); the grades are not. The per-symbol grades are in [linux-fs-compat-btrfs-symbol-grades.tsv](linux-fs-compat-btrfs-symbol-grades.tsv) so anyone can disagree one symbol at a time. The import columns of the table match that file's 630 rows (shallow 254, deep 149, portable 116, native 44, and the 67 compiler and tracing hooks set aside); the callback columns are not in the file.
 
 ## 2. Precedent
 
