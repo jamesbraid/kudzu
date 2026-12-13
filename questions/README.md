@@ -1,7 +1,7 @@
 <!-- keep -->
 # Open questions
 
-Questions the binaries have not yet answered. Each entry names the routes already tried and the next route. Open questions are listed above. Answered ones are listed below, in the Answered section, each with a link to the page that holds the answer. When every route is exhausted, label the fact "unknown: no shipped software or published source depends on it" in the owning page and delete the entry here.
+Questions the binaries have not yet answered. Each entry names the routes already tried and the next route. When a question is answered, move the answer into the owning document and delete the entry; when every route is exhausted, label the fact "unknown: no shipped software or published source depends on it" there and delete the entry.
 
 ## Triage (2026-11-21)
 
@@ -278,12 +278,3 @@ Questions a peer project asked that this repository could not settle from what i
 | What the loadable file-system module does at mount on real hardware (a run on an emulated guest reports that a loaded type mounts), and whether the chunk read path can return short. | software now | [native-fs-requirements.md](../software/kernel/native-fs-requirements.md) | The loader and the file-system kind were read ([kernel-tracing-and-modules.md](../software/kernel/kernel-tracing-and-modules.md), native-fs-requirements.md 5 and 9.5); the short-read question is about the buffer residual `b_resid`, whose drivers were not all read. | Read the lower disk drivers' residual handling; load a one-slot test module with a prefix on real hardware. |
 | What a real CD-ROM drive returns after the block-length MODE SELECT, and what re-reads the label afterwards. | hardware only | [formats/scsi/README.md](../formats/scsi/README.md) | The driver side was read: the select case re-reads the block size and not the capacity. | A capture from a real drive; the caller's code after `set_blksize`. |
 | Whether the Discreet Inferno player draws video through the VL or through GL, and what a GVO VL device module (if one exists in the 6.5.21 media) probes. | missing release or binary | [dmedia-video-drivers.md](../software/video/dmedia-video-drivers.md) | The VL client library and server were read; no Inferno binary and no 6.5.21 media are in `root/`, and no held VL module names a GVO. | Read the Inferno player binary's dynamic imports (`libvl` against `libGL`) and its video-output calls; list `usr/lib32/dmedia/video` on the 6.5.21 media. |
-
-## Answered
-
-Each row names the page that holds the answer. Open questions stay above.
-
-| Question | Answer | Where |
-|---|---|---|
-| The case-by-case ioctl map of `xtdigvid_ioctl` and its argument structures. | The 32 command numbers, their argument blocks, effects and return codes are tabled, with the default arm and the other platform builds. | [dm2-ioctl.md](../software/video/dm2-ioctl.md#2-command-table) |
-| Does the stock config's tablet attach through the device-on handler (`0x1022ea00`), or only on a role change? | Yes, through the device-on handler. The stock config's autostart runs device-on, which re-applies the role. | [input-path.md](../software/kernel/input-path.md) |
