@@ -19,7 +19,7 @@ Done is a role written, graded and cited; Partial is located but not yet explain
 | ucode | 0 | 0 | 0 | 0 | 0.0 | - |
 | spec-registers | 0 | 0 | 0 | 0 | 0.0 | - |
 
-Checklist key `5cffbe65c069` (7737 files in scope); cross-workspace check: crime c7dde701b41d, skipped chips: no roles.json at c553b029759e.
+Checklist key `5cffbe65c069` (7737 files in scope); cross-workspace check: chips e7cb098ed6e6, crime e2a8655271bf.
 <!-- re-status:end -->
 
 Worked out from the shipped kernels (`unix.IP27`, `unix.IP30`, `unix.IP35` and the boot objects), the public
