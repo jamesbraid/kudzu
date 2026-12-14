@@ -2,7 +2,7 @@
 
 This page records how the IRIX 6.5.7 kernel drives the R10000 translation buffer on IP27 (Origin 200 and 2000): which entries it wires, how it refills and probes, and how it flushes. The configuration is the 64-bit kernel with a 16 KB base page.
 
-**Release and grade.** IRIX 6.5.7 is not one of this repository's releases (6.5.30 and 6.5.22). Nothing here is evidence about those kernels, and a fact from one release does not fill a gap in another. Every fact is graded **inferred**. The basis is a reading of the 6.5.7 kernel's translation and fault code in source form, not a shipped binary of a covered release. The R10000 architecture points (entry count, ASID width, the global-bit AND, PageMask loaded by `tlbr`, the extended-context pointer) are checked against the MIPS R10000 Microprocessor User's Manual, version 2.0 of 10 October 1996, and cited below. The kernel facts marked "checked" were compared with the IRIX 6.5.30 IP27 kernel (`root/6.5.30/unix.IP27`) in a later verification pass, at the addresses given in the next section. Facts without a "checked" note are still only the reading of the 6.5.7 kernel. No fact here is graded established. Each one needs a 6.5.30 or 6.5.22 binary, read in full, before it can be.
+**Release and grade.** IRIX 6.5.7 is not one of this repository's releases (6.5.30 and 6.5.22). Nothing here is evidence about those kernels, and a fact from one release does not fill a gap in another. Every fact is graded **inferred** except the two marked **observed**, which are observations on an emulator model running the shipped PROM and kernel, not on hardware. The basis is a reading of the 6.5.7 kernel's translation and fault code in source form, not a shipped binary of a covered release. The R10000 architecture points (entry count, ASID width, the global-bit AND, PageMask loaded by `tlbr`, the extended-context pointer) are checked against the MIPS R10000 Microprocessor User's Manual, version 2.0 of 10 October 1996, and cited below. The kernel facts marked "checked" were compared with the IRIX 6.5.30 IP27 kernel (`root/6.5.30/unix.IP27`) in a later verification pass, at the addresses given in the next section. Facts without a "checked" note are still only the reading of the 6.5.7 kernel. No fact here is graded established. Each one needs a 6.5.30 or 6.5.22 binary, read in full, before it can be.
 
 ## What was checked
 
@@ -43,12 +43,15 @@ Seven entries are wired on the mapped kernel that IRIX ships for IP27 (checked: 
 - **Index 1, mapped kernel only.** Kernel text and data as one global 16 MB entry, installed once at boot. **Inferred.** (Checked: `mapped_kernel_setup_tlb`.)
 - **Indices 2 to 6.** Per-process second-level user mappings, 16 KB each and tagged with the ASID. The fast fault handler uses them as rotating drop-in slots. The kernel keeps a shadow of them in the thread's user area and replays it on the return path. **Inferred.**
 
+**Mapped or unmapped kernel.** The shipping IP27 product kernel is built with mapped text and data (the product build defines the flag), so it installs the 16 MB global entry at index 1 and wires seven entries. A bare simulator configuration can leave the kernel unmapped, with kernel text in the unmapped 64-bit segment, no TLB entry for it and six wired. Which one a guest is can be told by whether it installs a 16 MB global kernel-text entry at boot. Neither changes the page-size floor, the refill shape or the ASID results. **Inferred** (6.5.7 reading; see the unknown above for the unmapped count).
+
 These are not segment-table entries. The 64-bit kernel reaches its page tables through the unmapped kernel segments and wires no segment table. **Inferred.**
 
 ## Refill and probe
 
 - **Ordinary refill.** The handler reads the even and odd page-table entries for the faulting page from the page-table self-map window. The hardware places that window's address in the extended-context register. It writes EntryLo0 and EntryLo1 and installs the entry with tlbwr (write random). It does not write EntryHi, PageMask, Index or Random, so the ASID is not rewritten on a refill. **Inferred.**
-- **Second-level miss.** A miss on a page-table page or an I/O-map page probes the TLB before the second-level entry is dropped in. **Inferred.**
+- **Second-level miss.** A miss on a page-table page or an I/O-map page runs a separate locore handler that probes the TLB (two probe sites; on a hit in a global entry it reads the entry with the current ASID saved and restored around the read) before the second-level entry is dropped in. **Inferred.**
+- The one probe inside the base refill handler is a workaround for the R4000 and the IP19 board and is compiled out for the R10000. **Inferred.**
 - **Real fault completion.** A demand page, copy-on-write, first write or protection change installs through the drop-in routine. That routine probes with tlbp under the current ASID. On a hit it reads the entry with tlbr and rewrites it with tlbwi. On a miss it uses tlbwr. Afterwards it forces PageMask back to 16 KB, because tlbr can load a large-page mask. **Inferred.**
 - An ordinary refill of a resident page therefore does no probe, and every real fault completion does. **Inferred.**
 
@@ -57,8 +60,19 @@ These are not segment-table entries. The 64-bit kernel reaches its page tables t
 - **Inferred.** Every PageMask write in the 64-bit kernel is 16 KB or larger. The only 4 KB writer belongs to the 32-bit path. Checked against the shipped 6.5.30 and 6.5.22 IP27 kernels: all 17 PageMask write sites were read and none writes below 16 KB; the list, the large-page mask formulas and the FrameMask value `0xc000` written at boot are in [ip27-pda-mapping-and-entrylo.md](../../software/kernel/ip27-pda-mapping-and-entrylo.md#pagemask-values-q0635-q0660).
 - **Inferred.** Entries larger than 16 KB are installed by raising PageMask, writing the entry, and restoring 16 KB. This covers large pages of 64 KB and up, the 16 MB I/O DMA-map entries and the 16 MB kernel text and data entry.
 - **Inferred.** Large pages are on by default on this board. A tunable sets a coalescing target of about one fifth of memory in 64 KB pages. Sizes from 256 KB to 16 MB are off by default. Large-page formation starts at 64 KB.
-- **Inferred.** I/O DMA-map misses on IP27 install 16 MB entries.
+- **Inferred.** I/O DMA-map misses on IP27 install 16 MB entries. The 4 MB size belongs to a different platform.
+- **Inferred.** The large-page refill path hands the base 16 KB size to the ordinary fast path, so it cannot form an entry smaller than 64 KB.
 - **Inferred, and not a fixed value.** A tlbr loads the probed entry's mask, which can be a large-page value. One diagnostic read-out leaves an unrelated value in PageMask because of a defect in the kernel source. So PageMask is not always 16 KB after a read, and code must not assume it is.
+
+## Pre-kernel phases: the same 16 KB floor
+
+Release 6.5.7 source reading. **Inferred**, except the last item.
+
+- The standalone boot library (the one the first-stage loader runs through) writes PageMask in one live place, its I/O-mapping routine, which saves the current mask, writes a large I/O-map size and restores the saved value. It never writes below 16 KB.
+- The same library has a 4 KB writer, a compatibility callback for a 64-bit kernel running over 32-bit firmware. Its build guard and its callers keep it off the IP27 board.
+- The IP27 PROM and the I/O PROM each set one standing PageMask of 1 MB for their whole run (1 MB is at least 16 KB, so the floor holds).
+- The I/O PROM writes the reserved low bits of PageMask along with the size, so a PageMask write must mask those bits.
+- **Observed** (an instrumented boot of the emulator model, one processor, PROM through IRIX to the login prompt): every PageMask value written with a valid entry was 16 KB, 1 MB or 16 MB. The one 4 KB PageMask seen had neither entry half valid, so it was a clearing write that translates nothing. This corroborates the source reading for the path the boot took. It does not show that the shipped PROM binaries match their source on a path the boot never took (diagnostics, netboot, the installer). Unknown; would be settled by reading the shipped PROM images' PageMask writes.
 
 ## Foreign-ASID probes and shootdowns
 
@@ -83,7 +97,7 @@ Every maintenance primitive that probes or reads the TLB follows one shape: save
 
 ## Clock-paced recycle of the drop-in slots
 
-- **Unknown.** The 6.5.7 reading described a clock-tick recycle of the drop-in slots, paced by a tunable that defaulted to 100 ticks, with an upper bound of about one flush per second. The 6.5.30 IP27 kernel's tick routine (`tlb_tick_actions`, `0xc0000000001b58b8`) is different: it counts down from 8, steps a cursor up to 0x3f and then reloads it with 7. Nothing read in 6.5.30 shows a tunable or a default of 100, so the pacing figure and the rate bound derived from it are withdrawn. Route: read `tlb_tick_actions` and its caller in full and say what the cursor and the 8-tick counter drive.
+- **Unknown.** The 6.5.7 reading described a clock-tick recycle of the drop-in slots, paced by a tunable that defaulted to 100 ticks, with an upper bound of about one flush per second. The 6.5.30 IP27 kernel's tick routine (`tlb_tick_actions`, `0xc0000000001b58b8`) is different: it counts down from 8, steps a cursor up to 0x3f and then reloads it with 7. The 6.5.7 reading's conditions were: the drop-in cursor has reached the end of the five slots and a per-address-space counter, advanced only on a clock tick taken in user mode with the cursor already exhausted, has reached the tunable; the handler then resets both and allocates a fresh ASID with the invalidate flag set, which discards the running thread's non-wired translations as a side effect. At a 100 Hz clock that read as at most one such flush a second, and only for a thread that stays CPU bound in user mode with exhausted slots. Nothing read in 6.5.30 shows a tunable or a default of 100, so the pacing figure and the rate bound derived from it are withdrawn. Route: read `tlb_tick_actions` and its caller in full and say what the cursor and the 8-tick counter drive.
 
 ## Invalidation idioms
 
@@ -105,6 +119,10 @@ Every maintenance primitive that probes or reads the TLB follows one shape: save
 
 - **Inferred.** An interrupt taken in user mode, while the thread owns the floating-point unit and the page holding the faulting instruction is resident, triggers a workaround for an R10000 integer multiply and divide erratum. The handler re-reads the faulting instruction. It probes for that page under the current ASID with tlbp, reads the entry with tlbr, and restores PageMask to 16 KB. If the two instructions it re-reads straddle a page boundary, it does this for the adjacent page too.
 - **Inferred.** The workaround is gated on processor revision. It is armed only on the original R10000, and the kernel turns it off at run time on the R12000 and later.
+
+## Observed guest behaviour: Status segment-enable writes
+
+**Observed** (emulator model, an idle IRIX guest; not measured on hardware): the guest writes the CP0 Status register's 64-bit segment-enable bits often enough that about one Status write in thirty toggles one. Software that models the TLB must treat that toggle as a mode change of its own and not as a TLB idiom; a count of whole-TLB flushes that does not separate this source from the ASID-change flushes above overstates the guest's flush rate. An earlier reading that the workload produced no full flushes came from a counter that booked a flush as full only when every address-space index was dirty. It was an artifact and is not evidence either way.
 
 ## What this page does not settle
 
