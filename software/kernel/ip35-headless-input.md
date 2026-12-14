@@ -2,7 +2,7 @@
 
 How the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, sha256 begins `412a1aae553a3483`) finds that a PS/2 keyboard or mouse is missing, and whether that moves the console to serial. For the consumer: an emulated IP35 machine with no input device attached. The PROM side is in chips `platforms/ip35/prom-console-input.md`; the PROM, not the kernel, takes the fallback to serial.
 
-Grades: **established** (routine read in full from the shipped binary or from the public IRIX 6.5.7 source), **observed**, **software expectation**, **inferred**, **unknown**. IP35 support postdates 6.5.7, so the public source covers only the shared PS/2 driver logic (`irix/kern/io/ioc3_pckm.c` and `irix/kern/sys/pckm.h`, `stand/arcs/lib/libsk/io/ioc3_pckm.c`), not the IOC4 variant or USB. Binary addresses are for 6.5.30; 6.5.22 was not compared.
+Grades: **established** (routine read in full from the shipped binary or from the public IRIX 6.5.7 source), **observed**, **software expectation**, **inferred**, **unknown**. IP35 support postdates 6.5.7, so the public source covers only the shared PS/2 driver logic (the kernel's IOC3 PS/2 driver and its header, and the stand-alone library's IOC3 PS/2 driver), not the IOC4 variant or USB. Binary addresses are for 6.5.30; 6.5.22 was not compared.
 
 ## Probe and attach
 

@@ -17,8 +17,7 @@ behaviour depends on code not read), **inferred**, **unknown**. Nothing here is 
 | textport keyboard glue | `6.5.22/usr/cpu/sysgen/IP30boot/tportpckbd.a(pckeyboard.o)` | not hashed |
 
 The three driver objects disassemble to the same code: IP30 against IP27 differs in three gp-relative offsets only, and the 6.5.22 and 6.5.30 IP27
-copies are identical. Addresses below are object offsets in `.text` (same in all three). Public IRIX 6.5.7 source (`irix/kern/io/ioc3_pckm.c`,
-`irix/kern/sys/PCI/ioc3.h`) was read for the structure and agrees with the objects at every routine listed.
+copies are identical. Addresses below are object offsets in `.text` (same in all three). Public IRIX 6.5.7 source (the IOC3 PS/2 driver and the IOC3 register header) was read for the structure and agrees with the objects at every routine listed.
 
 ## Controller registers the driver uses
 

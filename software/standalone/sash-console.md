@@ -33,14 +33,13 @@ font table pointer is null. The faulting load is therefore a font-table derefere
 ## Where the null comes from
 
 1. `main` calls `initGfxGui(0)` (`.text` `0xae04`; call is in `main`, "we use gui for install" per the 6.5.7 source
-   `stand/arcs/sash/main.c`). With argument 0 it fetches the graphics state from the firmware, as established by `0xaecc`-`0xaedc`:
+   for the stand-alone shell's `main`). With argument 0 it fetches the graphics state from the firmware, as established by `0xaecc`-`0xaedc`:
    it loads the ARCS system parameter block at physical `0x1000` (`0xa800...00001000`), takes the private vector pointer at SPB `+0x50`,
    and calls entry 8 (`+0x40`). **Entry 8 is `gethtp`**, the firmware's "get the textport state" call (private vector order read
-   from 6.5.7 `irix/kern/sys/arcs/pvector.h`: ioctl, nvram table, load, invoke, exec, fs register, fs unregister, signal, gethtp).
+   from the 6.5.7 source's ARCS private-vector table: ioctl, nvram table, load, invoke, exec, fs register, fs unregister, signal, gethtp).
    The result goes to `gfxgui+0x10` unchecked-for-use; only a null result returns early. Established (code), software expectation (name).
 2. In the firmware's library the object returned by `gethtp` exists regardless of whether a board was found, but its font table
-   is filled in only by the textport start-up that runs after a graphics board was found (public source
-   `stand/arcs/lib/libsk/graphics/gfx.c` and `htport.c`: board probe first; on failure no textport start-up, no font setup). Software
+   is filled in only by the textport start-up that runs after a graphics board was found (public 6.5.7 source, the stand-alone library's graphics start-up and its textport code: board probe first; on failure no textport start-up, no font setup). Software
    expectation. Observed here: object non-null (`0x20f29d28`), font table null; PROM log "Cannot open video() for output".
 3. `sash64` reaches the dialog because it asks the wrong question. `doGui` (`.text` `0x7108`) is true when the environment variable
    `nogui` is not `y`, the firmware version call succeeds and `isgraphic(1)` is true. `isgraphic` (`0x375c`) has two paths: when

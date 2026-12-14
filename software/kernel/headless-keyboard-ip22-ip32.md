@@ -2,7 +2,7 @@
 
 Question. On the IRIX 6.5 kernels for Indy and Indigo2 (IP22/IP24, HPC3 keyboard controller), Power Indigo2 (IP28) and O2 (IP32, MACE PS/2 ports): how does the kernel decide a keyboard or mouse is absent, and what does it do about the console? The PROM side is in chips (`platforms/ip22/prom-console-input.md`, `platforms/ip32/prom-console-input.md`).
 
-Method. Read from the shipped 6.5.22 and 6.5.30 kernel objects (below), checked against the public 6.5.7 source tree (`irix/kern/io/pckm.c`, `irix/kern/io/mhpckm.c`, `irix/kern/io/cn.c`, `irix/kern/sys/pckm.h`), whose text is not repeated here. Nothing was run on hardware or in an emulator, so nothing is **observed**. Grades: **established** (the routine was read and the claim follows), **software expectation** (what the driver assumes a controller or device returns), **inferred**, **unknown**.
+Method. Read from the shipped 6.5.22 and 6.5.30 kernel objects (below), checked against the public 6.5.7 source tree (the PS/2 keyboard-and-mouse driver, its Moosehead variant, the console driver and the PS/2 driver's header), whose text is not repeated here. Nothing was run on hardware or in an emulator, so nothing is **observed**. Grades: **established** (the routine was read and the claim follows), **software expectation** (what the driver assumes a controller or device returns), **inferred**, **unknown**.
 
 | Object | Release | sha256 begins |
 |---|---|---|
