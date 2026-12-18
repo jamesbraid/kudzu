@@ -140,7 +140,7 @@ The hardware-facing routines whose code differs are these. Each is listed in the
 | `unix.IP27` | `ecc_printPending` | `0xc000000000056abc` | `0xc000000000056118` | 384 | not understood on 6.5.30 |
 | `unix.IP35` | `huberror_process_wrb_error` | `0xc00000000005a410` | `0xc00000000005acfc` | 1148 | immediate and jump targets also differ |
 | `unix.IP35` | `hubiio_crb_error_handler` | `0xc00000000005acd8` | `0xc00000000005b5c4` | 808 | gp offsets and jump targets also differ |
-| `unix.IP35` | `intr_init_vecblk` | `0xc00000000005ee74` | `0xc00000000005f6fc` | 436 | not read in this pass |
+| `unix.IP35` | `intr_init_vecblk` | `0xc00000000005ee74` | `0xc00000000005f6fc` | 436 | not read |
 | `unix.IP35` | `ecc_printPending` | `0xc00000000007c788` | `0xc00000000007c5bc` | 384 | not understood on 6.5.30 |
 | `unix.IP35` | `ioc3_serial_attach` | `0xc000000000221394` | `0xc0000000001ec214` | 1300 | gp offsets and jump targets also differ |
 | `unix.IP35` | `klhwg_add_node` | `0xc000000000073268` | `0xc000000000073154` | 1356 | |
@@ -149,7 +149,7 @@ The hardware-facing routines whose code differs are these. Each is listed in the
 | `unix.IP35` | `klhwg_premium_std_dimm_mix_check` | `0xc000000000074520` | `0xc000000000074400` | 560 | not understood on 6.5.30 |
 | `unix.IP35` | `prom_reboot` | `0xc0000000002afa98` | `0xc00000000027194c` | 216 | not understood on 6.5.30 |
 
-The code class was checked by reading the word-level differences for `intr_init_vecblk` in IP27. The two callee-saved registers `s2` and `s7` trade places in the stores and loads at words 1, 2, 5 and 19 of the body. The other differences are gp offsets (words 32, 63 and 94) and one jump target (word 67). The other code rows were not read in this pass; the queue is where they are read. The reads that have been done are in [Changed code routines read](#changed-code-routines-read).
+The code class was checked by reading the word-level differences for `intr_init_vecblk` in IP27. The two callee-saved registers `s2` and `s7` trade places in the stores and loads at words 1, 2, 5 and 19 of the body. The other differences are gp offsets (words 32, 63 and 94) and one jump target (word 67). The other code rows were not read here; the queue is where they are read. The reads that have been done are in [Changed code routines read](#changed-code-routines-read).
 
 ### Changed code routines read
 
@@ -247,7 +247,7 @@ The two system call tables (`sysent` and `irix5_64_sysent`) and the `syssgi` sel
 #### System calls
 
 - Numbers and names. Each table has the same 237 call numbers in both releases, in all three kernels. No number is added, removed or renumbered, and the handler name at every number is the same (211 distinct handlers per kernel in `sysent`, 201 in `irix5_64_sysent`). The argument-count and flag bytes are the same at every number. Established.
-- Argument tables. The table address moves in every entry, because the relocation shifts all data. The argument-type bytes of every entry are the same in the two releases, in all three kernels and both tables: the comparison reads up to 96 bytes at each table and stops at the first kernel address, because the type tables are packed one after another and an address word is the next data object, which moves with the image. A first pass that compared past that address word reported 75 entries as different; the ones read (`poll` in `sysent` and call 1162 in `irix5_64_sysent`, on IP27) differed only in that neighbouring address and in the text `sgimips` that 6.5.30 places after it, so those rows were wrong and are gone. The table length is not recorded, so the bytes after the first address are not compared. Established for the compared bytes.
+- Argument tables. The table address moves in every entry, because the relocation shifts all data. The argument-type bytes of every entry are the same in the two releases, in all three kernels and both tables: the comparison reads up to 96 bytes at each table and stops at the first kernel address, because the type tables are packed one after another and an address word is the next data object, which moves with the image. The table length is not recorded, so the bytes after the first address are not compared. Established for the compared bytes.
 - Handler bodies. The queue puts 27 `sysent` handlers of IP27, 28 of IP30 and 27 of IP35 in a byte class other than layout (rows `syscall-handler-body`, class-only). Per kernel the classes are 17 immediate, 8 or 9 size, and 1 to 3 code. The code-class routines were read at the instruction level:
   - `uadmin` (IP27): both builds have 170 instructions. Before word 25, the differences are branch targets and gp offsets. At word 25, 6.5.22 loads a gp word (`lw $t4,-0x6088($gp)`) that 6.5.30 does not load there. 6.5.30 loads a gp word at word 41 (`lw $t4,-0x6030($gp)`), where 6.5.22 has `addiu $s1,$zero,1`. What the reordered block does was not read.
   - `ptrace` (IP30): both builds have 179 instructions. Before word 61, the differences are branch targets and gp offsets. At word 61, 6.5.22 has `addiu $a1,$zero,4` and 6.5.30 has `ld $a0,0x18($sp)`. The effect was not read.
@@ -269,6 +269,6 @@ The `sysmp` and other selector functions are not in these tables; see [open-ques
 - A changed hash on a linked kernel is not proof of changed behaviour, and a layout result is not proof of unchanged behaviour. A gp offset that moved can name a different variable.
 - Routines with the same name in several compilation units are paired with the first unused partner of that name. Those pairs are not checked one by one.
 - The sizes come from the inventory's symbol table. A routine whose size changed is in the size class and is not compared byte by byte.
-- No routine of a relocatable object is re-read in this pass. Their relocations were not compared, so a call that now reaches another routine can match the 6.5.30 bytes.
+- No routine of a relocatable object is re-read here. Their relocations were not compared, so a call that now reaches another routine can match the 6.5.30 bytes.
 - The argument-table comparison covers up to 96 bytes of each table and stops at the first kernel address. The table length is not recorded, so the bytes after that address are not compared, and a neighbouring table before it can be.
 - The syscall handler rows of class other than layout are class-only: their bodies were not read, except the code-class routines named above.

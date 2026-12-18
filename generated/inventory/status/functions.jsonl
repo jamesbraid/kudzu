@@ -12018,7 +12018,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":26057,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":26058,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":26059,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":26060,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":26060,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":26061,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":26062,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":26063,"section":"Entries","state":"To do"}
@@ -17248,7 +17248,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":32272,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":32273,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":32274,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":32275,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":32275,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":32276,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":32277,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":32278,"section":"1. Calling convention (E)","state":"To do"}
@@ -22357,7 +22357,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":38534,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":38535,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":38536,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":38537,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":38537,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":38538,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":38539,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":38540,"section":"Entries","state":"To do"}
@@ -26504,14 +26504,14 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":43632,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/trusted-irix.md#is-the-hook-present-in-the-shipped-kernel-question-3","grade":"named-only","row":43633,"section":"Is the hook present in the shipped kernel (question 3)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":43634,"section":"","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":43636,"section":"Review note","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":43637,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":43636,"section":"Source check","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":43637,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":43638,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":43639,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":43642,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#what-is-linked-in-unixip35","grade":"named-only","row":43643,"section":"What is linked in unix.IP35","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":43649,"section":"XPMEM","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":43651,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":43651,"section":"Source check","state":"To do"}
 {"doc":"questions/README.md#page-migration-and-partitions","grade":"named-only","row":43652,"section":"Page migration and partitions","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":43653,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":43654,"section":"XPMEM","state":"To do"}
@@ -28420,7 +28420,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45802,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":45803,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":45804,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":45805,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":45805,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":45806,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":45807,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":45808,"section":"1. Calling convention (E)","state":"To do"}
@@ -34115,7 +34115,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":52756,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":52757,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":52758,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":52759,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":52759,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":52760,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":52761,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":52762,"section":"Entries","state":"To do"}
@@ -44048,7 +44048,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":67159,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":67160,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":67161,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":67162,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":67162,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":67163,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":67164,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":67165,"section":"1. Calling convention (E)","state":"To do"}
@@ -44084,7 +44084,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":67238,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":67239,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":67240,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":67241,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":67241,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":67242,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":67243,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":67244,"section":"Entries","state":"To do"}
@@ -45712,8 +45712,8 @@
 {"doc":"","grade":"named-only","row":70272,"section":"","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#is-the-hook-present-in-the-shipped-kernel-question-3","grade":"named-only","row":70383,"section":"Is the hook present in the shipped kernel (question 3)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":70384,"section":"","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":70385,"section":"Review note","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":70386,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":70385,"section":"Source check","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":70386,"section":"Source check","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":70387,"section":"","state":"To do"}
 {"doc":"software/kernel/process-model.md#the-shared-lookups","grade":"named-only","row":70388,"section":"The shared lookups","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":70389,"section":"","state":"To do"}
@@ -57596,7 +57596,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":85889,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":85890,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":85891,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":85892,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":85892,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":85893,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":85894,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":85895,"section":"1. Calling convention (E)","state":"To do"}
@@ -57657,7 +57657,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":85993,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":85994,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":85995,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":85996,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":85996,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":85997,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":85998,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":85999,"section":"Entries","state":"To do"}
@@ -59663,8 +59663,8 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-idbg.o.md#readings-6522usrcpusysgenip27bootidbgo","grade":"named-only","row":89819,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/idbg.o`","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#is-the-hook-present-in-the-shipped-kernel-question-3","grade":"named-only","row":89821,"section":"Is the hook present in the shipped kernel (question 3)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":89822,"section":"","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":89823,"section":"Review note","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":89824,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":89823,"section":"Source check","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":89824,"section":"Source check","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":89825,"section":"","state":"To do"}
 {"doc":"software/kernel/process-model.md#the-shared-lookups","grade":"named-only","row":89826,"section":"The shared lookups","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-xswitch.o.md#readings-6522usrcpusysgenip27bootxswitcho","grade":"located","row":89827,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/xswitch.o`","state":"Partial"}
@@ -69726,7 +69726,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":103049,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":103050,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":103051,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":103052,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":103052,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":103053,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":103054,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":103055,"section":"1. Calling convention (E)","state":"To do"}
@@ -69762,7 +69762,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":103085,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":103086,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":103087,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":103088,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":103088,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":103089,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":103090,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":103091,"section":"Entries","state":"To do"}
@@ -79992,7 +79992,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":118106,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":118107,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":118108,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":118109,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":118109,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":118110,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":118111,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":118112,"section":"1. Calling convention (E)","state":"To do"}
@@ -80028,7 +80028,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":118185,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":118186,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":118187,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":118188,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":118188,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":118189,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":118190,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":118191,"section":"Entries","state":"To do"}
@@ -92938,7 +92938,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":135674,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":135675,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":135676,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":135677,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":135677,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":135678,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":135679,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":135680,"section":"1. Calling convention (E)","state":"To do"}
@@ -92987,7 +92987,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":135723,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":135724,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":135725,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":135726,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":135726,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":135727,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":135728,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":135729,"section":"Entries","state":"To do"}
@@ -95151,14 +95151,14 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-idbg.o.md#readings-6522usrcpusysgenip27bootidbgo","grade":"named-only","row":139696,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/idbg.o`","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#is-the-hook-present-in-the-shipped-kernel-question-3","grade":"named-only","row":139698,"section":"Is the hook present in the shipped kernel (question 3)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":139699,"section":"","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":139701,"section":"Review note","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":139702,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":139701,"section":"Source check","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":139702,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":139703,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":139704,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":139707,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#what-is-linked-in-unixip35","grade":"named-only","row":139708,"section":"What is linked in unix.IP35","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":139714,"section":"XPMEM","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":139716,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":139716,"section":"Source check","state":"To do"}
 {"doc":"questions/README.md#page-migration-and-partitions","grade":"named-only","row":139717,"section":"Page migration and partitions","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":139718,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":139719,"section":"XPMEM","state":"To do"}
@@ -104735,7 +104735,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":198637,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":198638,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":198639,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":198640,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":198640,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":198641,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":198642,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":198643,"section":"1. Calling convention (E)","state":"To do"}
@@ -115169,7 +115169,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":211561,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":211562,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":211563,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":211564,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":211564,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":211565,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":211566,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":211567,"section":"1. Calling convention (E)","state":"To do"}
@@ -120406,7 +120406,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":218068,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":218070,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":218071,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":218072,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":218072,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":218073,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":218074,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":218075,"section":"Entries","state":"To do"}
@@ -124621,14 +124621,14 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"located","row":223668,"section":"Readings: `6.5.22/unix.IP27`","state":"Partial"}
 {"doc":"software/kernel/page-migration.md#what-is-linked-in-unixip35","grade":"named-only","row":223669,"section":"What is linked in unix.IP35","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":223670,"section":"","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":223672,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":223672,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"located","row":223673,"section":"XPMEM","state":"Partial"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":223674,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":223675,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":223678,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#what-is-linked-in-unixip35","grade":"named-only","row":223679,"section":"What is linked in unix.IP35","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":223685,"section":"XPMEM","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":223687,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":223687,"section":"Source check","state":"To do"}
 {"doc":"questions/README.md#page-migration-and-partitions","grade":"named-only","row":223688,"section":"Page migration and partitions","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":223689,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"understood","row":223690,"section":"XPMEM","state":"Done"}
@@ -126562,7 +126562,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226133,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":226134,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":226135,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":226136,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":226136,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":226137,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":226138,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":226139,"section":"1. Calling convention (E)","state":"To do"}
@@ -132338,7 +132338,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":233286,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":233288,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":233289,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":233290,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":233290,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":233291,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":233292,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":233293,"section":"Entries","state":"To do"}
@@ -145400,7 +145400,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":252313,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":252314,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":252315,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":252316,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":252316,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":252317,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":252318,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":252319,"section":"1. Calling convention (E)","state":"To do"}
@@ -145461,7 +145461,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":252417,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":252419,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":252420,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":252421,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":252421,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":252422,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":252423,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":252424,"section":"Entries","state":"To do"}
@@ -147475,8 +147475,8 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-idbg.o.md#readings-6522usrcpusysgenip27bootidbgo","grade":"named-only","row":256366,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/idbg.o`","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#is-the-hook-present-in-the-shipped-kernel-question-3","grade":"named-only","row":256368,"section":"Is the hook present in the shipped kernel (question 3)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":256369,"section":"","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":256370,"section":"Review note","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":256371,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":256370,"section":"Source check","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":256371,"section":"Source check","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":256372,"section":"","state":"To do"}
 {"doc":"software/kernel/process-model.md#the-shared-lookups","grade":"named-only","row":256373,"section":"The shared lookups","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-xswitch.o.md#readings-6522usrcpusysgenip27bootxswitcho","grade":"located","row":256374,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/xswitch.o`","state":"Partial"}
@@ -157689,7 +157689,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":270519,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":270520,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":270521,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":270522,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":270522,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":270523,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":270524,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":270525,"section":"1. Calling convention (E)","state":"To do"}
@@ -157725,7 +157725,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":270555,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":270557,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":270558,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":270559,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":270559,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":270560,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":270561,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":270562,"section":"Entries","state":"To do"}
@@ -168784,7 +168784,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":287683,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":287684,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":287685,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":287686,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":287686,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":287687,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":287688,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":287689,"section":"1. Calling convention (E)","state":"To do"}
@@ -168820,7 +168820,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":287762,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":287764,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":287765,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":287766,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":287766,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":287767,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":287768,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":287769,"section":"Entries","state":"To do"}
@@ -170481,8 +170481,8 @@
 {"doc":"","grade":"named-only","row":290755,"section":"","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#is-the-hook-present-in-the-shipped-kernel-question-3","grade":"named-only","row":290866,"section":"Is the hook present in the shipped kernel (question 3)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":290867,"section":"","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":290868,"section":"Review note","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":290869,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":290868,"section":"Source check","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":290869,"section":"Source check","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":290870,"section":"","state":"To do"}
 {"doc":"software/kernel/process-model.md#the-shared-lookups","grade":"named-only","row":290871,"section":"The shared lookups","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":290872,"section":"","state":"To do"}
@@ -182225,7 +182225,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":307215,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":307216,"section":"","state":"To do"}
 {"doc":"","grade":"named-only","row":307217,"section":"","state":"To do"}
-{"doc":"COVERAGE.md#system-calls","grade":"named-only","row":307218,"section":"System calls","state":"To do"}
+{"doc":"software/video/crime.md#tiles-subtiles-and-the-mte","grade":"named-only","row":307218,"section":"Tiles, subtiles and the MTE","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":307219,"section":"Entries","state":"To do"}
 {"doc":"software/kernel/ip27/readings/6.5.22-unix.IP27.md#readings-6522unixip27","grade":"named-only","row":307220,"section":"Readings: `6.5.22/unix.IP27`","state":"To do"}
 {"doc":"software/video/dm2-ioctl.md#1-calling-convention-e","grade":"named-only","row":307221,"section":"1. Calling convention (E)","state":"To do"}
@@ -182274,7 +182274,7 @@
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":307264,"section":"","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":307266,"section":"","state":"To do"}
 {"doc":"software/userland/userland.md#6530usretcexportfs","grade":"located","row":307267,"section":"`6.5.30/usr/etc/exportfs`","state":"Partial"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":307268,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":307268,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":307269,"section":"Entries","state":"To do"}
 {"doc":"COVERAGE.md#system-calls","grade":"named-only","row":307270,"section":"System calls","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":307271,"section":"Entries","state":"To do"}
@@ -184439,14 +184439,14 @@
 {"doc":"software/kernel/ip27/readings/6.5.22-idbg.o.md#readings-6522usrcpusysgenip27bootidbgo","grade":"named-only","row":311359,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP27boot/idbg.o`","state":"To do"}
 {"doc":"software/kernel/trusted-irix.md#is-the-hook-present-in-the-shipped-kernel-question-3","grade":"named-only","row":311361,"section":"Is the hook present in the shipped kernel (question 3)","state":"To do"}
 {"doc":"generated/version-diffs-queue.tsv","grade":"named-only","row":311362,"section":"","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":311364,"section":"Review note","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":311365,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":311364,"section":"Source check","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":311365,"section":"Source check","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":311366,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":311367,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":311370,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#what-is-linked-in-unixip35","grade":"named-only","row":311371,"section":"What is linked in unix.IP35","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":311377,"section":"XPMEM","state":"To do"}
-{"doc":"software/kernel/module-interfaces.md#review-note","grade":"named-only","row":311379,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/module-interfaces.md#source-check","grade":"named-only","row":311379,"section":"Source check","state":"To do"}
 {"doc":"questions/README.md#page-migration-and-partitions","grade":"named-only","row":311380,"section":"Page migration and partitions","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":311381,"section":"XPMEM","state":"To do"}
 {"doc":"software/kernel/page-migration.md#xpmem","grade":"named-only","row":311382,"section":"XPMEM","state":"To do"}
@@ -184978,7 +184978,7 @@
 {"doc":"software/kernel/kernel-tracing-and-modules.md#hooks-on-the-system-call-path","grade":"named-only","row":312607,"section":"Hooks on the system call path","state":"To do"}
 {"doc":"software/video/dmedia-video-drivers.md#start-up","grade":"named-only","row":312608,"section":"Start-up","state":"To do"}
 {"doc":"software/kernel/syscalls.md#entries","grade":"named-only","row":312613,"section":"Entries","state":"To do"}
-{"doc":"software/kernel/page-migration.md#review-note","grade":"named-only","row":312616,"section":"Review note","state":"To do"}
+{"doc":"software/kernel/page-migration.md#source-check","grade":"named-only","row":312616,"section":"Source check","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":312645,"section":"How a program is started","state":"To do"}
 {"doc":"software/userland/userland-abi-and-loader.md#how-a-program-is-started","grade":"named-only","row":312646,"section":"How a program is started","state":"To do"}
 {"doc":"software/kernel/kernel-tracing-and-modules.md#hooks-on-the-system-call-path","grade":"named-only","row":312647,"section":"Hooks on the system call path","state":"To do"}

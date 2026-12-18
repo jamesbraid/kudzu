@@ -119,13 +119,6 @@ Inferred recommendation (not a measurement): do not parse EFS or inst archives i
 
 A driver should also read the file's own board-identifying symbols and refuse a file for another family, since the generic names are shared (the O2 `O2_DCD` option name, for instance, appears in only eight of the 26 O2 files, the `2@` ones).
 
-## Corrections made by this pass
-
-- The producer string of a `.vfo` is `VideoFormatCompiler`. The leading `d` in earlier odsy and kona pages is the low byte of the count word 100 that precedes it. Fixed in those repositories.
-- The word 4 at the start of a file is the length of the magic, not a version. The crime and odsy pages called it a version word. Fixed there.
-- The crime page said the schema offsets were not decoded and that values are read by position. The directory gives name, type, count and offset, and is decoded (kona, gr4 and here). Fixed there.
-- The gr4 page said the 15 IMPACT `VC2 for Impact MCO` combinations carry no `DisplayArchitecture`. They carry it, with the value `Unspecified`. Fixed there.
-
 ## Open items
 
 | Item | Grade | What would settle it |

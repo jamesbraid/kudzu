@@ -62,7 +62,7 @@ Established.
 * `mlsetup` also assumes 64 TLB entries (`ntlbentries`) and 54 random entries (`nrandomentries`) for every
   implementation below 0x23 (`startup.o` 0x12c to 0x134), and `start` (`kernel.o` 0x1b24) writes Wired as 10.
   Not revision-keyed.
-* Whether the kernel rewrites Config.K0 for R10000-family parts was not traced on this pass.
+* Whether the kernel rewrites Config.K0 for R10000-family parts was not traced.
 
 ## What the kernel therefore sees of an R12000
 

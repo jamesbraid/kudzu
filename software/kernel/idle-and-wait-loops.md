@@ -118,9 +118,9 @@ Question: does one pass of `wait_for_interrupt` with its `local_idle` and `idler
 | `sd` | 0xc00000000023f83c (`idler`) | stack slot sp+0x18, return address |
 | `sd` | 0xc00000000023f8b4 (`idler`, in a branch delay slot, so it runs whether or not the branch is taken) | stack slot sp+0x10, the CPU's cpuset record offset |
 
-`wait_for_interrupt` itself stores one more value, the return address at sp+0, in its prologue at 0xc0000000002affc4. That is once per entry to the function, not per pass: the loop branches back to 0xc0000000002affc8, after the prologue. `local_idle` stores nothing in this pass.
+`wait_for_interrupt` itself stores one more value, the return address at sp+0, in its prologue at 0xc0000000002affc4. That is once per entry to the function, not per pass: the loop branches back to 0xc0000000002affc8, after the prologue. `local_idle` stores nothing.
 
-Not reached in this pass, but present as stores in the two routines:
+Not reached here, but present as stores in the two routines:
 
 * `local_idle` 0xc00000000023f958: `sb zero` to the per-CPU "queued for this CPU" byte (offset -0x3bde). It runs only when that byte was set; the same call then clears it, so the next pass loads zero and skips the store. A one-shot, not a cycle.
 * `idler` claim and release paths: byte stores to the "resume idle on interrupt" byte (-0x3fb0) at 0xc00000000023f86c, 0xc00000000023f884, 0xc00000000023f8b8, 0xc00000000023f8e4, 0xc00000000023f908 and 0xc00000000023f938; halfword stores to the idler field (-0x3fac) at 0xc00000000023f87c, 0xc00000000023f8dc and 0xc00000000023f928; a word store of -1 into the cpuset's idler slot at 0xc00000000023f878; and two calls to `compare_and_swap_int` (an `ll`/`sc` pair) at 0xc00000000023f8c8 and 0xc00000000023f918. They run when a CPU gives up or takes the primary-idle or cpuset-idler role (conditions are the compares in `idler`), not on every pass. In the synthetic run none executed.

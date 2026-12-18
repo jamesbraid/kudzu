@@ -45,7 +45,7 @@ Two access routines exist:
 
 ## 1-Wire primitives
 
-The search state, as the routines use it: +0 the access routine, +8 its argument, +16 the last discrepancy of the search, +20 a flag set when the search has seen every part, +24 the current bit index (1 to 64), +28 the discrepancy found in this pass, and from +32 one byte per ROM bit (bit i at +31+i).
+The search state, as the routines use it: +0 the access routine, +8 its argument, +16 the last discrepancy of the search, +20 a flag set when the search has seen every part, +24 the current bit index (1 to 64), +28 the discrepancy found, and from +32 one byte per ROM bit (bit i at +31+i).
 
 - `nic_setup` (`6.5.30/unix.IP27` `0xc000000000069100`, 40 bytes)
   fills a search state (a0) with the access routine (a1, stored at +0x0) and argument (a2, at +0x8),
@@ -156,12 +156,11 @@ The text the kernel builds is the same `name:value;` form the PROM leaves in KLC
   hex, `;Capability:` and page B bytes 11 to 14 in hex, and `;Variety:` and page B byte 15 in hex. In
   all three cases it then appends `;Laser:`, the six serial bytes in hex (the part's 48-bit 1-Wire
   number, most significant first) and `;`, and returns 0. Result 1 (the search is over) returns 1
-  and appends nothing. Results 2 to 6 and anything above write one of these texts at the end of the
-  buffer and return the result: 2 "NIC:Failure reading interface;Laser:unreadable;", 3 "NIC:CRC
-  failure reading interface;Laser:unreadable;", 4 "NIC:Not present on interface;Laser:unreadable;", 5
-  "NIC:Mfg part with redirection loop;Laser:unreadable", 6 "NIC:Called with invalid
-  parameter;Laser:unreadable", 7 and above "NIC:Can't access part;Laser:unreadable;". The texts for 5
-  and 6 have no closing `;`. Established.
+  and appends nothing. Results 2 to 6 and anything above write a fixed error text at the end of the
+  buffer and return the result. Each text has the form `NIC:<reason>;Laser:unreadable`, where the
+  reason names a read failure (2), a CRC failure (3), no part on the bus (4), a redirection loop in a
+  manufacturing part (5), an invalid parameter (6) or an inaccessible part (7 and above). Texts 2,
+  3, 4 and 7 end with `;`; texts 5 and 6 do not. Established.
 - `chars2print` (`6.5.30/usr/cpu/sysgen/IP27boot/nic.o` `0xc98`, 268 bytes)
   appends a2 bytes from a1 as text: `:` and `;` become `?` and `0xFF` becomes a space, written back
   into the source buffer; bytes 33 to 127 are copied, spaces are dropped, and control bytes and bytes

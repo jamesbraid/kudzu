@@ -459,7 +459,7 @@ Calling convention for vnode ops: first arg is the behavior descriptor (`vp+0x60
 `binval(dev)`, `vn_rele` spec vnodes, `spec_mountedflag(vp,0)`, free the buftarg state; write dirty metadata with `bwrite`/`bdwrite` and flush
 (`xfs_syncsub`).
 
-### 6.6 Unreached / unsettled in this pass
+### 6.6 Unreached / unsettled
 
 - Exact field name/offsets of `struct vfs` beyond those used: `+0x10` (vfs flag word? it's `vfs_next` list links at +0/+8, +0x10 = covered vnode),
   `+0x1c` flags, `+0x20` dev, `+0x24` count(16-bit), `+0x28` sv, `+0x30`/`+0x34` fstype, `+0x68` bhv head, `+0x88/+0x90` trailer values. Sizes `0xb8` confirmed.

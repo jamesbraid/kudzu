@@ -23,7 +23,7 @@ IRIX 6.5.30 IP27 kernel, read in full:
 - `set_tlbpid` (`0xc000000000019d68`) re-stamps the ASID into indices 6 down to 2 with `tlbr`, an EntryHi rewrite and `tlbwi`.
 - `flush_tlb` (`0xc000000000019d20`) writes an invalid entry at every index from its argument up to 63.
 
-Changes from the verification pass: the count of wired entries on an unmapped build and the clock-pacing default were regraded to unknown (see below), and the invalid-entry address was corrected.
+
 
 How the IP27 kernel uses the wired entries 2 to 6 for page-table pages, saves and replays them in `resume`, and sweeps the random area with `tlbwi`, is in [IP27 user faults and the second-context TLB slots](../../software/kernel/ip27-user-fault-and-tlb-second-context.md).
 

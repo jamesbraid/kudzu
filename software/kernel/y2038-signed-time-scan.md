@@ -1,32 +1,5 @@
 # Year-2038 signed 32-bit time scan across the shipped IRIX 6.5.30 binaries
 
-## Corrections (2026-11-10)
-
-An independent re-check against the shipped binaries changed this note. Readers who relied on the old text
-should note:
-
-* **The TSV is userland only.** It holds 1264 userland rows and no kernel rows (checked: every binary column
-  entry is a path, none names a kernel object). The 11 kernel hits are listed only in the ranked table below
-  (rows 11, 12, 21, 22) and in the kernel-offsets section. The intro, counts and provenance wording said
-  otherwise and were fixed.
-* **The scan did not report all three `iaf/scheme` sites.** The scanner reported `0x100089dc` and `0x10009c4c`
-  (high) and `0x100089cc` (low, const-only). The divide at `0x100052f4` is a real signed divide (re-read; the divisor
-  is a register, not an immediate) but was found by hand and has no TSV row, so the TSV is not a
-  complete patch-all checklist for that binary. Wording corrected.
-* **Row 13 named the wrong function.** The two compare sites (`0xfb0a28c`, `0xfb0a2b4`) are inside `_yellowup`
-  (`0xfb0a19c`, 356 bytes), not `_yp_dobind` (`0xfb09ea8`, 500 bytes). The scanner labelled them with the window
-  start. The addresses and instruction words are right. Every TSV row labelled `_yp_dobind` in the libc copies
-  (n32, mips3, mips4, CPUARCH) carries the same window-start mislabel; the TSV itself was not edited here.
-* **Stripped-binary caveat applies to function names generally.** The "function" column is the scanner's nearest
-  preceding dynamic symbol and can be wrong when the window start is used; treat the address as the identifier.
-* The `passwd` divide at `0x1000639c`/`0x100063a8` is listed in the TSV as low, const-only, in
-  `display_one_entry`. Re-read: it divides a 64-bit stack slot that was filled from the return of a call made
-  with a zero argument at function entry (the `time(NULL)` shape, call target not resolved by name), subtracts a
-  value, and `slt`s the result. It is an ageing-shaped site, so the "divu needed" entry stands, but the TSV
-  grade (low) understates it.
-* Not re-checked: installed-disk hashes and offsets, the reported boot-test verdicts, and the kernel rows (the
-  installed-kernel offsets were not re-read; only the media `nfs_client.o` compare was).
-
 Method: binary RE only of the shipped ELF objects under `refs/irix-media/6.5.30`. No IRIX source
 tree or header was opened. Symbol names come from each binary's own symbol table. Disassembly is
 capstone (mips64, big-endian). Nothing was run; every row here is static.
@@ -86,6 +59,11 @@ Blind spots, worst first:
 - `nsd` is covered separately ([boot-time-nsd-getpwuid.md](boot-time-nsd-getpwuid.md)); its hits are
   in the TSV but not ranked here. There is no `/usr/bin/login` in this media tree, so login ageing is
   represented by `su`, `iaf/scheme` and the PAM modules.
+
+The `passwd` divide at `0x1000639c` and `0x100063a8` (in `display_one_entry`) is listed in the TSV as
+low, const-only. It divides a 64-bit stack slot filled from a call with a zero argument (the `time(NULL)`
+shape) and then `slt`s the result, an ageing-shaped site, so the TSV grade understates it. The "divu needed"
+entry stands.
 
 ## Already fixed, kept as exemplars
 

@@ -2,7 +2,7 @@
 
 Routines of the IRIX 6.5.30 IP35 kernel (`6.5.30/unix.IP35`, a linked 64-bit image with DWARF, 13,104,040 bytes, sha256
 `412a1aae553a348376bc30cacbaf65044de1745d30222f02ec5f88297dcb1dfa`) that run after the kernel panics and writes a core
-to the dump device. The register-level reading of the Hub offsets this pass touches is in chips/bedrock/README.md ("Register
+to the dump device. The register-level reading of the Hub offsets touched here is in chips/bedrock/README.md ("Register
 walk of the crash dump"); this page is the software side. A second linked 6.5.30 IP35 kernel (14,238,624 bytes, sha256
 `8404e226a649c622ebefe452a234566d74cbb81e802d793f22acdcbab518b9a8`) has the same table and routines, with
 `dump_hub_registers` at 0xc0000000002e70dc.

@@ -14,29 +14,6 @@ Objects examined:
 
 Cross-release check against another `refs/irix-media/<version>` was not done.
 
-## Corrections (2026-11-10)
-
-An independent re-check against the shipped binaries changed the following. Readers who relied on the
-earlier text should note:
-
-* **The headline answer was superseded by section 9 and not updated.** Section 0 and section 5 below graded
-  the libc `ns_lookup` signed compare as "fails safe" (a harmless miss) and named the kernel
-  `nfs_getattr_cache` compare as the best first patch. Section 9 shows that a permanent client-cache miss is
-  itself the boot regression (about 12 minutes at a 2038 clock, fixed by the one-word libc change). The libc
-  compare is the primary userland fix; the kernel compare remains a real, separate signed-time bug. Sections 0,
-  3 and 5 are annotated in place.
-* **`nsd` log-site addresses in section 9 were swapped and mislabelled.** They are call sites, not string
-  addresses. Corrected there: the call at `0x1000539c` logs "bget: not found", the call at `0x10005354` logs
-  "bget: not found 2", and `0x100053b8` logs "bget: empty". The strings themselves are at `0x1001c158`,
-  `0x1001c170` and `0x1001c148`.
-* **`nsd_file_timeout` (section 2) does have callers.** Two direct calls (at `0x1000b5c0` and `0x1000efe0`),
-  both passing a zero "now", which skips the one time compare. The conclusion (not exercised, not the cause)
-  stands; "dead/unreachable" was wrong.
-* **libc symbol source.** `lib32/libc.so.1` is not a symtab-bearing binary; the header wording was
-  corrected. The quoted function addresses and sizes are unchanged and were re-verified.
-* Re-verified unchanged: the `ns_lookup` signed compare word `010b402a` at `0xfa4e2c8` with the `beqz` miss branch
-  at `0xfa4e2d8`. Not re-checked here: the installed-disk build offsets and hashes, and every live result
-  in section 9 (they come from boot runs this check had no logs for; they are not hardware evidence).
 
 ## 0. Answer first
 

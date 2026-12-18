@@ -125,7 +125,7 @@ The jump table is in `xvm_user.o`'s `.rodata` at 0x1e8; the buffer sizes and han
 
 `xvm_collapse` (`xvm_user.o`, 0xe2c, 156 bytes) and `xvm_delete` (0xec8, 268 bytes) test the element with `xvm_snapshot_check` before acting. Established.
 
-Unknown: the names of the administration commands that issue these requests, their option syntax, and the on-disk label format of a snapshot element. The XVM program `6.5.30/sbin/xvm` is now held (it uses `syssgi`, `ioctl`, `fcntl` and `attr_get`) and was not read past its imports; the published XVM administrator's guide was not consulted in this pass. Settling route: read the `syssgi` and `ioctl` calls of `6.5.30/sbin/xvm`, or the guide by document number.
+Unknown: the names of the administration commands that issue these requests, their option syntax, and the on-disk label format of a snapshot element. The XVM program `6.5.30/sbin/xvm` is now held (it uses `syssgi`, `ioctl`, `fcntl` and `attr_get`) and was not read past its imports; the published XVM administrator's guide was not consulted. Settling route: read the `syssgi` and `ioctl` calls of `6.5.30/sbin/xvm`, or the guide by document number.
 
 ### What the primitive offers for an image store
 

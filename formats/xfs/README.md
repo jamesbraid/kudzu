@@ -24,7 +24,7 @@ The inode rows in 2.1 were re-read against `usr/sbin/xfs_db` (sha256 `d02f7cbc90
 
 Public Linux XFS was used only to orient which structures to look for. Nothing here is graded from Linux.
 
-Boards. Kernel statements are from the IP27boot archive. The IP35boot archive was compared for `xfs_mount_validate_sb` and the timestamp code in the earlier notes and matched; the other kernel statements here were not repeated on IP35boot, IP30boot or IP32boot. `xfs_db64`, `xfs_repair64` and `xfs_check64` were not read; `xfs_check` is a shell wrapper.
+Boards. Kernel statements are from the IP27boot archive. The IP35boot archive was compared for `xfs_mount_validate_sb` and the timestamp code and matched; the other kernel statements here were not repeated on IP35boot, IP30boot or IP32boot. `xfs_db64`, `xfs_repair64` and `xfs_check64` were not read; `xfs_check` is a shell wrapper.
 
 ---
 
@@ -32,7 +32,7 @@ Boards. Kernel statements are from the IP27boot archive. The IP35boot archive wa
 
 ### 1.1 Location and size
 
-- Sector 0 of the data device holds the primary superblock. The kernel reads exactly one 512-byte block there (`xfs_readsb`), validates it, and copies exactly 0xd0 bytes into the in-core copy. Established (earlier note, re-checked).
+- Sector 0 of the data device holds the primary superblock. The kernel reads exactly one 512-byte block there (`xfs_readsb`), validates it, and copies exactly 0xd0 bytes into the in-core copy. Established.
 - `xfs_db` knows fields up to and including `features2` at 0xc8 (4 bytes), so the structure it describes ends at 0xcc. Bytes 0xcc to 0xcf are copied by the kernel but have no name in `xfs_db`. Contents unknown (assume zero). Test that settles it: read bytes 0xcc to 0xcf of sector 0 of a filesystem made by the shipped `mkfs_xfs` (not held in `root/`; obtain it from the XFS package of the installation media), or read that tool's superblock initialiser for any store at or beyond offset 0xcc and whether the sector buffer is zeroed first. The kernel routines in `xfs_mount.o` only copy these bytes, so they do not settle it.
 - Every allocation group begins with a copy of the superblock. `xfs_db`'s `version` command writes the changed word "into all AGs" (string: "failed to set versionnum in AG %d"). Established. Per-AG copies of the counters (icount, ifree, fdblocks, frextents) are not kept in step; the kernel only uses the AG 0 copy for counts and recounts from the AGF/AGI at mount (not traced here). Inferred.
 - Magic: 0x58465342 (`XFSB`). Established (validate_sb loads and compares).
@@ -159,7 +159,7 @@ Bits 0x04 and everything above 0x1f are rejected by the kernel (mask 0x1b), so 0
 
 ### 2.1 Core (0x60 bytes) and fork area
 
-Offsets and widths from the `xfs_db` inode table; presence by version is from the table's per-field conditions (decoded below). The core is `bcopy`-ed as 0x60 bytes between disk and memory (earlier notes).
+Offsets and widths from the `xfs_db` inode table; presence by version is from the table's per-field conditions (decoded below). The core is `bcopy`-ed as 0x60 bytes between disk and memory.
 
 | Off | Size | Field | v1 | v2 | Grade / note |
 |---:|---:|---|---|---|---|
@@ -424,7 +424,7 @@ Brief, for placement only (not graded to the same depth): AG header magics `XAGF
 
 ## 7. What `mkfs_xfs` tells us (options only)
 
-Option grammar from the usage text: `-b log=n|size=num`; `-d agcount,agsize,file,name,size,sunit,swidth,su,sw,unwritten=0|1`; `-i log,perblock,size,maxpct,attr=0|1|2,parent=0|1`; `-l agnum,internal,size,version=n,sunit,su,lazy-count=0|1`; `-n log|size,version=n`; `-p prototype`; `-r extsize,size`. Established. Reading these with the bit tables: `-i attr=` chooses no attribute support / v1 attributes (ATTR bit) / v2 attributes (ATTR2 in `features2`, hence MOREBITS); `parent=1` selects the PARENT feature; `-l lazy-count` selects LAZYSBCOUNT; `-l version` and the "using v2 logs" message relate to LOGV2; `-n version` selects directory v1 or v2 (and the case-insensitive variant); `-d unwritten=1` selects EXTFLG. These pairings are inferred from names and messages; the code that builds `versionnum` in `mkfs_xfs` was not traced, so the **default** `versionnum` that IRIX 6.5.30's `mkfs_xfs` writes is unknown from this pass.
+Option grammar from the usage text: `-b log=n|size=num`; `-d agcount,agsize,file,name,size,sunit,swidth,su,sw,unwritten=0|1`; `-i log,perblock,size,maxpct,attr=0|1|2,parent=0|1`; `-l agnum,internal,size,version=n,sunit,su,lazy-count=0|1`; `-n log|size,version=n`; `-p prototype`; `-r extsize,size`. Established. Reading these with the bit tables: `-i attr=` chooses no attribute support / v1 attributes (ATTR bit) / v2 attributes (ATTR2 in `features2`, hence MOREBITS); `parent=1` selects the PARENT feature; `-l lazy-count` selects LAZYSBCOUNT; `-l version` and the "using v2 logs" message relate to LOGV2; `-n version` selects directory v1 or v2 (and the case-insensitive variant); `-d unwritten=1` selects EXTFLG. These pairings are inferred from names and messages; the code that builds `versionnum` in `mkfs_xfs` was not traced, so the **default** `versionnum` that IRIX 6.5.30's `mkfs_xfs` writes is unknown.
 
 The `mkfs_xfs` summary lines print the chosen attr/parent/naming/log/realtime settings (`attr=%u, parent=%d`, `naming =version %d ... mixed-case=%c`, `log =... version=%d`, `lazy-count=%d`, `realtime =... extsz=%d`).
 
