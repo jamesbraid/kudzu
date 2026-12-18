@@ -19,7 +19,7 @@ Done is a role written, graded and cited; Partial is located but not yet explain
 | ucode | 0 | 0 | 0 | 0 | 0.0 | - |
 | spec-registers | 0 | 0 | 0 | 0 | 0.0 | - |
 
-Checklist key `5cffbe65c069` (7737 files in scope); cross-workspace check: chips e7cb098ed6e6, crime e2a8655271bf.
+Checklist key `5cffbe65c069` (7737 files in scope); cross-workspace check: chips 28e1aa25a66a, crime 30abd3e93db1.
 <!-- re-status:end -->
 
 Worked out from the shipped kernels (`unix.IP27`, `unix.IP30`, `unix.IP35` and the boot objects), the public
