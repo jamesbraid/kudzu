@@ -83,7 +83,7 @@ All of the following are established from the routine (`idev.o` `0x49c` to `0x78
 These are readings of the code, not observations of a run.
 
 - **Enable requests are not needed** (corrected; see [the stock Wacom module](#the-stock-wacom-module-and-the-attach-sequence)). Xsgi builds no enable-valuators or enable-buttons request, but the tablet module fills both bitmaps itself when the stream is opened. Established.
-- **Xsgi sets the mode byte from `simpleAttachCursor`, which has two callers** (corrected). The earlier reading of this page found only the role-change caller in `xdevDeviceControl` and concluded the attach never runs for a config-only `pushpointer "on"`. That was wrong: the generic device-on handler (`0x1022ea00`, called from `simpleDeviceProc` at `0x100a55c0`) also calls the hook, see the next section.
+- **Xsgi sets the mode byte from `simpleAttachCursor`, which has two callers.** The role-change caller is in `xdevDeviceControl`; the generic device-on handler (`0x1022ea00`, called from `simpleDeviceProc` at `0x100a55c0`) also calls the hook, see the next section.
 - **The tracked values are readable without events.** `idevGetValState` (`0xf04`, the get-valuators request `0x40246906`) copies up to 8 values from the module's tracked array (`0xf30` to `0xf54`). A client that queries device state when the core pointer moves would see the tablet position change in step with the PS/2 mouse while no motion events are queued. That is consistent with the report; whether the client does this is not known.
 
 ## The stock Wacom module and the attach sequence

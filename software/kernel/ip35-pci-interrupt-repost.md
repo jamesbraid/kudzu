@@ -6,10 +6,8 @@ touches. The question is what happens when the processor clears the node's pendi
 bridge sends one interrupt packet per rising edge, nothing raises it again. Every routine below was read
 in full unless a line says otherwise; grades are as in [klconfig.md](../../formats/klconfig/README.md). Method: the retools Capstone
 decoder (`tools/hostfacts.py`) over the linked image. Every address is in the `root/6.5.30/unix.IP35` held in this
-repository (13,104,040 bytes). An earlier version of this page quoted addresses
-from the 6.5.30 miniroot kernel of the installation boot set, a different link of the same release whose routines hold
-identical code at addresses 0x7b30 lower (0x7b34 lower for `pic_attach2` and `xbridge_attach`); they were re-derived
-here from the held image, routine by routine.
+repository (13,104,040 bytes). The 6.5.30 miniroot kernel of the installation boot set is a different link of the same release, and its routines hold
+identical code at addresses 0x7b30 lower (0x7b34 lower for `pic_attach2` and `xbridge_attach`). The addresses here come from the held image, routine by routine.
 
 The 6.5.30 IP27 kernel has the same routines at other addresses with bridge kind 0 (software re-post through the hub pending-modify register); see [ip27-interrupt-dispatch-and-preemption.md](ip27-interrupt-dispatch-and-preemption.md).
 

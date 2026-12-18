@@ -65,7 +65,7 @@ Routines of the PCI bridge driver (`pcibr`) and the crosstalk bridge attach code
   `pcibr_device_info_new(soft, slot, function or 0xff, vendor, device)` and `pciio_device_info_register`; the handle
   from function 0 is saved at `bs_slot[slot]` +8. Then each base address register is sized by writing all ones and
   reading back, a 64-bit one taking two registers and having its upper half zeroed, and a window is allocated with
-  `pcibr_bus_addr_alloc` (space 2 for I/O, 4 for a memory BAR whose type bits read 2, 5 for any other memory BAR, 64-bit or not; checked against the disassembly, which corrects an earlier reading from the decompiled body) and recorded in the record's
+  `pcibr_bus_addr_alloc` (space 2 for I/O, 4 for a memory BAR whose type bits read 2, 5 for any other memory BAR, 64-bit or not; checked against the disassembly, not the decompiled body) and recorded in the record's
   56-byte window entries at +72. SGI vendor, device 3, stops after its first window. The routine was read through its
   decompiled body and the fact sheet's callee list; the arithmetic of the latency choice and the window sizing was not
   re-derived from instructions one by one. Inferred.

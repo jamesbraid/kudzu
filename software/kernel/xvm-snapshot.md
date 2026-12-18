@@ -161,7 +161,7 @@ So after an unclean shutdown a region is reported copied exactly when all of its
 - `xvm_snapshot_close` and `xvm_umount_repository` bodies beyond their call lists; `xvm_rep_pageio` and `xvm_drain_reads` bodies (`xvm_rep_io` was read in full; its callers too); `xvm_copy_rep2rep` (0x3114) and `xvm_sn_lock_regions` bodies beyond calls; `xfs_fsync` for its log-force condition only, not every branch.
 - `xvmbuild_snapshot` (`xvm_build.o`) call list only, not its logic.
 - The licensing check, the disk driver below XVM (cache flush behaviour), `mkfs_xfs` internals (only its published manual and option strings), the user-space `xvm` commands, and any published XVM administrator's guide, which is where the repository filesystem's required options would be confirmed. The meaning of the unnamed element flag bits `xvmopen` tests (`ve+0x2c` bit 0, `ve+0x2e` bit 8, bit 2 of byte +0x27 of the parent's info).
-- The byte at request +0x7a in `xvm_cow` (values 2 and 3) is the same 2/3 flavour selector that `snapparams2ve` turns into element flag 0x200 or 0x1000 (non-clustered or clustered volume, which `xvm_io` uses to pick its operations table), so the reading of it as "make or collapse" is withdrawn; what selects create versus remove was not settled.
+- The byte at request +0x7a in `xvm_cow` (values 2 and 3) is the same 2/3 flavour selector that `snapparams2ve` turns into element flag 0x200 or 0x1000 (non-clustered or clustered volume, which `xvm_io` uses to pick its operations table), . It is not read as "make or collapse"; what selects create versus remove was not settled.
 
 ## Corrections made in place
 
