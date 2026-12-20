@@ -401,7 +401,7 @@
 {"doc":"software/kernel/ip35/readings/6.5.22-xswitch.o.md#readings-6522usrcpusysgenip35bootxswitcho","grade":"named-only","row":3918,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/xswitch.o`","state":"To do"}
 {"doc":"software/kernel/ip35/readings/6.5.22-xtalk.o.md#readings-6522usrcpusysgenip35bootxtalko","grade":"named-only","row":3919,"section":"Readings: `6.5.22/usr/cpu/sysgen/IP35boot/xtalk.o`","state":"To do"}
 {"doc":"references/irix-files.md#2-irix-6522","grade":"named-only","row":3956,"section":"2. IRIX 6.5.22","state":"To do"}
-{"doc":"questions/README.md#triage-2026-11-21","grade":"named-only","row":3962,"section":"Triage (2026-11-21)","state":"To do"}
+{"doc":"questions/README.md#triage","grade":"named-only","row":3962,"section":"Triage","state":"To do"}
 {"doc":"references/irix-files.md#2-irix-6522","grade":"named-only","row":3979,"section":"2. IRIX 6.5.22","state":"To do"}
 {"doc":"references/irix-files.md#2-irix-6522","grade":"named-only","row":3982,"section":"2. IRIX 6.5.22","state":"To do"}
 {"doc":"references/irix-files.md#2-irix-6522","grade":"named-only","row":3993,"section":"2. IRIX 6.5.22","state":"To do"}
