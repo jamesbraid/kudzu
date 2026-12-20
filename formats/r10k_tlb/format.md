@@ -10,7 +10,7 @@ Software table, not a register map: the wired-entry layout and the page and ASID
 Unit `r10k_tlb`, macro prefix `R10K_TLB`.
 Default source: IRIX kernel translation-handling reading, one release outside the shipped-binary inventory; the R10000 geometry is checked against the published manual.
 
-Every item has a grade: established, inferred or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
+Every item has a grade: established, observed, software expectation, inferred, approximation or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
 
 ## Constants
 
