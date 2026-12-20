@@ -1,7 +1,7 @@
 # Old findings of lint-ratings. PATH<TAB>RULE<TAB>COUNT<TAB>REASON; fix the page and lower the count.
 formats/nic_record/README.md	table-cell	19	existing when the check was added
 formats/xlv/README.md	table-cell	7	existing when the check was added
-formats/xvm/README.md	table-cell	13	existing when the check was added
+formats/xvm/README.md	table-cell	4	existing when the check was added
 software/kernel/hollywood-dsp-driver.md	partial-list	1	existing when the check was added
 software/kernel/ip35-headless-input.md	partial-list	1	existing when the check was added
 software/kernel/linux-fs-compat-surface-sizing.md	table-cell	23	existing when the check was added

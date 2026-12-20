@@ -111,8 +111,8 @@ Each entry describes one **piece** of one object: object `dve_uuid`, child `dve_
 | 2 | 2 | `dve_pieces` | number of pieces of this object | +0x2958..0x295c | established |
 | 4 | 4 | `dve_tid` | transaction id | +0x28e4 | established (role inferred: the operation that last wrote the record) |
 | 8 | 16 | `dve_uuid` | this object's UUID | +0x2930..0x2938 | established |
-| 24 | 16 | `dve_childuuid` | UUID of the child at `dve_pos`. For a slice the child is the physvol, so this is expected to equal `pl_uuid` of the disk that holds it | +0x2940..0x2954; the slice-to-physvol link is in `params2ve`, `xvm_user.o` +0x2e30..0x2e5c | offsets established; slice case inferred |
-| 40 | 8 | `dve_length` | length of the object. The tool states lengths in 512-byte blocks | +0x2960..0x2964 | offset established; unit inferred |
+| 24 | 16 | `dve_childuuid` | UUID of the child at `dve_pos`. For a slice the child is the physvol, so this is expected to equal `pl_uuid` of the disk that holds it | +0x2940..0x2954; the slice-to-physvol link is in `params2ve`, `xvm_user.o` +0x2e30..0x2e5c | established (offsets); inferred (slice case) |
+| 40 | 8 | `dve_length` | length of the object. The tool states lengths in 512-byte blocks | +0x2960..0x2964 | established (offset); inferred (unit) |
 | 48 | 2 | `dve_pos` | this record's child position, counted from 0 | +0x28dc | established |
 | 50 | 2 | `dve_cowfirst` | copy-on-write first region (COW objects only) | +0x2a5c, +0x2b74 | established offset; role inferred |
 | 52 | 2 | `dve_cownext` | copy-on-write next region | +0x2a64 | as above |
@@ -125,21 +125,21 @@ Union at offset 56, by type. The IRIX routine writes the bytes of each case at t
 
 | Type | Off in union | Size | Field | Meaning | Grade |
 |---|---:|---:|---|---|---|
-| slice | 0 | 8 | `vsl_startblk` | start of the slice in the user area, in 512-byte blocks relative to `pl_dbn` (the tool's `-start` defaults to 0 and `-all` means the whole data area) | offset established; base and unit inferred |
+| slice | 0 | 8 | `vsl_startblk` | start of the slice in the user area, in 512-byte blocks relative to `pl_dbn` (the tool's `-start` defaults to 0 and `-all` means the whole data area) | established (offset); inferred (base and unit) |
 | slice | 8 | 2 | `vsl_seq` | slice sequence number | established offset; role inferred |
-| slice | 10 | 1 | `vsl_flags` | bits 0..2 are set from three request flags at slice creation (`params2ve`, `xvm_user.o` +0x2de4..0x2ea0). The tool maps root, swap and usr slices to volume-header partitions, so the three bits are presumably those types; the bit-to-type assignment was not recovered | bits established; names unknown |
-| slice | 11 | 1 | `vsl_partition` | the volume-header partition number the slice is mapped to (see [Slices and partitions](#slices-and-partitions)) | offset established; meaning inferred |
-| stripe | 0 | 4 | `vs_susize` | stripe unit in blocks (the tool's default is 128) | offset established; unit inferred |
+| slice | 10 | 1 | `vsl_flags` | bits 0..2 are set from three request flags at slice creation (`params2ve`, `xvm_user.o` +0x2de4..0x2ea0). The tool maps root, swap and usr slices to volume-header partitions, so the three bits are presumably those types; the bit-to-type assignment was not recovered | established (bits); unknown (names) |
+| slice | 11 | 1 | `vsl_partition` | the volume-header partition number the slice is mapped to (see [Slices and partitions](#slices-and-partitions)) | established (offset); inferred (meaning) |
+| stripe | 0 | 4 | `vs_susize` | stripe unit in blocks (the tool's default is 128) | established (offset); inferred (unit) |
 | concat | - | - | none (16 pad bytes) | | established |
 | mirror | 0 | 8 | `vm_oldlength` | length before the last resize | established offset; role inferred |
 | mirror | 8 | 2 | `vm_logfreq` | | established offset |
 | mirror | 10 | 1 | `vm_policy` | 0 round-robin, 1 sequential | established |
-| mirror | 11 | 1 | `vm_config` | bit 0 is stored only on the primary piece's record: the routine clears it on any other position | bit 0 inferred |
+| mirror | 11 | 1 | `vm_config` | bit 0 is stored only on the primary piece's record: the routine clears it on any other position | inferred (bit 0) |
 | raid | 0 | 4 | `vr_susize` | stripe unit | Established that IRIX writes nothing for type 4: entry 4 of the jump table in `xvm_mem2dsk_ve` (`.rodata` +0x158 of `xvm_label.o`, 6.5.30 IP35boot `xvm.a`, sha256 `0b940b1e...f037456`) targets 0x29a0, the same exit the free, concat and snapshot entries use. Name, offset and width come only from the Linux module's structure (a hint, not evidence for IRIX); the role is inferred from the name |
 | raid | 4 | 1 | `vr_layout` | layout of the raid set | Same as `vr_susize`: nothing is written by IRIX (established), offset and width from the Linux structure only (hint), role inferred |
-| copy-on-write | 0 | 16 | `vcw_ruuid` | UUID of the repository object | offsets established; role inferred |
+| copy-on-write | 0 | 16 | `vcw_ruuid` | UUID of the repository object | established (offsets); inferred (role) |
 | subvolume | 0 | 1 | `vsv_svtype` | 0 all, 1 log, 2 data, 3 realtime, 4 swap, 16 user | established (Linux enum; IRIX stores the byte unchanged, +0x2998) |
-| volume | 0 | 1 | `vv_repfull` | replication-full flag | offset established; role inferred |
+| volume | 0 | 1 | `vv_repfull` | replication-full flag | established (offset); inferred (role) |
 
 Unused union bytes are padding (the swap tables treat them as opaque). The remaining bytes of a free or unused entry are not defined; zero is what the allocator writes.
 
