@@ -3,7 +3,7 @@
 
 Questions the binaries have not yet answered. Each entry names the routes already tried and the next route. When a question is answered, move the answer into the owning document and delete the entry; when every route is exhausted, label the fact "unknown: no shipped software or published source depends on it" there and delete the entry.
 
-## Triage (2026-11-21)
+## Triage
 
 113 entries after two were answered the same day (the MIPS III and IV library choice and the `PT_INTERP` link names, both from the installation manifests): 71 software now, 33 missing release or binary, 9 hardware only. The count is the six entries in this section plus the 107 classed table rows below.
 

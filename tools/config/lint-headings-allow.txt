@@ -1,6 +1,6 @@
 # Old findings of lint-headings. PATH<TAB>RULE<TAB>COUNT<TAB>REASON; fix the page and lower the count.
 formats/r10k_tlb/README.md	heading-check-record	1	existing when the check was added
-questions/README.md	heading-dated	2	existing when the check was added
+questions/README.md	heading-dated	1	existing when the check was added
 software/kernel/2106-core-time.md	label-line	1	existing when the check was added
 software/kernel/boot-time-nsd-getpwuid.md	heading-dated	1	existing when the check was added
 software/kernel/checkpoint-restart.md	heading-check-record	1	existing when the check was added
