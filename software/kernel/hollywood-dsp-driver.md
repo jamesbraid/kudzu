@@ -4,7 +4,7 @@ Not the Sonic Solutions HDSP PCI audio card, which is a different product.
 
 Scope: the IRIX audio character device that the Indigo's HPC-attached DSP audio hardware used (`hdsp`), the control interface it shares with the
 in-kernel audio framework (`kdsp`) that replaced it, and the audio library's view of both. The hardware side (registers, SRAM, DMA, interrupts)
-is in chips (`platforms/ip20/audio.md`, `audio-rings.md`, `audio-microcode.md`, `audio-dsp56001.md` and `devices/hal1`, `devices/hpc1`). Labels as in [AGENTS.md](../../AGENTS.md): **established**, **inferred**, **unknown**.
+is in chips (`platforms/ip20/audio.md`, `audio-rings.md`, `audio-microcode.md`, `audio-dsp56001.md` and `devices/hal1`, `devices/hpc1`). Labels as in [AGENTS.md](../../AGENTS.md): **established**, **observed**, **software expectation**, **inferred**, **approximation** or **unknown**.
 
 ## What is and is not held
 
