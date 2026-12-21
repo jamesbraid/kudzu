@@ -2,7 +2,7 @@
 
 This page answers two questions about the IRIX 6.5.30 kernels, IP35 first (Origin 300/350, Onyx 300/350) with the IP27 (Origin 200/2000, Onyx2) differences noted: whether the kernel moves pages between nodes by itself, and whether it has a facility for talking to, or sharing memory with, another partition. Evidence is the linked kernels `6.5.30/unix.IP35` and `6.5.30/unix.IP27`, the kernel objects under `6.5.30/usr/cpu/sysgen/IP35boot/` and `IP27boot/`, the interrupt table already read in [interrupts.md](interrupts.md), and the selector pages [syssgi.md](syssgi.md) and [syscall-selector-crosscheck.md](syscall-selector-crosscheck.md). The 6.5.22 configuration tree (`root/6.5.22/var/sysgen.IP35` and `sysgen.IP27`) is used for the tunable comments and the module list; the 6.5.30 `mtune/numa` file is byte for byte the 6.5.22 one. The user-level programs, the C library and the manual pages come from the 6.5.30 `eoe` and `dev` products on the installation media; of these only `dplace`, `libdplace.so` and the C library are in `root/6.5.30` (since 2026-11-11), and the readings below were made from the media before that.
 
-Grades follow [AGENTS.md](../../AGENTS.md): established is read in full in a binary at the address given, inferred states its reasoning, and anything unlabelled or listed under [Unknowns](#unknowns) is unknown. No kernel or library code was run.
+Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown. No kernel or library code was run.
 
 ## Answers
 

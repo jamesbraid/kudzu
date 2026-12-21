@@ -4,7 +4,7 @@ What the 6.5.30 XVM snapshot code does when a snapshot or its base volume is wri
 
 Members read: `xvm_snapshot.o`, `xvm_irix_snapshot.o`, `xvm_io.o`, `xvm_user.o`, `xvm.o` (`xvmopen`, `xvmstrategy`), `xvm_build.o` (call list of `xvmbuild_snapshot` only), `xvm_ve.o` (`xvm_access`, `xvm_access_check`, call lists), and from `xfs.a` the members `xfs_vnodeops.o`, `xfs_bmap.o`, `xfs_rw.o`, `xfs_fsops.o`, `xfs_vfsops.o`, `xfs_mount.o`, `xfs_utils.o`, `xfs_log.o` and `xfs_log_recover.o`. Offsets are object-relative to the member's `.text`; field offsets are into the in-memory volume element (`ve`) and its copy-on-write private area (`cow`). Nothing was run: every statement is from static disassembly. Public numbers for the XFS fcntl commands used (0x2a, 0x2b, 0x38) and the published `mkfs_xfs`, `xfsdump` and `xfs_freeze` manual pages are hints and corroboration, marked where used.
 
-Grades follow [AGENTS.md](../../AGENTS.md): **established** = the routine was read from first instruction to last and the statement is visible in it; **inferred** = a reasoned reading with a named missing link; **unknown** = not settled.
+Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown.
 
 ## Verdict
 

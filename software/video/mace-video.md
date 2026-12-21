@@ -8,7 +8,7 @@ The reading this page draws on was marked proposed and pending independent evide
 
 A later verification pass compared the page with the IRIX 6.5.30 IP32 video driver object (`usr/cpu/sysgen/IP32boot/mvp.o`), the kernel object (`kernel.o`) and the MACE 2.0 and GBE 1.1 specifications. Where the reading confirmed or corrected a fact, the text says so and gives the address or the PDF page.
 
-Grades follow [gbe.md](gbe.md). **Established** means the routine or table was read in full in a shipped binary, with an address. **Inferred** means a reasoned reading, with the reasoning given. **Unknown** means no shipped software or published source settles it. Facts that come only from the MACE 2.0 specification are graded inferred, as in [crime.md](crime.md), because a published document is a hint and not evidence.
+Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown. Facts that come only from the MACE 2.0 specification are graded inferred, as in [crime.md](crime.md), because a published document is a hint and not evidence.
 
 ## Sources
 

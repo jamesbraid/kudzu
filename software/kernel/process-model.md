@@ -2,7 +2,7 @@
 
 How the IRIX 6.5.30 kernel creates processes, groups them, stores a process's root directory and decides whether a caller may do a privileged thing. The evidence is the linked IP35 kernel (`6.5.30/unix.IP35`, the Origin 300/350 and Tezro kernel); where the IP27 kernel (the Origin 200/2000 build of the same release) differs, the difference is stated. 6.5.22 has no linked kernel in the inventory for this page and nothing here is claimed for it. Reference pages are named as hints (`sproc(2)`, `prctl(2)`, `blockproc(2)`, `chroot(2)`, `capability(4)`): none of the facts below rests on them, and no document number was looked up.
 
-Grades follow [AGENTS.md](../../AGENTS.md): **established** is read in the binary at the address given, **inferred** says what it rests on, **unknown** says what would settle it. Kernel names are those of the shipped symbol table or debug records. The system call handlers are described one by one in [syscalls.md](syscalls.md); this page ties them together and does not repeat their bodies.
+Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown. Kernel names are those of the shipped symbol table or debug records. The system call handlers are described one by one in [syscalls.md](syscalls.md); this page ties them together and does not repeat their bodies.
 
 ## Records this page uses
 

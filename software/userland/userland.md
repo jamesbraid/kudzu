@@ -7,7 +7,7 @@ One entry per shipped program: the installed path, the package it installs from,
 - The files are the installed 6.5.30 copies under `root/6.5.30/`. Each one was checked byte for byte against the copy on the 6.5.30 installation discs named in [references/irix-files.md](../../references/irix-files.md), so the paths below are the install paths.
 - The package is the subsystem and product that the disc's own installation records (the `.idb` manifests) assign to the file. A subsystem such as `eoe.sw.base` is a package inside a product such as `eoe_6530m`.
 - Imports are the undefined dynamic symbols (`readelf --dyn-syms`); the `NEEDED` list is the dynamic section. Strings are read from the file and are quoted only where they name a path, a device, a message or a usage line.
-- Grades. **Established**: read in the file (an import, a string, a usage line, a header field). **Inferred**: a role reached from the name and those facts, with the reasoning given. **Unknown**: a question no shipped file in hand answers.
+- Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown.
 - Not done: the `syssgi` selector numbers and the ioctl request numbers each program sends. Those need the call sites disassembled, and the entries say so where it matters.
 - The shipped files carry build-machine path strings. They are not recorded here.
 - ELF: every program below is a big-endian MIPS executable. None has a `.mdebug` section (checked with `readelf -S`), so no source-level debug records are present.
