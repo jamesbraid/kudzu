@@ -6,7 +6,7 @@ real kernel expects. The PROM side (which decides the console before the kernel 
 `software/firmware/ip30/prom-console-input.md`.
 
 Ratings: **established** (public IRIX 6.5.7 source and the shipped objects agree), **software expectation** (one of them states it, or the
-behaviour depends on code not read), **inferred**, **unknown**. Nothing here is an observation of real hardware.
+behaviour depends on code not read), **inferred**, **unknown**. **Observed** and **approximation** are as in [AGENTS.md](../../AGENTS.md). Nothing here is an observation of real hardware.
 
 ## Evidence
 

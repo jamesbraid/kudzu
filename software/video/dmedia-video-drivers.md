@@ -4,8 +4,7 @@ What the shipped IRIX software for two XIO video options does on the host side: 
 modules, the user-space modules and daemons, the ioctl surface, the configuration files and the
 firmware download path. The hardware facts (widget identity, registers, interrupts, DMA) are in the
 sibling chips repository's scoping datasheet for the DM2 and DIVO; this page keeps the software.
-Grades follow [AGENTS.md](../../AGENTS.md): **established** (read in the object, with address),
-**inferred**, **unknown**.
+Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown.
 
 ## What was read
 

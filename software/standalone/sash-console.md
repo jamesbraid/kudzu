@@ -10,7 +10,7 @@ the machine has 256 MiB of memory (it moves with memory size; the 512 MiB run is
 loader: 193 of the 209 distinct basic-block starts in the run's execution trace (`exec-after-vh-read.collapsed.txt`) land on function
 starts, branch targets or branch fall-throughs at that base and no other base scores above 75. The register dump independently agrees
 (see below). Ratings: **established** (whole routine read), **observed** (in a model run), **software expectation** (public 6.5.7 source),
-**inferred**, **unknown**. The 6.5.22 `sash64` was not available in this workspace; the panic was reported on both releases and only the
+**inferred**, **unknown**. **Approximation** is as in [AGENTS.md](../../AGENTS.md). The 6.5.22 `sash64` was not available in this workspace; the panic was reported on both releases and only the
 6.5.30 file is read here.
 
 Run evidence: octane2 model run set of 2026-11-16 (console logs, gdb registers at the fault, exec trace); stock IP30 PROM 6.5.30.

@@ -1,6 +1,6 @@
 # IP27: how a slave processor is launched (launch block, wake-up, kernel against PROM)
 
-How a second, third or fourth processor on an IP27 node (Origin 200/2000, Onyx2) is started: the per-processor launch block (`launch_t`, magic `0xaddbead2addbead3`), where it lives, what is written to it, the interrupt that wakes the target, who stamps the magic, and whether the kernel uses the PROM's launch vector or writes the block itself. Grades: established (IRIX 6.5.7 source read in full, and the 6.5.22 and 6.5.30 `unix.IP27` binaries where an address is given), software expectation (source only, no shipped PROM image decoded), inferred, unknown.
+How a second, third or fourth processor on an IP27 node (Origin 200/2000, Onyx2) is started: the per-processor launch block (`launch_t`, magic `0xaddbead2addbead3`), where it lives, what is written to it, the interrupt that wakes the target, who stamps the magic, and whether the kernel uses the PROM's launch vector or writes the block itself. Grades: established (IRIX 6.5.7 source read in full, and the 6.5.22 and 6.5.30 `unix.IP27` binaries where an address is given), software expectation (source only, no shipped PROM image decoded), inferred, unknown. **Observed** and **approximation** are as in [AGENTS.md](../../AGENTS.md).
 
 ## Short answers
 

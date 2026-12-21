@@ -1,11 +1,11 @@
 # IP35 kernel: the graphics board EEPROM label path (6.5.30)
 
-Question. When the Odyssey driver runs on a chimera-type IP35 host, how does the kernel read the graphics board's EEPROM and build the `_nic` label? Grades: E established, I inferred, U unknown. Source: `unix.IP35` and `IP35boot/odyssey.a(odsy_init.o)` of IRIX 6.5.30; the layout of the area is the public IPMI FRU board info area. Companion notes: chips `docs/questions/v12-nic.md`, sysco `docs/l1/ip35-graphics-eeprom-request.md`.
+Question. When the Odyssey driver runs on a chimera-type IP35 host, how does the kernel read the graphics board's EEPROM and build the `_nic` label? Grades: E established, I inferred, U unknown. **Observed** and **software expectation** are as in [AGENTS.md](../../AGENTS.md), and so is **approximation**. Source: `unix.IP35` and `IP35boot/odyssey.a(odsy_init.o)` of IRIX 6.5.30; the layout of the area is the public IPMI FRU board info area. Companion notes: chips `docs/questions/v12-nic.md`, sysco `docs/l1/ip35-graphics-eeprom-request.md`.
 
 
 
 Source: IRIX 6.5.30 `unix.IP35` (symbols present, text addresses `0xc000000000...`) and
-`IP35boot/odyssey.a(odsy_init.o)`. Grades: E established (read in the binary), I inferred, U unknown.
+`IP35boot/odyssey.a(odsy_init.o)`. Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown. Codes on this page: **E** established, **I** inferred, **U** unknown.
 Nothing here is hardware evidence for what a real V12 board holds. Disassembly was
 done with capstone; addresses below are kernel text unless named.
 

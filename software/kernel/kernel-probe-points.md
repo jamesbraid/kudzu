@@ -10,9 +10,7 @@ because nothing was tried on a running kernel.
 
 Evidence is `6.5.30/unix.IP35` (Origin 300/350, Onyx 300/350 class), read with
 `retools/tools/hostfacts.py` and a capstone-based disassembler script
-written for this page. Grades follow [AGENTS.md](../../AGENTS.md): **established**
-is read in the binary; **inferred** says what it rests on; **unknown** says
-what would settle it. Register names are the kernel's own n64 ABI names
+written for this page. Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown. Register names are the kernel's own n64 ABI names
 (`$8`-`$15` are `a4`-`a7`, `t0`-`t3`; `$24`-`$25` are `t8`-`t9`); the kernel
 and every routine below are n64, ISA mips4, confirmed by the ELF header
 (`e_flags` architecture bits, `EI_CLASS` 64-bit). "Absolute-address load" below
