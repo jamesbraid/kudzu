@@ -2,8 +2,8 @@
 
 What the IRIX 6.5 kernel's IOC3 keyboard and mouse driver (`ioc3_pckm.o`) does when a port has no device: the probe, the retry budget, what it
 records, and what it leaves for the console code. The consumer is an emulator that wants a headless Octane (IP30) or Origin (IP27) to behave as the
-real kernel expects. The PROM side (which decides the console before the kernel runs) is in chips `platforms/ip27/prom-console-input.md` and
-`platforms/ip30/prom-console-input.md`.
+real kernel expects. The PROM side (which decides the console before the kernel runs) is in chips `software/firmware/ip27/prom-console-input.md` and
+`software/firmware/ip30/prom-console-input.md`.
 
 Ratings: **established** (public IRIX 6.5.7 source and the shipped objects agree), **software expectation** (one of them states it, or the
 behaviour depends on code not read), **inferred**, **unknown**. Nothing here is an observation of real hardware.
