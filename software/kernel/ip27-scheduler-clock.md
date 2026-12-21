@@ -2,7 +2,7 @@
 
 How IRIX on an Origin 200/2000 (IP27) drives its scheduler tick, how the warning "CPU n hasn't seen a scheduler clock interrupt in N seconds ... Probable lost interrupt!" is built, and whether mainline Linux touches the same CP0 registers. Names a searcher may use: CP0 Count, CP0 Compare, `counter_intr`, `resetcounter`, `early_counter_intr`, `SRB_SCHEDCLK`, `CAUSE_IP8` (0x8000, hardware IP7), `PI_RT_COUNT`, `PI_RT_COMPARE_A`, `hwperf_overflowed_intr`, `counter_intr_warn_cycles`, 47 seconds, 2^32 ticks, `hub-rt`, `idle`, WAIT.
 
-Grades as in [AGENTS.md](../../AGENTS.md): **established** = read in full in the binary or defined by the 6.5.7 source (IRIX names, own words); **observed** = emulator capture (model evidence, not hardware). **Software expectation** and **inferred** are as in [AGENTS.md](../../AGENTS.md), and so are **approximation** and **unknown**. Binary: `6.5.30/unix.IP27` unless stated.
+Grades as in [AGENTS.md](../../AGENTS.md): **established** = read in full in the binary or defined by the 6.5.7 source (IRIX names, own words); **observed** = emulator capture (model evidence, not hardware). **Established** and **inferred** are as in [AGENTS.md](../../AGENTS.md), and so are **inferred** and **unknown**. Binary: `6.5.30/unix.IP27` unless stated.
 
 ## Tick source on IP27 (established)
 

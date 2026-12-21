@@ -24,7 +24,7 @@ Checklist key `da193b4ac32a` (7737 files in scope); cross-workspace check: chips
 
 Worked out from the shipped kernels (`unix.IP27`, `unix.IP30`, `unix.IP35` and the boot objects), the public
 IRIX 6.5.7m source, SGI manuals and the Linux and BSD drivers. Nothing here probes a machine. Every fact notes
-where it came from and whether it's established, observed, software expectation, inferred, approximation or unknown.
+where it came from and whether it's established, inferred or unknown.
 
 ## What's covered
 

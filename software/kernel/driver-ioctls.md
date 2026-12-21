@@ -1,6 +1,6 @@
 # Driver control requests: IP30 kernel dispatch
 
-Request dispatch of control-call entries in the IRIX 6.5.30 IP30 kernel (`6.5.30/unix.IP30`, a linked 64-bit MIPS big-endian ELF). Each entry gives the request values the routine tests, the path each one takes, the callee for every step, and the size of the user buffer it copies. Addresses are virtual addresses in that image. "Request" is the second argument of the entry (`a1`). Grades follow [AGENTS.md](../../AGENTS.md#2-evidence): **established** means the whole routine body for that request was read; **inferred** means part of it was matched by name or call only. **Observed** and **software expectation** are as in [AGENTS.md](../../AGENTS.md), and so are **approximation** and **unknown**.
+Request dispatch of control-call entries in the IRIX 6.5.30 IP30 kernel (`6.5.30/unix.IP30`, a linked 64-bit MIPS big-endian ELF). Each entry gives the request values the routine tests, the path each one takes, the callee for every step, and the size of the user buffer it copies. Addresses are virtual addresses in that image. "Request" is the second argument of the entry (`a1`). Grades follow [AGENTS.md](../../AGENTS.md#2-evidence): **established** means the whole routine body for that request was read; **inferred** means part of it was matched by name or call only. **Established** are as in [AGENTS.md](../../AGENTS.md), and so are **inferred** and **unknown**.
 
 The other builds (IP27, IP35) are not covered yet.
 

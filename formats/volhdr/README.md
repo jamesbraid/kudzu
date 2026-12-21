@@ -9,7 +9,7 @@ Companion: `formats/volhdr/format.toml` states the layout as the repository's ha
 
 Grades: **established** = observed directly in more than one binary and/or a real block 0;
 **inferred** = follows from one binary or from layout arithmetic; **unknown** = not exercised
-by anything examined. **Software expectation** and **approximation** are as in [AGENTS.md](../../AGENTS.md).
+by anything examined. **Established** and **inferred** are as in [AGENTS.md](../../AGENTS.md).
 
 Binaries (all under `refs/irix-media/6.5.30/`): `sbin/dvhtool` (N32, symbols kept),
 `usr/sbin/prtvtoc`, `lib32/libdisk.so` (N32, symbols kept), `stand/fx` (ECOFF, disk formatter),

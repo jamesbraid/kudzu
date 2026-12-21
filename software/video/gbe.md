@@ -2,7 +2,7 @@
 
 The O2 kernel reaches the GBE block through two-wire buses. This page covers the flat-panel bus, the optional second display channel that the kernel probes at the far end of that bus, and the flat-panel timing words the timing routine writes. The register offsets and constants are in the crime repository's reference for the `gbe` unit; what the kernel does with them is listed in [kernel register use](../kernel/hardware-register-use.md#o2-gbe-display-back-end). The board description bytes that steer the timing are in [formats/gbe_board/format.toml](../../formats/gbe_board/format.toml).
 
-Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown. Offsets are relative to the GBE register block. The block's physical base is not given with a source here, so it is unknown on this page.
+Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown. Offsets are relative to the GBE register block. The block's physical base is not given with a source here, so it is unknown on this page.
 
 ## Sources and what was checked
 

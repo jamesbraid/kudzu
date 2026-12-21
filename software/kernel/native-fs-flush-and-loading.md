@@ -89,8 +89,8 @@ Evidence and grades:
 
 | Path | Status | Grade |
 |---|---|---|
-| `ml ld -j` at run time, for development and crash testing | Works on an emulated guest (one module, one run) | Observed (emulator experiment) |
-| `ml unld` after the last unmount | Works; refused while mounted | Observed (emulator experiment) |
+| `ml ld -j` at run time, for development and crash testing | Works on an emulated guest (one module, one run) | inferred (Observed (emulator experiment)) |
+| `ml unld` after the last unmount | Works; refused while mounted | inferred (Observed (emulator experiment)) |
 | Static link into the kernel through the configuration program | The release path; every shipped file system | Established (main page 5.2) |
 | `ml reg -j`, `lboot` auto-register of a file system module | Refused by `lboot`; not in the `ml reg` synopsis | Established for the message and synopsis |
 | Loading at boot (a `d`-flagged file system master file, `R` auto-register) | Refused: the registration builder exits on the file-system flag before anything is sent; no shipped file system master file with `d` or `R` was found | Established (source branch order; binary branch at 0x100166a4); the `ml ld -j` path is the only runtime route |

@@ -10,7 +10,7 @@ SGI disk volume header: magic, drive parameters, volume directory and partition 
 Unit `volhdr`, macro prefix `DVH`.
 Default source: shipped IRIX binaries, per formats/volhdr/README.md.
 
-Every item has a grade: established, observed, software expectation, inferred, approximation or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
+Every item has a grade: established, inferred or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
 
 ## Words
 

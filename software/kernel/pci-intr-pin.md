@@ -3,7 +3,7 @@
 This page records how the 6.5.30 IP35 kernel turns a PCI slot and interrupt pin into
 Bridge or PIC interrupt bits, what the kernel expects of the hardware, and what the
 published material says about board wiring. The arithmetic below is the kernel's
-software expectation. It does not show how a physical pin is wired on a machine.
+established. It does not show how a physical pin is wired on a machine.
 
 The pin mask is the one the caller passes. Routine entries name the binary they were
 read from. Each routine has one entry; the other places it is used are described inside it.
@@ -108,7 +108,7 @@ dual-function PCI card was found. Unknown.
 
 - The mask-bit names are a reading of the PCI pin order, not a check against the debug text
   the caller prints. Unknown whether bit 1 is INTB in the caller's own naming.
-- Software expectation of the IP35 kernels: the mapper arithmetic in the routine entries
+- Established of the IP35 kernels: the mapper arithmetic in the routine entries
   above. INTA and INTC use the slot bit, and INTB and INTD use the slot bit XOR 4.
 - Board wiring, meaning which physical pin reaches which bridge bit: unknown. No document or
   capture read here states it, and the Origin 350, Origin 300 and Tezro user's guides were all

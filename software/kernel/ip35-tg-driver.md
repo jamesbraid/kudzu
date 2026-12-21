@@ -2,7 +2,7 @@
 
 Scope. IRIX 6.5.30 `usr/cpu/sysgen/IP35boot/if_tg.o` (relocatable, n64, symbols present), read routine by routine with
 the host-side fact tool. Offsets are offsets in that object. The 6.5.22 object was not read. Register names are the
-public Linux `tg3` names for the offsets the code reaches. Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown.
+public Linux `tg3` names for the offsets the code reaches. Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown.
 
 The Origin 200 / 2000 build of the same driver is read in [the IP27 tg page](ip27-tg-driver.md); which kernel classes link which
 NIC driver is in [network adapter drivers by platform](network-adapter-drivers-by-platform.md).

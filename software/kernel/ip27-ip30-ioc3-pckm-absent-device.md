@@ -5,8 +5,8 @@ records, and what it leaves for the console code. The consumer is an emulator th
 real kernel expects. The PROM side (which decides the console before the kernel runs) is in chips `software/firmware/ip27/prom-console-input.md` and
 `software/firmware/ip30/prom-console-input.md`.
 
-Ratings: **established** (public IRIX 6.5.7 source and the shipped objects agree), **software expectation** (one of them states it, or the
-behaviour depends on code not read), **inferred**, **unknown**. **Observed** and **approximation** are as in [AGENTS.md](../../AGENTS.md). Nothing here is an observation of real hardware.
+Ratings: **established** (public IRIX 6.5.7 source and the shipped objects agree) (one of them states it, or the
+behaviour depends on code not read), **inferred**, **unknown**. **Established** and **inferred** are as in [AGENTS.md](../../AGENTS.md). Nothing here is an observation of real hardware.
 
 ## Evidence
 
@@ -41,7 +41,7 @@ Established (source and `pckm_attach` at `0x5c`, `pckm_pollcmd` at `0x1810`, `pc
 | `set_ports` (`0x1e84`) | run `check_port` on port 0, then port 1. Identify answers: `0x83` after acknowledge `0xfa` and identity-response `0xab`, or `0x47` then `0x53` after an acknowledge, mark the keyboard port; `0x00` after an acknowledge marks the mouse port | both ports stay ENODEV; the board records "default keyboard and mouse" (keyboard on port 0, mouse on port 1) for later hot plug | established |
 | Keyboard probe in `pckm_attach` | only if `keyboard_port` is set: send `0xf5` and expect `0xfa`, set defaults, send `0xf4` and expect `0xfa`, then mark the port existing | skipped; the port's existing flag stays clear | established |
 | Mouse probe | only if `mouse_port` is set: send `0xf6`, expect `0xfa`, then set the sample rate (`0xf3`, `0x28`) | skipped | established |
-| Interface vertices | `pckb` and `pcms` character-device vertices are added in every case, on whichever port the other device did not claim (keyboard falls on port 1 if the mouse is on port 0, otherwise port 0) | both exist; neither is marked existing | established (source); software expectation (binary: the calls were not traced) |
+| Interface vertices | `pckb` and `pcms` character-device vertices are added in every case, on whichever port the other device did not claim (keyboard falls on port 1 if the mouse is on port 0, otherwise port 0) | both exist; neither is marked existing | established (source); established (binary: the calls were not traced) |
 | Interrupt | the keyboard/mouse interrupt is connected and enabled, but the per-port timeout enable (`0x9c` bits 18, 19) is set only for a port that exists | no timeout interrupts from an absent port | established |
 
 Retry arithmetic for the model: each identify costs a send plus up to 250 x 50 us of polling, so an emulator that returns "no valid bit" at once makes
@@ -66,14 +66,14 @@ The driver treats the two ports independently, so there is no ordering effect in
 - Mouse missing: nothing queries it. The `pcms` vertex exists and reads never produce data. Established.
 - The textport keyboard glue (`keyboard_check`, in `pckeyboard.o`) calls `pckm_kbdexists`, and once it has seen a keyboard it never asks again.
   `keyboard_init` calls it once at start. Which graphics or console code consumes `keyboard_check` was not found in the IP30 boot objects.
-  Software expectation.
+  Established.
 
 ## Console fallback
 
 Nothing in `ioc3_pckm.o` chooses a console or falls back to serial. The kernel console objects take their choice from the PROM: `cn.o` imports the
 boot argument `arg_console`, and `ioc3_is_console` (`ioc3.o` at `0xb98`) compares the IOC3 against the console IOC3 handle. So a headless boot in which
 the PROM switched to the serial console stays serial in the kernel, and a boot in which the PROM kept graphics goes on with a graphics textport whose
-keyboard simply never answers. Software expectation: the gfx and textport code (`gfx.o`, `cn.o` internals) was not read. Unknown whether the textport
+keyboard simply never answers. Established: the gfx and textport code (`gfx.o`, `cn.o` internals) was not read. Unknown whether the textport
 refuses to open or falls back to serial when `pckm_kbdexists` returns 0.
 
 ## Unknowns

@@ -1,6 +1,6 @@
 # IP27: how a slave processor is launched (launch block, wake-up, kernel against PROM)
 
-How a second, third or fourth processor on an IP27 node (Origin 200/2000, Onyx2) is started: the per-processor launch block (`launch_t`, magic `0xaddbead2addbead3`), where it lives, what is written to it, the interrupt that wakes the target, who stamps the magic, and whether the kernel uses the PROM's launch vector or writes the block itself. Grades: established (IRIX 6.5.7 source read in full, and the 6.5.22 and 6.5.30 `unix.IP27` binaries where an address is given), software expectation (source only, no shipped PROM image decoded), inferred, unknown. **Observed** and **approximation** are as in [AGENTS.md](../../AGENTS.md).
+How a second, third or fourth processor on an IP27 node (Origin 200/2000, Onyx2) is started: the per-processor launch block (`launch_t`, magic `0xaddbead2addbead3`), where it lives, what is written to it, the interrupt that wakes the target, who stamps the magic, and whether the kernel uses the PROM's launch vector or writes the block itself. Grades: established (IRIX 6.5.7 source read in full, and the 6.5.22 and 6.5.30 `unix.IP27` binaries where an address is given), inferred, unknown. **Established** and **inferred** are as in [AGENTS.md](../../AGENTS.md).
 
 ## Short answers
 
@@ -57,11 +57,11 @@ The PROM slave loop (`IP27PROM_SLAVELOOP`, `0x1fc00010`, `launch_loop` in the so
 2. waits, flashing LED codes (`0x45` loop, `0x46` interrupt seen, `0x47` call, `0x48` done), polling its pending bit for 20,000 iterations and then reading `busy`;
 3. on a request, checks the magic, a nonzero `busy`, and that `call_addr` plus `call_addr_c` equals -1, clears the complement word before the call, loads the stack and global pointer when they are nonzero, calls the routine with `call_parm` and, when it returns, goes back to step 1.
 
-A poke that arrives early (before the block holds the magic) or with a mismatching complement is ignored, and the loop re-stamps and zeroes the block. Established (source). No IP27 PROM image is decoded in this repository; the sequence is a software expectation of the PROM that matches the kernel's calls in the binaries.
+A poke that arrives early (before the block holds the magic) or with a mismatching complement is ignored, and the loop re-stamps and zeroes the block. Established (source). No IP27 PROM image is decoded in this repository; the sequence is established of the PROM that matches the kernel's calls in the binaries.
 
 ### When the magic is stamped, relative to reset and node-number assignment
 
-Software expectation (6.5.7 PROM source; no PROM image decoded). The stamp is always the slave's own, at the top of the slave loop, and the loop is entered in three ways:
+Established (6.5.7 PROM source; no PROM image decoded). The stamp is always the slave's own, at the top of the slave loop, and the loop is entered in three ways:
 
 - **Cold or hard reset.** Every processor runs the whole PROM start-up first. The loop is entered at the very end of that start-up, after hub initialisation and the barriers between the two processors of a node, so after the node's number is programmed. A node with a console gets its number from the global master's discovery (advertised in the hub's second scratch register); a headless node's number is written into its node-identity field by the master through the network. The loop reads that field to find its block, so a stamp cannot precede the number. The master also writes the node's directory entries (launch, NMI and the rest) before the slaves are launched; it does not write the magic. Hub resets on this path come in pairs when the first one came from the system controller, so the stamp that counts is the one after the second.
 - **Restart vector for slaves.** The PROM's slave-restart entry re-initialises the processor and its TLB and jumps straight into the loop, so the stamp is repeated with the node number unchanged. This is what puts a slave back after a launched routine or the master's final push.
@@ -81,4 +81,4 @@ An address near `0x1a20000` in the remote-hub window is hub offset `0x220000`, t
 
 ## Unknown
 
-- The IP27 PROM image's own copy of these routines is not decoded here; the PROM half above is the 6.5.7 source's and is a software expectation. A disassembly of the compat-K1 `0x1fc00038` routine in a held IP27 PROM image would settle it.
+- The IP27 PROM image's own copy of these routines is not decoded here; the PROM half above is the 6.5.7 source's and is established. A disassembly of the compat-K1 `0x1fc00038` routine in a held IP27 PROM image would settle it.

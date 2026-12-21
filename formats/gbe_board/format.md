@@ -10,7 +10,7 @@ Software table, not a register map: the two bytes of the board description that 
 Unit `gbe_board`, macro prefix `GBE`.
 Default source: shipped IRIX kernel binaries, per software/video/gbe.md.
 
-Every item has a grade: established, observed, software expectation, inferred, approximation or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
+Every item has a grade: established, inferred or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
 
 ## Constants
 

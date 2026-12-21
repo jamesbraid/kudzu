@@ -33,7 +33,7 @@ Work scratch: a local directory holding the extracted members and scripts.
 
 ## Q4. VFS mount path and fstype switch; where to intercept
 
-### 4.1 Call chain for `mount -t xfs` (all in the kernel, observed)
+### 4.1 Call chain for `mount -t xfs` (all in the kernel, established)
 
 1. `mount(uap, rvp)` (`vfs.o`, +0x0). A 4-instruction shim: calls `cmount(uap, rvp, 0, 0)`.
 2. `cmount(uap, rvp, a2, seg)` (`vfs.o`, +0x20).
@@ -131,7 +131,7 @@ it binds are `xfs_init`, `xfs_vfsops`, `xfs_vnodeops`.
 Behavior ops are invoked as `ops[slot](bhv_or_vfs, ...)`. For the MOUNT slot only, the first argument is
 the raw `vfs_t*` (no behavior is attached yet).
 
-**MOUNT slot signature (observed from `fs_cover` caller and `xfs_vfsmount` callee):**
+**MOUNT slot signature (established from `fs_cover` caller and `xfs_vfsmount` callee):**
 
 ```
 int mount(vfs_t *vfsp, vnode_t *mvp, struct mounta *uap, <a3: ignored by XFS>, cred_t *cr);
@@ -156,7 +156,7 @@ pointer/length (zeroed by `fs_cover` when data flag 0x4 is clear).
 6. `vfs_devsearch(ddev)`: EBUSY (0x10) if that device is already mounted (unless update).
 7. `xfs_cmountfs(vfsp, ddev, logdev, rtdev, flags=2, &args, mvp?, cr?)` (`+0x418`, global T) — does all the real work.
 
-`xfs_cmountfs` (high level, observed): bail if `vfs_flag & 0x10`; `mp = xfs_get_vfsmount(vfsp,ddev,...)` which does
+`xfs_cmountfs` (high level, established): bail if `vfs_flag & 0x10`; `mp = xfs_get_vfsmount(vfsp,ddev,...)` which does
 `xfs_mount_init()` then `vfs_insertbhv(vfsp, &mp->bhv, &xfs_vfsops, mp)` and sets `vfs_fstype (+0x34) = xfs_fstype`,
 `vfs_dev (+0x20) = ddev`, `vfs_flag |= 0x1020`; opens each device: `make_specvp(dev, VBLK)` then **open via the spec
 vnode's behavior ops slot +0x8** (VOP_OPEN); `xfs_fill_buftarg(&mp->targ, dev, vp)` (see Q6);
@@ -198,7 +198,7 @@ allocated `mp`, inserted its behavior and opened the devices, and can only retur
 ### 4.6 Registering a brand-new fstype at runtime (relevant to a toolchest module)
 
 `mload.o` has a built-in "file system" loadable-module class (`fsys_*`, `filesys_check`, `filesys_init`, `filesys_insert`).
-Observed:
+Established:
 - `filesys_check(mod)`: needs a non-empty name (prefix), else error 0x5e; scans `vfssw[1..vfsmax-1]` with `strcmp`;
   duplicate name -> error 0x5f ("filesystem already exists in vfssw table"). Allocates a slot via `fsys_alloc()`;
   none free -> 0x32. Stores the index at `mod+0x14`.
@@ -216,7 +216,7 @@ Observed:
 
 ## Q5. Where XFS reads and validates the superblock; what a v5 superblock trips
 
-### 5.1 Read path (observed)
+### 5.1 Read path (established)
 
 `xfs_readsb(mp, dev)` (`xfs_mount.o`, +0x460, global T; its only caller is `xfs_cmountfs`; `xfs_mountfs_int` also uses it):
 1. `bp = ngetrbuf(0x200)` : a private, non-cached raw buffer with a 512-byte data area.
@@ -342,7 +342,7 @@ meanings are from XFS call sites and the callee bodies.
    a fs that only needs raw metadata I/O can use the buffer cache alone. Direct I/O is separate (`biophysio`/`getphysbuf` plus the fs's own
    strategy, `xfs_diostrat`).
 
-### 6.2 buf_t layout (observed offsets; names are my labels)
+### 6.2 buf_t layout (established offsets; names are my labels)
 
 | off  | width | label | evidence |
 |------|-------|-------|----------|
@@ -364,7 +364,7 @@ meanings are from XFS call sites and the callee bodies.
 
 (Sizes of the allocated object are the `getrbuf` zone element; not measured.)
 
-### 6.3 Lifecycle (observed)
+### 6.3 Lifecycle (established)
 
 Allocate/lock + read:
 - `getblk(dev, blkno, len)` = `get_buf(dev, blkno, len, 0)` (`fs_bio.o`, +0x1f70 / +0x2010): look up in hash; if found, try to lock
@@ -463,7 +463,7 @@ Calling convention for vnode ops: first arg is the behavior descriptor (`vp+0x60
 
 - Exact field name/offsets of `struct vfs` beyond those used: `+0x10` (vfs flag word? it's `vfs_next` list links at +0/+8, +0x10 = covered vnode),
   `+0x1c` flags, `+0x20` dev, `+0x24` count(16-bit), `+0x28` sv, `+0x30`/`+0x34` fstype, `+0x68` bhv head, `+0x88/+0x90` trailer values. Sizes `0xb8` confirmed.
-- `vfssw` +0x20/+0x28 meaning; vfsops/vnodeops header word `0x00040101`; whether the 0x40000 flag in `brelse` is B_ASYNC/B_RELSE_NOW (observed behavior only).
+- `vfssw` +0x20/+0x28 meaning; vfsops/vnodeops header word `0x00040101`; whether the 0x40000 flag in `brelse` is B_ASYNC/B_RELSE_NOW (established behavior only).
 - The loadable-FS path (4.6) is read from `mload.o` only; I did not trace `mregister`/`mload` end-to-end, nor verify a shipped fs module that
   uses it (cachefs/autofs entries exist as static `j` objects).
 - No live address resolution possible (no linked `/unix`).

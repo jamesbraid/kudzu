@@ -10,7 +10,7 @@ Software table, not a register map: the size of the kernel's pixel-DMA request, 
 Unit `crime_dma`, macro prefix `CRIME`.
 Default source: shipped IRIX O2 graphics objects, per software/video/crime.md.
 
-Every item has a grade: established, observed, software expectation, inferred, approximation or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
+Every item has a grade: established, inferred or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
 
 ## Constants
 

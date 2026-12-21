@@ -10,7 +10,7 @@ Software table, not a register map: the PCI vendor, device and subsystem ids the
 Unit `tg`, macro prefix `TG`.
 Default source: shipped IRIX kernel binaries, per software/kernel/ip35-tg-driver.md.
 
-Every item has a grade: established, observed, software expectation, inferred, approximation or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
+Every item has a grade: established, inferred or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
 
 ## Words
 

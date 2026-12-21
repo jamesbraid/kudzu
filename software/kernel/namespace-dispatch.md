@@ -4,7 +4,7 @@ For the three kernel states that [process-model.md](process-model.md#namespace-s
 
 It does not say how to change kernel memory while the kernel runs. It only says what the shipped link inputs and the linked kernel show about dispatch and symbol placement.
 
-All addresses are `6.5.30/unix.IP35` unless said. Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown. 6.5.22 is covered at the end.
+All addresses are `6.5.30/unix.IP35` unless said. Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown. 6.5.22 is covered at the end.
 
 ## How core and archive were told apart
 

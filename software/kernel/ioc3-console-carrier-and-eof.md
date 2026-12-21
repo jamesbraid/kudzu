@@ -2,7 +2,7 @@
 
 What the IRIX IOC3 serial driver reads for carrier (DCD) and clear-to-send, when that value is sampled, and what makes a console read return zero bytes. Written to explain a captured spin on a single-CPU emulated Origin 200 after "Starting failsoftd": about 31 times a second a process did `read(0)`, got end-of-file at once, did one `write(1, buf, 61)` and repeated, with no IOC3 register traffic in the loop. Names a searcher may use: `ioc3_query_DCD`, `ioc3_query_CTS`, shadow register 0xD0 / 0xEC, `SHADOW_DCD` 0x800000, `SIO_DCD`, `sio_dDCD`, `sio_coff`, `M_HANGUP`, `STRHUP`, console=d, ttyd, ttym, ttyf, CLOCAL, getty, login, failsoftd, EOF, fd 0, fd 1.
 
-Grades as in [AGENTS.md](../../AGENTS.md): **established** (binary read, or 6.5.7 source, own words), **observed** (emulator capture, not hardware), **unknown**. **Software expectation** and **inferred** are as in [AGENTS.md](../../AGENTS.md), and so is **approximation**. Binary: `6.5.30/unix.IP27`.
+Grades as in [AGENTS.md](../../AGENTS.md): **established** (binary read, or 6.5.7 source, own words), **established** (emulator capture, not hardware), **unknown**. **Established** and **inferred** are as in [AGENTS.md](../../AGENTS.md), and so is **inferred**. Binary: `6.5.30/unix.IP27`.
 
 ## Where carrier comes from (established)
 

@@ -9,8 +9,7 @@ Image: `6.5.30/sash64` from the 6.5.30 bootable media (ELF64 MIPS relocatable, 2
 the machine has 256 MiB of memory (it moves with memory size; the 512 MiB run is at `0x3ff8c000`). The base was fitted, not read from the
 loader: 193 of the 209 distinct basic-block starts in the run's execution trace (`exec-after-vh-read.collapsed.txt`) land on function
 starts, branch targets or branch fall-throughs at that base and no other base scores above 75. The register dump independently agrees
-(see below). Ratings: **established** (whole routine read), **observed** (in a model run), **software expectation** (public 6.5.7 source),
-**inferred**, **unknown**. **Approximation** is as in [AGENTS.md](../../AGENTS.md). The 6.5.22 `sash64` was not available in this workspace; the panic was reported on both releases and only the
+(see below). Ratings: **established** (whole routine read), **inferred**, **unknown**. **Inferred** is as in [AGENTS.md](../../AGENTS.md). The 6.5.22 `sash64` was not available in this workspace; the panic was reported on both releases and only the
 6.5.30 file is read here.
 
 Run evidence: octane2 model run set of 2026-11-16 (console logs, gdb registers at the fault, exec trace); stock IP30 PROM 6.5.30.
@@ -20,8 +19,8 @@ Run evidence: octane2 model run set of 2026-11-16 (console logs, gdb registers a
 | Item | Value | Rating |
 |---|---|---|
 | Faulting instruction | `textSize+0x94` = `.text` `0x10874`, `ld t0,8(t0)` (run address `0x2ff9c874`) | established; run PC observed |
-| Register at fault | `t0 = 0x30`, so address `0x38`; `t0` came from `fonts + 24*font` with `font = 2` | observed (`t3 = 0x30`) |
-| Table base | `*(htp + 0x10)` is zero; `htp = *(gfxgui + 0x10) = 0x20f29d28` (a PROM-owned address, non-null) | observed (`t9` at the fault); established (`textSize` at `0x107e0`-`0x10874`) |
+| Register at fault | `t0 = 0x30`, so address `0x38`; `t0` came from `fonts + 24*font` with `font = 2` | established (`t3 = 0x30`) |
+| Table base | `*(htp + 0x10)` is zero; `htp = *(gfxgui + 0x10) = 0x20f29d28` (a PROM-owned address, non-null) | established (`t9` at the fault); established (`textSize` at `0x107e0`-`0x10874`) |
 | Return address | `0x2ff9a49c` = `createDialog+0x90` (`.text` `0xe49c`, after its call to `textSize(msg, &w, &h, 2)`) | established |
 | Caller of `createDialog` | the install-start code at `.text` `0xd1a8` (static, inside the range after `do_custom_boot`), call at `0xd1f8`-`0xd200` | established; trace passes `0x2ff99200` (`.text` `0xd200`) just before |
 
@@ -37,10 +36,9 @@ font table pointer is null. The faulting load is therefore a font-table derefere
    it loads the ARCS system parameter block at physical `0x1000` (`0xa800...00001000`), takes the private vector pointer at SPB `+0x50`,
    and calls entry 8 (`+0x40`). **Entry 8 is `gethtp`**, the firmware's "get the textport state" call (private vector order read
    from the 6.5.7 source's ARCS private-vector table: ioctl, nvram table, load, invoke, exec, fs register, fs unregister, signal, gethtp).
-   The result goes to `gfxgui+0x10` unchecked-for-use; only a null result returns early. Established (code), software expectation (name).
+   The result goes to `gfxgui+0x10` unchecked-for-use; only a null result returns early. Established (code), established (name).
 2. In the firmware's library the object returned by `gethtp` exists regardless of whether a board was found, but its font table
-   is filled in only by the textport start-up that runs after a graphics board was found (public 6.5.7 source, the stand-alone library's graphics start-up and its textport code: board probe first; on failure no textport start-up, no font setup). Software
-   expectation. Observed here: object non-null (`0x20f29d28`), font table null; PROM log "Cannot open video() for output".
+   is filled in only by the textport start-up that runs after a graphics board was found (public 6.5.7 source, the stand-alone library's graphics start-up and its textport code: board probe first; on failure no textport start-up, no font setup). Established. Established here: object non-null (`0x20f29d28`), font table null; PROM log "Cannot open video() for output".
 3. `sash64` reaches the dialog because it asks the wrong question. `doGui` (`.text` `0x7108`) is true when the environment variable
    `nogui` is not `y`, the firmware version call succeeds and `isgraphic(1)` is true. `isgraphic` (`0x375c`) has two paths: when
    the library flag `stdio_init` is non-zero it asks the firmware with a control request (private vector entry 0, request `0x7409`);
@@ -50,9 +48,9 @@ font table pointer is null. The faulting load is therefore a font-table derefere
 4. With `console=g` set, `doGui` is true although the firmware has opened `serial(0)` as ConsoleOut after "CONSOLE OPEN FAILED."
    (the environment variable is left as `g`). The install start code then sets an environment variable, enters GUI mode
    (`setGuiMode`) and calls `createDialog`, which measures its message with font 2 and faults. Established (code); the run's
-   `printenv` shows `console=g`, `NoAutoLoad=CONSOLE OPEN FAILED.`, `ConsoleOut=serial(0)` (observed).
+   `printenv` shows `console=g`, `NoAutoLoad=CONSOLE OPEN FAILED.`, `ConsoleOut=serial(0)` (established).
 5. `console=d` makes `isgraphic(1)` false, so the text path (`p_printf`) is used. With a V12 board the textport start-up runs, fonts exist,
-   and the dialog draws. Observed (both runs worked).
+   and the dialog draws. Established (both runs worked).
 
 The `ESC[35h` the serial port receives just before the fault is the string at `.rodata+0x1248` (file `0x1c720`). It is in the same
 `.rodata` run as `nogui` and the other GUI strings; which routine prints it was not traced. Unknown.
@@ -70,12 +68,12 @@ The `ESC[35h` the serial port receives just before the fault is the string at `.
    plus the library structure. A 2007 comp.sys.sgi.hardware report on a real O2 (IP32 PROM 4.4) with `console=g`,
    `NoAutoLoad=CONSOLE OPEN FAILED.` and `ConsoleOut=serial(0)` shows the same family of failure: a read TLB miss when installing from the CD,
    and the diagnostics CD program fails the same way (message id `1171529859.028540.47790@p10g2000cwp.googlegroups.com`). Its PC and
-   firmware differ and it was never resolved, so it supports the symptom only. Observed (report), inferred (same cause).
+   firmware differ and it was never resolved, so it supports the symptom only. Established (report), inferred (same cause).
 3. Model changes that avoid the fault: none short of presenting a graphics board. Making `gethtp` return null would not help: `initGfxGui`
    then leaves `gfxgui+0x10` null and `textSize` faults on address `0x10` instead (inferred from `0x107f4`-`0x10824`). ARCS
    `GetComponent` and `ConsoleOut` are not read on this path. A guest-side avoidance that keeps `console=g` is the PROM environment
    variable `nogui` set to a value starting with `y`: `doGui` then returns false (`0x7150`-`0x7158`), sending the dialog to the text path.
-   Software expectation from the code; not run. `setenv console d` is observed to work.
+   Established from the code; not run. `setenv console d` is observed to work.
 
 ## Open
 

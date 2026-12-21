@@ -1,7 +1,7 @@
 # IP35: how the kernel reads the real-time counter's period and exposes the cycle counter
 
 Scope. IRIX 6.5.30 `unix.IP35` (linked kernel, symbols present). Addresses are kernel virtual addresses. The 6.5.22 kernel was not
-read. Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown.
+read. Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown.
 
 ## Established
 

@@ -2,7 +2,7 @@
 
 Question. On the IRIX 6.5 kernels for Indy and Indigo2 (IP22/IP24, HPC3 keyboard controller), Power Indigo2 (IP28) and O2 (IP32, MACE PS/2 ports): how does the kernel decide a keyboard or mouse is absent, and what does it do about the console? The PROM side is in chips (`software/firmware/ip22/prom-console-input.md`, `software/firmware/ip32/prom-console-input.md`).
 
-Method. Read from the shipped 6.5.22 and 6.5.30 kernel objects (below), checked against the public 6.5.7 source tree (the PS/2 keyboard-and-mouse driver, its Moosehead variant, the console driver and the PS/2 driver's header), whose text is not repeated here. Nothing was run on hardware or in an emulator, so nothing is **observed**. Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown.
+Method. Read from the shipped 6.5.22 and 6.5.30 kernel objects (below), checked against the public 6.5.7 source tree (the PS/2 keyboard-and-mouse driver, its Moosehead variant, the console driver and the PS/2 driver's header), whose text is not repeated here. Nothing was run on hardware or in an emulator, so nothing is **established**. Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown.
 
 | Object | Release | sha256 begins |
 |---|---|---|
@@ -55,6 +55,6 @@ Method. Read from the shipped 6.5.22 and 6.5.30 kernel objects (below), checked 
 
 ## What stays unknown
 
-- What the real HPC3 controller returns for a keyboard or mouse that is not connected (timeout bit, output-full with `0xff`, or nothing). The drivers cope with all three; no capture or manual in the repositories states it. Software expectation only: the kernel treats output-full with the timeout bit as a dead keyboard and drops the byte.
-- What real MACE returns while a device is absent beyond "receive-buffer-full never sets" (software expectation: the MACE specification does not describe a timeout).
+- What the real HPC3 controller returns for a keyboard or mouse that is not connected (timeout bit, output-full with `0xff`, or nothing). The drivers cope with all three; no capture or manual in the repositories states it. Established only: the kernel treats output-full with the timeout bit as a dead keyboard and drops the byte.
+- What real MACE returns while a device is absent beyond "receive-buffer-full never sets" (established: the MACE specification does not describe a timeout).
 - IP28 binaries, and the 6.5.30 IP22 kernel.

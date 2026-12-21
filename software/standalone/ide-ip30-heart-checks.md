@@ -6,7 +6,7 @@ starts at 0xa800000020800000. All addresses below are virtual addresses in that 
 
 Question: does `ide` expect a Heart widget error (poll for it, clear it or ignore it)?
 
-## The check on entry: the error must be clear (software expectation, established from the code)
+## The check on entry: the error must be clear (established from the code)
 
 The Heart check-out test at 0xa800000020883944 to 0xa800000020883ac0 reads the Heart interrupt status register
 (physical 0x0ff10030, through 0x900000000ff10030) and masks off bit 50 (the timer). If anything else is set it

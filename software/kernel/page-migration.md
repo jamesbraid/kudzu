@@ -2,7 +2,7 @@
 
 This page answers two questions about the IRIX 6.5.30 kernels, IP35 first (Origin 300/350, Onyx 300/350) with the IP27 (Origin 200/2000, Onyx2) differences noted: whether the kernel moves pages between nodes by itself, and whether it has a facility for talking to, or sharing memory with, another partition. Evidence is the linked kernels `6.5.30/unix.IP35` and `6.5.30/unix.IP27`, the kernel objects under `6.5.30/usr/cpu/sysgen/IP35boot/` and `IP27boot/`, the interrupt table already read in [interrupts.md](interrupts.md), and the selector pages [syssgi.md](syssgi.md) and [syscall-selector-crosscheck.md](syscall-selector-crosscheck.md). The 6.5.22 configuration tree (`root/6.5.22/var/sysgen.IP35` and `sysgen.IP27`) is used for the tunable comments and the module list; the 6.5.30 `mtune/numa` file is byte for byte the 6.5.22 one. The user-level programs, the C library and the manual pages come from the 6.5.30 `eoe` and `dev` products on the installation media; of these only `dplace`, `libdplace.so` and the C library are in `root/6.5.30` (since 2026-11-11), and the readings below were made from the media before that.
 
-Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown. No kernel or library code was run.
+Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown. No kernel or library code was run.
 
 ## Answers
 
@@ -656,7 +656,7 @@ What a re-implementation of the IP35 automatic page-migration handler has to kno
 | `migr_refcnt`, `migr_engine`, `migr_states`, `migr_control`, `migr_unpegging`, `mem_tick`, `migr_init` | present | present | present | present, identical | present; `migr_refcnt`, `migr_engine` and `migr_control` differ, `mem_tick` is an 8-byte stub |
 | `numa_hw` | 216 | 196 | 196 | 196 | 196 |
 
-6.5.15 and 6.5.16 are byte for byte the same in every member listed, so "6.5.16" below also holds for 6.5.15. The 6.5.10 `migr_intr_handler` was read as well: it decodes the candidate the same way (same masks, same bit 33 type test, same requester bits, same repeat check, same re-arm), only the register allocation and the code size differ. The other releases were compared by size and hash, not read line by line; any difference in the 6.5.10 to 6.5.14 members beyond the handler is unknown. Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown.
+6.5.15 and 6.5.16 are byte for byte the same in every member listed, so "6.5.16" below also holds for 6.5.15. The 6.5.10 `migr_intr_handler` was read as well: it decodes the candidate the same way (same masks, same bit 33 type test, same requester bits, same repeat check, same re-arm), only the register allocation and the code size differ. The other releases were compared by size and hash, not read line by line; any difference in the 6.5.10 to 6.5.14 members beyond the handler is unknown. Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown.
 
 Addresses are `member+offset` inside the 6.5.16 IP35 `numa.a` (`kernel.o` and `os.a` where named). Fixed addresses `0xffffffffffffcNNN` are in the per-processor `pda_s` page (so the field is at offset `NNN - 0xc000` of `pda_s`; `p_nodepda` is +1024, `p_nodeid` +1066 and `p_cpuid` +1064, matching the 6.5.30 IP35 layout in [interrupts.md](interrupts.md)).
 

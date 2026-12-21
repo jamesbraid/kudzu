@@ -1,6 +1,6 @@
 # Idle loop and look-alike wait loops in the IRIX kernels
 
-How a CPU with nothing to run waits in the IRIX 6.5 kernels, how it is woken, and which other loops in the kernel look the same from outside. Every address is a linked address in the shipped kernel named in the heading, read from the symbol table and the disassembly. Names are the kernel's own symbol names. Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown.
+How a CPU with nothing to run waits in the IRIX 6.5 kernels, how it is woken, and which other loops in the kernel look the same from outside. Every address is a linked address in the shipped kernel named in the heading, read from the symbol table and the disassembly. Names are the kernel's own symbol names. Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown.
 
 Where to look for a given kernel: linked IP35, IP27 and IP30 (6.5.30 and 6.5.22) idle loop address ranges, what they poll and how many instructions per pass are in [section 1](#1-the-idle-loops) (the loop is 12 instructions, runs with interrupts enabled at level zero, mapped kernel text in the 64-bit `0xc000...` segment for IP27 and IP35 and in the cached `0xa800...` window for IP30). IP32 (O2), IP22 and IP28: no linked kernel is held, so only object offsets exist, with the WAIT-instruction variant in [section 5](#5-wait-and-the-processor-type-switch); no IP28 loop uses WAIT.
 

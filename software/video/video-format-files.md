@@ -2,7 +2,7 @@
 
 The SGI graphics boards of IRIX 6.5 take their video timing from files under `/usr/gfx/ucode/`, one directory per board, not from the kernel. This page is the cross-board view: which boards have such files, where they are on the install media, the one container most of them share, the compiler that makes them, and which programs read them at run time. The per-field decode of each board's files stays in the repository that owns the board (crime repository, odsy repository, gr4 repository, kona repository); the links below name the page.
 
-Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown. Sources are the extracted media of the 6.5 base set (June 1998, eight discs) and the 6.5.30 overlay set. The files and programs were read from those two trees; the 6.5.22 set was not opened for this page. File sizes and counts below are from the extracted trees.
+Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown. Sources are the extracted media of the 6.5 base set (June 1998, eight discs) and the 6.5.30 overlay set. The files and programs were read from those two trees; the 6.5.22 set was not opened for this page. File sizes and counts below are from the extracted trees.
 
 ## Answer in brief
 

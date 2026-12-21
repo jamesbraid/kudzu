@@ -10,7 +10,7 @@ XVM volume manager on-disk label structures: the physical label, label sector he
 Unit `xvm`, macro prefix `XVM`.
 Default source: shipped IRIX binaries, per formats/xvm/README.md.
 
-Every item has a grade: established, observed, software expectation, inferred, approximation or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
+Every item has a grade: established, inferred or unknown. A grade says how the item was derived from its source; it does not claim the item was measured on silicon.
 
 ## Words
 

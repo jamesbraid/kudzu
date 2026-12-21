@@ -5,7 +5,7 @@ symbols, 13,104,040 bytes, 15,130 functions, SHA-256
 `412a1aae553a348376bc30cacbaf65044de1745d30222f02ec5f88297dcb1dfa`): `rtodc` (0xc00000000006a438, 1324 bytes), `wtodc`
 (0xc00000000006a964, 1060 bytes), `init_timebase` (0xc0000000000679e4, 332 bytes). The layout probe sits inside `rtodc`
 at 0xc00000000006a7a8 to 0xc00000000006a7d4 (`rtodc`+0x370); the cached layout word is at gp+5480 and the clock base at
-gp+5472. Read from the disassembly. Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown.
+gp+5472. Read from the disassembly. Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown.
 
 ## Established
 

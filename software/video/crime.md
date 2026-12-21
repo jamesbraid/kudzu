@@ -2,7 +2,7 @@
 
 CRIME is the O2's memory controller, interrupt controller and rendering engine. The IRIX kernel, the OpenGL library and the X server write its registers in a fixed order, and this page records what they write, in that order. The register offsets, identity values, interrupt inputs and field positions are in the crime repository's reference for the `crime`, `re` and `mte` units; the constants the kernel and library apply are listed with their grades in [kernel register use](../kernel/hardware-register-use.md#o2-crime). The kernel's pixel-DMA request constants are in [formats/crime_dma/format.toml](../../formats/crime_dma/format.toml). Offsets with no stated width are in the tables below instead.
 
-Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown.
+Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown.
 
 The source reading gave roles for each routine, not addresses, so the addresses are not repeated here. Re-checking each established item against its routine is open work. A later verification pass compared the page with the kernel objects of the IRIX 6.5.30 IP32 boot set (`crime.a` and `kernel.o`), the CRIME 1.5 specification, and the NetBSD and Linux sources pinned in `references/code/`. Where it confirmed or corrected a fact the text says so and gives the address or page. The objects that are not in the kernel boot set (the renderer, OpenGL, X server and video-control objects below) were not reachable. Every fact on this page whose only source is one of them is unchanged and unchecked.
 
@@ -29,7 +29,7 @@ The binaries are the graphics objects of the IRIX 6.5.30 overlay disc `Instalati
 
 The graphics kernel archive, the machine-dependent kernel object, the base kernel archive and the X server executable were re-hashed in the verification pass and match the files of the same names in the 6.5.30 IP32 boot set and the generic X server directory. The renderer, OpenGL, X display module and video-control objects were not available then.
 
-The binaries show what the software expects the hardware to do. They do not prove the silicon. Where a fact here is only a software expectation, the text says so.
+The binaries show what the software expects the hardware to do. They do not prove the silicon. Where a fact here is only inferred, the text says so.
 
 ## Identity and address windows
 

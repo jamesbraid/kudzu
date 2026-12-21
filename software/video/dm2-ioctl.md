@@ -4,7 +4,7 @@ Status: **draft, not independently reviewed.** Part of the DM2 scoping datasheet
 (the chips repository, `devices/dm2/README.md`); the host
 software overview is [dmedia-video-drivers.md](dmedia-video-drivers.md). This page maps every command number that
 `xtdigvid_ioctl` accepts to its argument block, its effect on the board and its return codes, and cross-checks each command against the call sites in
-`libdigvid.so`. Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown. Codes on this page: **E** established, **I** inferred, **U** unknown.
+`libdigvid.so`. Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown. Codes on this page: **E** established, **I** inferred, **U** unknown.
 Names in the "Name" column come from strings in the objects where one is given and are otherwise my own labels. Field names and offsets are my own.
 The Ghidra export was used only to find the function boundaries; every fact below was read from `objdump -d` output.
 

@@ -10,7 +10,7 @@ Two questions about the shipped user space that other projects ask before they p
 - Signatures come from the published IRIX manual pages (`pthread_create(3P)`, `poll(2)`, `mmap(2)` and the others named below). No header was opened.
 - Method: `tools/userland_symbols.py` writes the export tables from `.dynsym`; `tools/userland_isa.py` classifies every aligned word of every executable section by its encoding. Both are re-runnable. `retools/tools/hostfacts.py` and Capstone were used on a few routines to read the instructions behind a count.
 
-Ratings follow [AGENTS.md](../../AGENTS.md): established, observed, software expectation, inferred, approximation, unknown.
+Labels follow [AGENTS.md](../../AGENTS.md): established, inferred, unknown.
 
 Generated files, all in [userland-symbols/](../../generated/userland-symbols/):
 

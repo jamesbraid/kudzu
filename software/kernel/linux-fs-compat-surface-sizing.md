@@ -119,7 +119,7 @@ bcachefs is not measured. It was merged in October 2023, marked externally maint
 
 ## 4. IRIX side
 
-Evidence is [vfs-layering.md](vfs-layering.md), [network-dataplane-and-vfs.md](network-dataplane-and-vfs.md), [module-interfaces.md](module-interfaces.md), [kernel-tracing-and-modules.md](kernel-tracing-and-modules.md) and [page-migration.md](page-migration.md). Grades below use their grades: Established means read in a 6.5.30 binary, Inferred means reasoned, Unknown means not read. **Observed** and **software expectation** are as in [AGENTS.md](../../AGENTS.md), and so is **approximation**.
+Evidence is [vfs-layering.md](vfs-layering.md), [network-dataplane-and-vfs.md](network-dataplane-and-vfs.md), [module-interfaces.md](module-interfaces.md), [kernel-tracing-and-modules.md](kernel-tracing-and-modules.md) and [page-migration.md](page-migration.md). Grades below use their grades: Established means read in a 6.5.30 binary, Inferred means reasoned, Unknown means not read. **Established** are as in [AGENTS.md](../../AGENTS.md), and so is **inferred**.
 
 ### 4.1 Entry points
 
